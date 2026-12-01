@@ -13,7 +13,7 @@ venster.
 - **Lijst links:** alle items in de volgorde van de fase, daarboven
   **+ Nieuw** en het aantal items („3 van 8“). Door aan het handvat links van een regel
   te slepen, verplaats je een item naar een nieuwe plek.
-  Onder elke titel staan het type en het identificatieteken, bijvoorbeeld **Dia · 2
+  Onder elke titel staan het type en het identificatienummer, bijvoorbeeld **Dia · 2
   knoppen**, **nieuwsbericht · kanaal Techniek** of **nieuwskanaal · 3 nieuwste**.
 - **Midden:** bovenaan **item 2 van 3** met het type en vier symbolen:
   **naar boven**, **naar beneden**, **dupliceren**, **verwijderen**. Uw naam
@@ -69,12 +69,12 @@ venster.
 
 **Mediabibliotheek als balk.** **Afbeelding of video selecteren** en **Vervangen** openen
 de mediabibliotheek als balk naast het paneel; de titel geeft de bestemming aan, bijvoorbeeld
-„Afbeelding voor dia 2“. Een klik op een afbeelding – of op Enter – plaatst deze
+„Afbeelding voor dia 2“. Een klik op een afbeelding – of Enter – plaatst deze
 daar. U kunt afbeeldingen uit de balk ook rechtstreeks naar elk afbeeldingsveld
 slepen, bijvoorbeeld naar de regel **Staand formaat**: geschikte velden worden
 tijdens het slepen omkaderd; boven de bestemming staat „Hier neerzetten“. Video’s kunnen alleen
 op dia’s worden geplaatst, niet in de afbeeldingsvelden van een nieuwsbericht. Met Escape of de pijl
-bovenaan de balk sluit u deze, zonder de editor te verlaten.
+bovenaan in de balk sluit u deze, zonder de editor te verlaten.
 
 ## Meerdere dia’s aanmaken
 
@@ -150,7 +150,7 @@ wordt achterwege gelaten.
 
 De video wordt zonder geluid en in een lus afgespeeld, en alleen zolang de bijbehorende dia
 vooraan staat. Wie in het systeem minder beweging heeft ingesteld, ziet het eerste beeld
-stil staan. Houd het bestand klein — enkele megabytes voor een paar seconden —,
+stilstaan. Houd het bestand klein — enkele megabytes voor een paar seconden —,
 want het wordt bij elke paginaweergave geladen.
 
 ## Een afbeelding voor staand formaat toevoegen
@@ -194,7 +194,7 @@ want het wordt bij elke paginaweergave geladen.
    kolom naast andere inhoud? Plaats hem dan in een aparte regel.
    Controleer anders of rechts onder **Opmaak** **Volledige breedte**
    is ingeschakeld.
-3. **De tekst staat niet op de uitlijningslijn.** Dit kan komen door een
+3. **De tekst staat niet op de uitlijningslijn.** Dit kan te wijten zijn aan een
    afwijkende inhoudsbreedte van de pagina. Meld het probleem met het
    pagina-adres — de weergave past zich aan aan de breedte die de pagina zelf
    aangeeft.
@@ -217,7 +217,7 @@ want het wordt bij elke paginaweergave geladen.
 1. Selecteer links de dia en kies rechts in het tabblad **Dia** bij **Opbouw**
    **Aangepast**. Wat de dia al bevatte — koptekst, ondertitel,
    knoppen — staat daarna als bouwstenen linksonder.
-2. Sleep een bouwsteen uit de catalogus rechts naar een zone op het podium.
+2. Sleep een bouwsteen uit de catalogus aan de rechterkant naar een zone op het podium.
    Tijdens het slepen wordt de zone gemarkeerd waarboven u loslaat. Zonder te slepen:
    klik op de bouwsteen, deze verschijnt dan linksonder.
 3. Als je op een bouwsteen op het podium klikt, worden de instellingen rechts geopend:

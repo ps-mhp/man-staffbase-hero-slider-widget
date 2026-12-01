@@ -18,8 +18,8 @@ entry displayed prominently in the center, and all settings on the right in the 
 | --- | --- |
 | Height | `Section Height` is the default. Next to it are `Small (320–420 px)`, `Medium (420–560 px)`, `Large (560–720 px)`, and `Screen Height`. |
 | Full Width | When enabled (default), the image spans the full width of the window, while the text remains aligned with the page’s baseline. When disabled, the stage remains within the content column. |
-| Position | `After the breadcrumbs` is the default: the stage begins below the breadcrumb row. `Before the breadcrumbs` places it flush below the menu and moves the breadcrumbs below it. Applies only if the stage is at the top of the page and the page has a breadcrumb trail at all. |
-| Bottom Spacing | `Standard` is the default: the spacing below the stage is the same as the spacing the page uses between its blocks. `None` allows the following block to connect directly—in the case of “Before the breadcrumbs,” directly below the breadcrumbs. |
+| Position | `After the breadcrumbs` is the default: the stage begins below the breadcrumb bar. `Before the breadcrumbs` places it flush with the menu and moves the breadcrumbs below it. Applies only if the stage is at the top of the page and the page has a breadcrumb trail at all. |
+| Bottom Spacing | `None` is the default: the following block starts immediately—directly below the breadcrumb trail when set to “Before the Breadcrumbs.” `Page Spacing` maintains the same spacing below the stage that the page uses between its blocks. |
 
 ### “Settings” Panel, “Behavior” Tab
 
@@ -48,7 +48,7 @@ nothing changes. The old fields are hidden in the dialog.
 | News Channel | An entire channel, with one slide per post. New posts appear automatically. |
 
 All three appear in the same list; they can be mixed and sorted by dragging the
-handle or using **up** and **down**. In total,
+handle or using the **up** and **down** buttons. In total,
 the stage displays a maximum of eight slides—a channel entry counts as including all
 the slides it contributes.
 
@@ -124,7 +124,7 @@ the slides it contributes.
 - With `Section Height`, the stage takes on the height of the section only if
   it stands alone within it. If there are other blocks in the same section, it retains
   its aspect ratio, and the blocks move up against it without any spacing.
-- The controls appear only starting with the second slide. On narrow
+- The controls only appear starting with the second slide. On narrow
   screens, the arrows are hidden; on those screens, you swipe instead.
 - A post that is deleted or is not visible to the reader
   takes only its own slide with it. The remaining slides stay in place.
@@ -146,7 +146,7 @@ along the alignment line. The panel on the right contains the catalog of buildin
 | Text | Text, size (**L**, **M**, **S**), Color. |
 | Label | Short text above a heading, Color. |
 | Buttons | Up to three buttons, as on the fixed slide. |
-| Image or Logo | From the media library or via URL, description, size: **S** one-third, **M** two-thirds, **L** the full width of the zone — no more than one-fifth, two-fifths, or three-fifths of the stage height (on mobile, **L** is just under half). To use a large image, make the zone wider (**Width**). Cutout images (PNG, SVG) work on any background. |
+| Image or Logo | From the media library or via URL, description, size: **S** one-third, **M** two-thirds, **L** the full width of the zone — no more than one-fifth, two-fifths, or three-fifths of the stage height, respectively (on mobile, **L** is just under half). To use a large image, make the zone wider (**Width**). Cutout images (PNG, SVG) work on any background. |
 | Icon | Symbol, size, color. |
 
 Additionally, for each building block: **Zone** (a 3×3 selection like the stage),

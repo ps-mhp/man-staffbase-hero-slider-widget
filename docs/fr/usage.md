@@ -15,7 +15,7 @@ fenêtre.
   vous pouvez déplacer une entrée vers un nouvel emplacement.
   Sous chaque titre figurent le type et l’identifiant, par exemple **Diapositive · 2
   boutons**, **Article d’actualité · Chaîne Technique** ou **Chaîne d’actualités · 3 derniers**.
-- **Au centre :** en haut, **Entrée 2 sur 3** avec la catégorie et quatre icônes :
+- **Au centre :** en haut, **Entrée 2 sur 3** avec le type et quatre icônes :
   **vers le haut**, **vers le bas**, **dupliquer**, **supprimer**. Votre nom
   apparaît lorsque vous passez la souris dessus. En dessous, en grand, la scène de l’
   entrée sélectionnée, en direct — chaque modification à droite est immédiatement visible,
@@ -56,13 +56,13 @@ fenêtre.
    déploie ses champs. Pour chaque bouton, sélectionnez la **destination** — **adresse**,
    **page** ou **article d’actualité** de Staffbase —, le **style** et, si
    nécessaire, une **icône**. Un bouton n’apparaît que si le libellé **et**
-   la destination sont renseignés. Sur le téléphone, la scène n’affiche pas la ligne du bas ni le premier
-   bouton : elle affiche l’en-tête, et la diapositive entière mène
+   la destination sont renseignés. Sur le téléphone, la scène n’affiche pas la ligne inférieure ni le premier
+   bouton : elle affiche uniquement le titre, et la diapositive entière mène
    à la destination du premier bouton ; les autres boutons restent visibles. Le contenu de la
-   ligne du bas ne doit donc pas comporter d’informations qui doivent absolument être lues
+   ligne inférieure ne doit donc pas comporter d’informations qu’il est impératif de lire
   .
 9. À droite, sous **Comportement**, réglez **Secondes par diapositive** sur `0` —
-   s’il s’agit d’une diapositive unique, il n’y a rien à modifier.
+   s’il s’agit d’une seule diapositive, il n’y a rien à modifier.
 10. Cliquez en haut à droite sur **Appliquer**.
 11. Enregistrez la page et vérifiez-la dans l’aperçu, une fois en mode plein écran
     et une fois dans une fenêtre étroite.
@@ -100,8 +100,8 @@ en haut de la barre permet de la fermer sans quitter l’éditeur.
    les cinquante derniers articles de la chaîne, les plus récents apparaissant en premier.
 5. Cliquez en haut sur **Bureau** : l’aperçu affiche l’image, le titre et
    le texte d’extrait exactement comme la diapositive apparaîtra par la suite. **Éditeur** vous ramène à l’écran précédent.
-6. En option, sous **Présentation** : vous pouvez définir votre propre **titre**, désactiver l’**affichage du résumé**
-   ou modifier le **libellé du bouton**. Le
+6. En option, sous **Présentation** : vous pouvez définir votre propre **titre**, désactiver l’**affichage du résumé
+  ** ou modifier le **libellé du bouton**. Le
    bouton renvoie toujours vers l’article lui-même.
 7. En option, sous **Support** : choisissez votre propre **fond d’image**. L’image de l’article est
    recadrée pour le fil d’actualité et ne s’affiche pas toujours correctement avec un fond d’image haut.
@@ -121,7 +121,7 @@ en haut de la barre permet de la fermer sans quitter l’éditeur.
    - **Uniquement les publications avec image** — activé par défaut. Sans image,
      la diapositive ne serait qu’une surface sombre avec du texte.
    - **Hashtags** — séparer les différents hashtags par des virgules ; une publication suffit si elle
-     en comporte un.
+     en contient un.
 7. Cochez **Bureau** en haut : l’aperçu affiche précisément les publications
    retenues par les filtres, à raison d’une diapositive par publication. Si l’aperçu reste vide,
    c’est que les filtres sont trop restrictifs.
@@ -142,7 +142,7 @@ est supprimé.
 3. Si la vidéo se trouve ailleurs : insérez plutôt son adresse via **Insérer l’adresse**
   . Elle doit commencer par `https://`
    et tous les lecteurs et lectrices doivent pouvoir visionner la vidéo sans avoir à se connecter
-  . Si elle se termine par `.mp4`, `.webm` ou `.mov`, le **Type** passe
+  . Si elle se termine par `.mp4`, `.webm` ou `.mov`, le champ **Type** passe
    automatiquement à **Vidéo** ; sinon, modifiez-le manuellement.
 4. Sous **Description de la vidéo**, indiquez ce que l’on voit, ou laissez
    ce champ vide si la vidéo est purement décorative.
@@ -150,13 +150,13 @@ est supprimé.
 
 La vidéo est lue en boucle et sans son, et uniquement tant que sa diapositive est
 affichée en premier. Si l’utilisateur a réduit l’animation dans le système, il verra sa première image
-fixe. Veillez à ce que le fichier soit léger — quelques mégaoctets pour quelques secondes —,
+figer. Veillez à ce que le fichier soit léger — quelques mégaoctets pour quelques secondes —,
 car il sera chargé à chaque consultation de la page.
 
 ## Ajouter une image pour le format portrait
 
 1. Enregistrez dans la
-   médiathèque un recadrage au format portrait du même motif.
+   médiathèque un extrait du même motif recadré en format portrait.
 2. Sélectionnez la diapositive concernée dans l’éditeur.
 3. Dans la ligne **Format portrait (facultatif)**, cliquez sur **Sélectionner une image ou une vidéo**
    ou sur une adresse via **Insérer une adresse**.

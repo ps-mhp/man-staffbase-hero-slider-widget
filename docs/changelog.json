@@ -1,6 +1,16 @@
 {
   "versions": [
     {
+      "version": "0.4.0-rc.20",
+      "date": "2026-12-01",
+      "entries": [
+        {
+          "type": "feat",
+          "text": "kein Abstand unter der Bühne als Vorgabe"
+        }
+      ]
+    },
+    {
       "version": "0.4.0-rc.18",
       "date": "2026-11-19",
       "entries": [
@@ -243,20 +253,6 @@
         {
           "type": "fix",
           "text": "senkrechtes Abschnitts-Padding im Designer nullen"
-        }
-      ]
-    },
-    {
-      "version": "0.4.0-rc.4",
-      "date": "2026-10-06",
-      "entries": [
-        {
-          "type": "feat",
-          "text": "Videos aus der Mediathek waehlen"
-        },
-        {
-          "type": "feat",
-          "text": "Folie zeigt Bild oder Video von einer Adresse"
         }
       ]
     }

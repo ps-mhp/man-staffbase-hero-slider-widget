@@ -5,8 +5,8 @@
 El editor se abre con la configuración del widget y ocupa toda la
 ventana.
 
-- **Barra de encabezado:** a la izquierda, **Cerrar**; junto a ella, el estado, que indica si hay
-  alguna entrada pendiente de guardar y cuántas. En el centro, los botones de cambio de modo
+- **Barra de encabezado:** a la izquierda, **Cerrar**; junto a él, el estado, que indica si hay
+  alguna entrada pendiente de guardar y cuántas. En el centro, los botones de
   **Editor** · **Ordenador** · **Tableta** · **Móvil**. A la derecha, **Deshacer**,
   **Rehacer** y **Ayuda**; en el extremo derecho, **Cancelar** y
   **Aplicar**.
@@ -29,8 +29,8 @@ ventana.
   configuración anterior del bloque.
 - **Ordenador de sobremesa**, **tableta** y **móvil** muestran la entrada seleccionada con el
   ancho correspondiente; las entradas de noticias se muestran como las diapositivas que se crean a partir de las
-  publicaciones; el panel permanece al lado. **Editor** vuelve al escenario grande
-  .
+  publicaciones; el panel permanece al lado. **Editor** te lleva de vuelta al
+  escenario grande.
 
 ## Configurar el escenario con una imagen
 
@@ -70,18 +70,18 @@ ventana.
 **Biblioteca como barra.** **Seleccionar imagen o vídeo** y **Reemplazar** abren
 la biblioteca como una barra junto al panel; su título indica el destino, por ejemplo,
 «Imagen para la diapositiva 2». Al hacer clic en una imagen —o pulsar Intro— se inserta
-allí. También puede arrastrar imágenes desde la barra directamente a cualquier campo de imagen,
+allí. También puedes arrastrar imágenes desde la barra directamente a cualquier campo de imagen,
 por ejemplo, a la fila **Formato vertical**: los campos adecuados se
 resaltan al arrastrar, y encima del destino aparece «Soltar aquí». Los vídeos solo se pueden
 insertar en diapositivas, no en los campos de imagen de una noticia. La tecla Escape o la flecha
-superior de la barra la cierran sin salir del editor.
+de la parte superior de la barra la cierran sin salir del editor.
 
 ## Crear varias diapositivas
 
-1. Abre la configuración y, con ello, el editor.
+1. Abre los ajustes y, con ello, el editor.
 2. Para cada diapositiva adicional, selecciona en **+ Nuevo** la opción **Diapositiva** y
-   rellénala como se ha indicado anteriormente. No es posible crear más de ocho diapositivas: nadie se molesta en
-   desplazarse tanto.
+   rellénala como se ha indicado anteriormente. No es posible crear más de ocho diapositivas; nadie se desplaza
+   tanto.
 3. Ordena las diapositivas arrastrando una de ellas por el controlador de la izquierda hasta la nueva posición
    o mediante los iconos **arriba** y **abajo** situados sobre el
    formulario. La primera diapositiva es la que se ve al cargar la página.
@@ -92,7 +92,7 @@ superior de la barra la cierran sin salir del editor.
 ## Mostrar una noticia concreta en el escenario
 
 1. Abre la configuración y, con ello, el editor.
-2. Haz clic en **+ Nuevo**, situado encima de la lista, y selecciona **Noticia**.
+2. Haz clic en **+ Nuevo**, encima de la lista, y selecciona **Noticia**.
    A la izquierda aparecerá una entrada con la indicación **Noticia** debajo del título.
 3. En **Canal**, selecciona el canal de noticias. Solo entonces podrás
    seleccionar la noticia.
@@ -103,7 +103,7 @@ superior de la barra la cierran sin salir del editor.
 6. Opcionalmente, en **Presentación**: puede introducir un **título** propio, desactivar la opción **Mostrar texto de resumen**
    o cambiar el **texto del botón**. El
    botón siempre lleva a la propia entrada.
-7. Opcionalmente, en **Medio**: una **imagen de fondo** personalizada. La imagen de la publicación está
+7. Opcionalmente, en **Medio**: una **imagen de fondo** propia. La imagen de la publicación está
    recortada para el feed y no siempre admite una imagen de fondo de gran tamaño.
 8. **Aplicar**, guardar y comprobar en la vista previa.
 

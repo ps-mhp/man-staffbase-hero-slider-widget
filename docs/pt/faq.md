@@ -27,7 +27,7 @@ formulário avisa se um endereço não for aceite.
 **Pergunta:** A imagem não ocupa toda a largura da janela.
 
 Resposta: Existem duas causas possíveis. Ou a opção **Largura total** (no editor,
-à direita, em **Apresentação**) está desativada, ou o widget está numa coluna ao lado de outros conteúdos.
+à direita, em **Formato**) está desativada, ou o widget está numa coluna ao lado de outros conteúdos.
 Coloque-o numa linha própria no topo da página.
 
 **Pergunta:** O texto não está onde começa o resto do conteúdo da página.
@@ -80,7 +80,7 @@ permanece com a publicação que selecionou.
 Resposta: A publicação foi eliminada, movida ou não está visível para o leitor.
 Apenas esse slide desapareceu; os restantes permanecem.
 
-**Pergunta:** A minha entrada do canal mostra menos slides do que os definidos.
+**Pergunta:** A minha entrada do canal mostra menos slides do que os configurados.
 
 Resposta: Na maioria das vezes, os filtros estão demasiado restritos. **Apenas publicações com imagem** é
 a predefinição — um canal sem imagens não apresenta, portanto, nada. Verifique a
@@ -128,23 +128,23 @@ pior do que nenhuma alteração. No editor, neste caso, aparece uma nota
 acima do palco. Na página publicada, esta nota não aparece; aí,
 não é possível alterar a configuração.
 
-**Pergunta:** Antes, havia uma faixa branca por cima do palco. Para onde foi?
+**Pergunta:** Antes havia uma faixa branca por cima do palco. Para onde foi?
 
 Resposta: A secção onde se encontra o palco mantém um
-espaço interno acima do seu primeiro bloco. Acima de um texto, isso é correto; acima de um palco, isso
-cria uma faixa branca entre o menu ou o caminho de navegação e a imagem. O palco
-compensa essa distância por si próprio, assim que se encontra na parte superior. Se houver
+espaço interno acima do seu primeiro bloco. Acima de um texto, isso é correto; acima de um palco,
+isso cria uma faixa branca entre o menu ou o caminho de navegação e a imagem. O palco
+compensa essa distância por si próprio, assim que fica na parte superior. Se houver
 outro bloco acima dele, a distância mantém-se tal como definida na página.
 
-**Pergunta:** Selecionei «Nenhum» em **Distância inferior**, mas ainda há
+**Pergunta:** Em **Distância inferior** está definido «Nenhuma», mas ainda há
 espaço por baixo do palco.
 
 Resposta: «Nenhum» elimina o espaçamento em relação ao bloco seguinte na mesma
 secção. Se o palco for o último bloco da sua secção, a
 secção termina de qualquer forma com ele. O espaço que ainda resta é o espaçamento interno
-da secção seguinte — esse pertence-lhe e pode ser alterado nas suas
-definições da secção. Se o conteúdo seguinte estiver na mesma secção
-que o palco, este encosta diretamente a ele com a opção «Nenhum».
+da secção seguinte — este pertence-lhe e pode ser alterado nas suas
+configurações da secção. Se o conteúdo seguinte estiver na mesma secção
+que o palco, este encosta-se diretamente a ele com a opção «Nenhum».
 
 **Pergunta:** Sem elementos de controlo — como é que se passa de página?
 
@@ -164,6 +164,6 @@ altere nesse local.
 **Pergunta:** No painel **Widget** aparece «Como antes». O que se aplica?
 
 Resposta: A configuração que o bloco já tinha. O editor não conseguiu ler com
-segurança a informação do campo antigo e, por isso, não apresenta nenhuma predefinição que
+segurança a informação do campo antigo e, por isso, não apresenta qualquer valor predefinido que
 talvez nem sequer se aplique. Assim que selecionar algo nesse local e confirmar, aplica-se
 a sua escolha.

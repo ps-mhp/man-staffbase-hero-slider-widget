@@ -17,7 +17,7 @@ okno.
   przycisków**, **Wpis z aktualności · Kanał Technika** lub **Kanał aktualności · 3 najnowsze**.
 - **Środek:** u góry **Wpis 2 z 3** z kategorią i czterema symbolami:
   **w górę**, **w dół**, **duplikuj**, **usuń**. Twoje imię
-  pojawia się po najechaniu myszką. Poniżej znajduje się duży podgląd
+  pojawia się po najechaniu myszką. Poniżej, w dużym formacie, widoczna jest scena
   wybranego wpisu na żywo — każda zmiana po prawej stronie jest natychmiast widoczna,
   animacje działają.
 - **Po prawej:** panel **Ustawienia**. Pierwsza zakładka służy do
@@ -25,7 +25,7 @@ okno.
   **wpis** lub **kanał** w przypadku wpisów z aktualności. W sekcji **Układ** znajdują się
   **wysokość**, **pełna szerokość**, **położenie** i **odstęp od dołu** całej
   sceny, a w sekcji **Zachowanie** – **sekundy na slajd** oraz **Pokaż elementy sterujące
-  **. **Jak dotychczas** oznacza: nieustalone na tym etapie, obowiązuje
+  **. **Jak dotychczas** oznacza: nie ustalono jeszcze tutaj, obowiązuje
   dotychczasowe ustawienie bloku.
 - **Komputer stacjonarny**, **tablet** i **urządzenie mobilne** wyświetlają wybrany wpis w
   odpowiedniej szerokości, a wpisy z aktualności jako slajdy utworzone z postów
@@ -82,7 +82,7 @@ u góry paska zamyka je bez opuszczania edytora.
 2. Dla każdej kolejnej slajdu wybierz pod **+ Nowy** opcję **Slajd** i
    wypełnij go tak jak powyżej. Nie można utworzyć więcej niż osiem slajdów — nikt nie przewija
    aż tak daleko.
-3. Zmień kolejność, przeciągając slajd za uchwyt po lewej stronie w nowe miejsce
+3. Zmieniaj kolejność, przeciągając slajd za uchwyt po lewej stronie w nowe miejsce
    lub korzystając z ikon **w górę** i **w dół** nad
    formularzem. Pierwszy slajd to ten, który jest widoczny po załadowaniu strony.
 4. Sprawdź po prawej stronie w sekcji **Zachowanie**, czy pole **Sekundy na slajd** jest puste
@@ -97,14 +97,14 @@ u góry paska zamyka je bez opuszczania edytora.
 3. W sekcji **Kanał** wybierz kanał aktualności. Dopiero wtedy można
    wybrać wpis.
 4. W sekcji **Wpis** wybierz żądany wpis. Do wyboru jest
-   pięćdziesiąt najnowszych wpisów z kanału, z najnowszymi na początku.
+   pięćdziesiąt najnowszych wpisów z kanału, z najnowszym na początku.
 5. Przełącz u góry na **Pulpit**: podgląd pokazuje zdjęcie, nagłówek i
    fragment tekstu dokładnie tak, jak będzie wyglądał później slajd. **Edytor** powoduje powrót.
 6. Opcjonalnie w sekcji **Wygląd**: można wprowadzić własny **nagłówek**, wyłączyć opcję **Pokaż fragment
    tekstu** lub zmienić **napis na przycisku**. Przycisk
    zawsze prowadzi do samego wpisu.
-7. Opcjonalnie w sekcji **Medium**: własna **szata graficzna**. Zdjęcie wpisu jest
-   przycięte na potrzeby kanału i nie zawsze dobrze prezentuje się w większym formacie.
+7. Opcjonalnie w sekcji **Medium**: własna **szata graficzna**. Zdjęcie wpisów jest
+   przycinane na potrzeby kanału i nie zawsze dobrze prezentuje się w większym formacie.
 8. **Zastosuj**, zapisz, sprawdź w podglądzie.
 
 ## Wyświetlanie wszystkich wpisów z kanału
@@ -116,8 +116,8 @@ u góry paska zamyka je bez opuszczania edytora.
 4. Ustaw **Liczbę wpisów** (domyślnie `3`, maksymalnie osiem).
 5. Wybierz **kolejność**: `Najnowsze najpierw` lub `Najstarsze najpierw`.
 6. W razie potrzeby włącz opcje w sekcji **Wybór**:
-   - **Tylko wyróżnione posty** — ogranicza wyświetlanie do treści
-     przypiętych w aktualnościach.
+   - **Tylko wyróżnione posty** — ogranicza wyświetlanie do treści przypiętych
+     w aktualnościach.
    - **Tylko posty ze zdjęciem** — domyślnie włączone. Bez zdjęcia
      na slajdzie pozostałaby tylko ciemna powierzchnia z tekstem.
    - **Hashtagi** — oddziel je przecinkami; wystarczy jeden post, jeśli zawiera
@@ -137,7 +137,7 @@ zostaje pominięte.
 2. W sekcji **Obraz lub wideo** kliknij **Wybierz obraz lub wideo** i
    wybierz wideo z biblioteki multimediów. Filmy są tam oznaczone symbolem
    odpowiadającym ich formatowi (np. `MP4`). Przejęta zostanie wersja przekonwertowana przez Staffbase
-   — działa on w każdej przeglądarce i zazwyczaj jest znacznie mniejszy niż
+   — działa w każdej przeglądarce i zazwyczaj jest znacznie mniejsza niż
    oryginał.
 3. Jeśli film znajduje się gdzie indziej: zamiast tego wstaw jego adres za pomocą opcji **Wstaw adres**
   . Musi on zaczynać się od `https://`,
@@ -153,10 +153,10 @@ na pierwszym miejscu. Użytkownicy, którzy w systemie ustawili mniejszą liczb�
 w postaci statycznego zdjęcia. Plik powinien być niewielki — kilka megabajtów na kilka sekund —,
 ponieważ jest on ładowany przy każdym wywołaniu strony.
 
-## Dodanie obrazu w orientacji pionowej
+## Dodaj obraz w formacie pionowym
 
-1. Umieść w bibliotece multimediów fragment tego samego motywu przycięty w
-   orientacji pionowej.
+1. Umieść w bibliotece fragment tego samego motywu przycięty w formacie
+   pionowym.
 2. W edytorze wybierz odpowiedni slajd.
 3. W wierszu **Format pionowy (opcjonalnie)** kliknij **Wybierz zdjęcie lub wideo
   ** lub, korzystając z opcji **Wstaw adres**, wprowadź adres.
@@ -173,8 +173,8 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
    wskazuje, o jaki rodzaj wpisu chodzi: **prezentacja**, **artykuł z aktualności** lub
    **kanał aktualności**.
 3. Zmień pola po prawej stronie. Za pomocą ikony **duplikuj** tworzona jest
-   kopia wybranego wpisu bezpośrednio obok niego, a za pomocą **usuń**
-   znika on. Przenoszenie, duplikowanie i usuwanie dotyczą wszystkich trzech typów
+   kopia wybranego wpisu bezpośrednio za nim, a za pomocą **usuń**
+   znika on. Przenoszenie, duplikowanie i usuwanie dotyczą wszystkich trzech rodzajów
    w równym stopniu. Gdy jest osiem wpisów, opcje **+ Nowy** i **duplikuj**
    są zablokowane.
 4. **Cofnij** i **Powtórz** W pasku nagłówkowym można cofać poszczególne
@@ -192,8 +192,8 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
    obecności obrazu — w przypadku wpisów z aktualnościami w podglądzie (**Desktop**).
 2. **Obraz nie zajmuje całej szerokości.** Czy widget znajduje się w
    kolumnie obok innych treści? W takim razie umieść go w osobnym wierszu.
-   W przeciwnym razie sprawdź, czy po prawej stronie w sekcji **Układ** jest włączona opcja **Pełna szerokość**
-  .
+   W przeciwnym razie sprawdź, czy po prawej stronie w sekcji **Układ** opcja **Pełna szerokość**
+   jest włączona.
 3. **Tekst nie jest wyrównany do linii wyboru.** Może to wynikać z
    odmiennej szerokości treści strony. Zgłoś ten przypadek, podając
    adres strony — widżet dostosowuje się do szerokości, którą sama strona
@@ -203,13 +203,13 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
    tekstu ręcznie.
 5. **Lista kanałów pozostaje pusta i pojawia się pole tekstowe na
    identyfikator.** Lista kanałów wiadomości była niedostępna. Proszę ponownie załadować
-   okno dialogowe; jeśli to nie pomoże, proszę wprowadzić identyfikator kanału. Znajduje się
+   okno dialogowe; jeśli to nie pomoże, proszę wpisać identyfikator kanału. Znajduje się
    on w adresie kanału w systemie CMS.
 6. **Na stronie brakuje slajdu z wiadomością.** Artykuł został usunięty,
   przeniesiony lub jest niewidoczny dla czytelnika. Pozostałe slajdy
   pozostają nienaruszone. Sprawdź wpis w podglądzie edytora.
-7. **Wpis w kanale zawiera mniej slajdów niż ustawiono.** Filtry są
-   zbyt wąskie — zazwyczaj **Tylko wpisy ze zdjęciem** w kanale bez zdjęć — lub
+7. **Wpis na kanale zawiera mniej slajdów niż ustawiono.** Filtry są
+   zbyt wąskie — najczęściej **Tylko wpisy ze zdjęciem** w przypadku kanału bez zdjęć — lub
    scena jest już zapełniona ośmioma slajdami.
 
 ## Swobodne projektowanie slajdu

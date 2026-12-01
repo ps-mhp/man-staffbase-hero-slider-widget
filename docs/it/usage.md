@@ -13,7 +13,7 @@ finestra.
 - **Elenco a sinistra:** tutte le voci nell’ordine della fase, sopra
   **+ Nuovo** e il numero di voci (“3 di 8”). Trascinando la maniglia a sinistra di una riga
   è possibile spostare una voce in una nuova posizione.
-  Sotto ogni titolo sono riportati la categoria e l’identificativo, ad esempio **Diapositiva · 2
+  Sotto ogni titolo sono riportati la categoria e il codice identificativo, ad esempio **Diapositiva · 2
   Pulsanti**, **Articolo di attualità · Canale Tecnica** o **Canale di attualità · 3 più recenti**.
 - **Al centro:** in alto **Voce 2 di 3** con la categoria e quattro icone:
   **su**, **verso il basso**, **duplica**, **elimina**. Il vostro nome
@@ -54,12 +54,12 @@ finestra.
 8. Opzionale: **sottotitolo** e fino a tre **pulsanti** (**Aggiungi pulsante**).
    I pulsanti sono visualizzati come elenco; cliccando su una riga
    si aprono i relativi campi. Per ogni pulsante, selezionate la **destinazione** — **indirizzo**,
-   **pagina** o **articolo di notizie** da Staffbase —, lo **stile** e, se
+   **pagina** o **articolo della newsletter** di Staffbase —, lo **stile** e, se
    necessario, un **simbolo**. Un pulsante appare solo se l’etichetta **e**
    la destinazione sono state compilate. Sul telefono, la diapositiva non mostra la riga inferiore e il primo
    pulsante: lì compare solo il titolo, e l’intera diapositiva rimanda
    alla destinazione del primo pulsante; gli altri pulsanti rimangono visibili. Ciò che è scritto nella
-   riga inferiore non dovrebbe quindi essere qualcosa che deve essere necessariamente letto
+   riga inferiore non dovrebbe quindi essere qualcosa che debba essere necessariamente letto
   .
 9. A destra, sotto **Comportamento**, impostare **Secondi per diapositiva** su `0` —
    nel caso di una singola diapositiva non c’è nulla da modificare.
@@ -117,7 +117,7 @@ in alto nella barra la chiude senza uscire dall’editor.
 5. Selezionare l’**Ordine**: `Più recenti prima` o `Più vecchi prima`.
 6. Se necessario, attivare le opzioni sotto **Selezione**:
    - **Solo post in evidenza** — limitato a ciò che è
-     fissato in primo piano nelle notizie.
+     appuntato nelle notizie.
    - **Solo post con immagine** — attivato per impostazione predefinita. Senza immagine,
      la diapositiva risulterebbe solo una superficie scura con del testo.
    - **Hashtag** — separare più hashtag con una virgola; è sufficiente un post se
@@ -150,7 +150,7 @@ viene tralasciato.
 
 Il video viene riprodotto in silenzio e in loop, e solo finché la relativa diapositiva è in primo
 piano. Chi ha impostato una animazione ridotta nel sistema vedrà la prima immagine
-fissa. Mantenete il file di piccole dimensioni — pochi megabyte per alcuni secondi —,
+fissa. Mantenete il file di dimensioni ridotte — pochi megabyte per alcuni secondi —,
 poiché verrà caricato ad ogni visualizzazione della pagina.
 
 ## Inserire un’immagine per il formato verticale
@@ -216,7 +216,7 @@ poiché verrà caricato ad ogni visualizzazione della pagina.
 
 1. Selezionate la diapositiva a sinistra e, a destra nella scheda **Diapositiva**, alla voce **Struttura**,
    **Personalizzata**. Ciò che la diapositiva conteneva già — titolo, sottotitolo,
-   pulsanti — apparirà quindi come elementi in basso a sinistra.
+   pulsanti — apparirà quindi come elementi modulari in basso a sinistra.
 2. Trascinate un elemento dal catalogo a destra su una zona dell’area di lavoro.
    Durante il trascinamento, la zona su cui rilasciate il mouse viene evidenziata. Senza trascinare:
    cliccate sull’elemento, che apparirà in basso a sinistra.

@@ -4,7 +4,7 @@
 
 Risposta: Alla diapositiva manca l'immagine. Le diapositive senza immagine non vengono visualizzate: una
 superficie vuota e scura non sarebbe distinguibile da un errore sulla pagina.
-Apri l’editor e seleziona un’immagine alla voce **Immagine o video**
+Apri l’editor e seleziona un’immagine nella sezione **Immagine o video**
 oppure inserisci un indirizzo.
 
 **Domanda:** Ho inserito l’indirizzo di un video, ma la diapositiva mostra solo
@@ -20,7 +20,7 @@ non è stato accettato — deve iniziare con `https://`.
 non viene visualizzata.
 
 Risposta: Il pulsante richiede **entrambi** — didascalia e destinazione. Finché
-uno dei campi è vuoto, non viene visualizzato. Per quanto riguarda l’indirizzo,
+uno dei campi è vuoto, non viene visualizzato. Per un indirizzo libero
 sono validi solo `https://…`, `mailto:…`, `tel:…` e percorsi come `/content/…`; il
 modulo avvisa se un indirizzo non viene accettato.
 
@@ -122,7 +122,7 @@ lasciare lo spazio vuoto.
 
 Risposta: L’impostazione ha effetto solo se si verificano tre condizioni: la pagina ha
 effettivamente una barra di navigazione, la barra si trova nella parte superiore della pagina e
-non vi è altro contenuto sopra di essa. Se una di queste condizioni non è soddisfatta, la
+non c’è altro contenuto sopra di essa. Se una di queste condizioni non è soddisfatta, la
 palcoscenico sotto la barra di navigazione — una barra di navigazione al centro della pagina sarebbe
 peggiore che non avere alcuna modifica. Nell’editor, in questo caso, compare un avviso
 sopra il palcoscenico. Sulla pagina pubblicata non compare; lì
@@ -136,15 +136,15 @@ si crea così una striscia bianca tra il menu o il percorso di navigazione e l�
 compensa autonomamente questa distanza non appena si trova in cima. Se sopra di essa
 c’è un altro blocco, la distanza rimane quella impostata dalla pagina.
 
-**Domanda:** Ho selezionato «Nessuno» in **Distanza inferiore**, ma sotto la scena c’è
-ancora spazio.
+**Domanda:** In **Distanza inferiore** è impostato «Nessuna», ma sotto la scena c’è ancora
+spazio.
 
 Risposta: «Nessuno» elimina la distanza dal blocco successivo nella stessa
 sezione. Se il palco è l’ultimo blocco della sua sezione, la
 sezione termina comunque con esso. Lo spazio che rimane è la distanza interna
-della sezione successiva — appartiene a quest’ultima e può essere modificata nelle sue
+della sezione seguente — appartiene a quest’ultima e può essere modificata nelle sue
 impostazioni della sezione. Se il contenuto successivo si trova nella stessa sezione
-della diapositiva, con l’opzione «Nessuno» si collega direttamente ad essa.
+del palco, con «Nessuno» si allinea direttamente ad esso.
 
 **Domanda:** Senza elementi di controllo — come si sfoglia allora?
 

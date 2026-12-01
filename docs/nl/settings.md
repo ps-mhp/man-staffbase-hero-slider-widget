@@ -18,10 +18,10 @@ item, en alle instellingen rechts in het paneel **Instellingen** — tabblad
 | --- | --- |
 | Hoogte | `Sectiehoogte` is standaard ingesteld. Daarnaast `Klein (320–420 px)`, `Gemiddeld (420–560 px)`, `Groot (560–720 px)` en `Schermhoogte`. |
 | Volledige breedte | Indien ingeschakeld (standaardinstelling) strekt de afbeelding zich uit over de volledige vensterbreedte, terwijl de tekst op de uitlijningslijn van de pagina blijft. Indien uitgeschakeld blijft het podium binnen de inhoudskolom. |
-| Positie | `Na de broodkruimels` is de standaardinstelling: het podium begint onder de broodkruimelrij. `Voor de broodkruimels` plaatst het podium gelijk met het menu en verschuift de broodkruimels eronder. Dit geldt alleen als het paneel bovenaan de pagina staat en de pagina überhaupt broodkruimels heeft. |
-| Afstand onderaan | `Standaard` is de standaardinstelling: onder het paneel blijft de afstand die de pagina tussen haar blokken aanhoudt. `Geen` zorgt ervoor dat het volgende blok direct aansluit — bij „Voor de broodkruimels“ direct onder de broodkruimels. |
+| Positie | `Na de broodkruimels` is de standaardinstelling: het podium begint onder de broodkruimelrij. `Voor de broodkruimels` plaatst het podium gelijk met het menu en verschuift de broodkruimels eronder. Dit is alleen van toepassing als het paneel bovenaan de pagina staat en de pagina überhaupt broodkruimels heeft. |
+| Afstand onderaan | `Geen` is de standaardinstelling: het volgende blok sluit direct aan — bij „Voor de broodkruimels“ direct onder de broodkruimels. `Afstand van de pagina` houdt onder het paneel dezelfde afstand aan die de pagina tussen haar blokken aanhoudt. |
 
-### Paneel „Instellingen“, tabblad „Gedrag“
+### Paneel „Instellingen”, tabblad „Gedrag”
 
 | Instelling | Beschrijving |
 | --- | --- |
@@ -70,7 +70,7 @@ dia’s die het bijdraagt.
 | Staand formaat | Optioneel. Wordt weergegeven op smalle, staande schermen. Ontbreekt dit, wordt overal het liggende formaat gebruikt. |
 | Kop | Houd het kort: tot ongeveer 24 tekens blijft het op één regel. |
 | Ondertitel | Optioneel, één tot twee regels. |
-| Knoppen | Optioneel, maximaal drie per dia. Worden weergegeven als lijst met stijl en bestemming; een klik opent de velden van een knop. Naar boven/beneden, dupliceren en verwijderen via de pictogrammen boven de velden. Een knop verschijnt alleen als de tekst en de bestemming zijn ingevuld. Alleen bij handmatig onderhouden dia’s; nieuwsdia’s krijgen hun knop uit het bericht. |
+| Knoppen | Optioneel, maximaal drie per dia. Worden weergegeven als lijst met stijl en bestemming; een klik opent de velden van een knop. Naar boven/beneden, dupliceren en verwijderen via de pictogrammen boven de velden. Een knop verschijnt alleen als de tekst en de bestemming zijn ingevuld. Alleen bij handmatig bijgewerkte dia’s; nieuwsdia’s krijgen hun knop uit het bericht. |
 | Bestemming | **Adres** (`https://…`, `mailto:…`, `tel:…` of een pad zoals `/content/…`), **pagina** uit Staffbase of **nieuwsbericht** uit Staffbase (eerst kanaal, dan bericht). Andere adressen, zoals `javascript:`, worden niet overgenomen. |
 | Stijl | **Rood gevuld** (hoofdactie, standaard), **Wit gevuld**, **Witte omtrek** of **Tekstlink**. Nieuwe knoppen vanaf de tweede beginnen als omtrek, zodat er geen twee rode vlakken naast elkaar staan. |
 | Pictogram | Optioneel: pijl, hoek, externe link, downloaden, afspelen, document, kalender, e-mail, telefoon of informatie. Bij gebruik van een pictogram verschijnt **pictogram staat**: voor of na de tekst. |
@@ -105,7 +105,7 @@ dia’s die het bijdraagt.
 
 - **Hoogte** fungeert als grens, niet als vaste hoogte: het podium is op brede
   schermen 21:9 en op smalle schermen 4:3 en wordt alleen aan de randen van het
-  geselecteerde niveau vastgezet.
+  geselecteerde niveau vastgeklemd.
 - `Schermhoogte` vult de zichtbare zijde minus de koptekst,
   maar minimaal 420 px.
 - **Seconden per dia** is pas vanaf de tweede dia van toepassing.
@@ -125,7 +125,7 @@ dia’s die het bijdraagt.
   het daarin alleen staat. Met andere blokken in dezelfde sectie behoudt het
   zijn beeldverhouding, en de blokken schuiven zonder tussenruimte tegen het podium aan.
 - De bedieningselementen verschijnen pas vanaf de tweede dia. Op smalle
-  schermen worden de pijltjes verborgen; daar wordt geveegd.
+  schermen zijn de pijltjes verborgen; daar wordt geveegd.
 - Een bericht dat wordt verwijderd of dat niet zichtbaar is voor de lezer,
   neemt alleen zijn eigen dia mee. De overige dia’s blijven staan.
 - Nieuwsdia’s volgen de taal van de lezer, voor zover het bericht
@@ -174,5 +174,5 @@ aangeboden.
 **Op mobiel** staan de zones in leesvolgorde onder elkaar (linksboven, boven
 midden, rechtsboven, midden links …; een samengevoegde zone op de plaats
 van haar linkerbovenhoek); naar rechts uitgelijnde elementen verschuiven naar links,
-middenuitgelijnde blijven in het midden, knoppen blijven knoppen. Wat op de telefoon te veel is, wordt met **Mobiel verbergen**
+midden uitgelijnde elementen blijven in het midden, knoppen blijven knoppen. Wat op de telefoon te veel is, wordt met **Mobiel verbergen**
 verborgen; dit kan hierboven worden gecontroleerd met **Mobiel**.

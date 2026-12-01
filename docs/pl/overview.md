@@ -12,8 +12,8 @@ strona główna może również wyświetlać **wpisy z aktualności**:
 
 - **Wpis z aktualności** — konkretny wpis jako slajd. Zdjęcie, nagłówek
   i zapowiedź pochodzą z wpisu, a przycisk prowadzi do niego.
-- **Kanał wiadomości** — cały kanał, jeden slajd na każdy wpis. Liczbę slajdów,
-  kolejność oraz filtry można dostosować. Gdy w
+- **Kanał wiadomości** — cały kanał, jedna slajd na każdy wpis. Liczbę,
+  kolejność i filtry można dostosować. Gdy w
   kanale pojawi się nowy wpis, automatycznie trafia on na scenę.
 
 Te trzy rodzaje znajdują się na tej samej liście i można je dowolnie łączyć oraz
@@ -43,10 +43,10 @@ artykuły z kanału.
   Podtytuł i pierwszy przycisk są tam ukryte — zamiast tego
   dotknięcie w dowolnym miejscu slajdu prowadzi do celu pierwszego przycisku. Dla
   czytników ekranu jego etykieta pozostaje nazwą tego linku. Pozostałe
-  przyciski pozostają widoczne jako przyciski. Jeśli slajd nie ma celu, nie można
-  go również dotknąć.
+  przyciski pozostają widoczne jako przyciski. Jeśli slajd nie ma celu, nie
+  można go również dotknąć.
 - Użytkownicy, którzy w systemie operacyjnym włączyli opcję „Ogranicz ruchy”, nie widzą
-  samoczynnej zmiany slajdów ani przejścia — widzą jedynie elementy sterujące.
+  samoczynnej zmiany slajdów ani przejścia — widzą tylko elementy sterujące.
 - Slajdy z sekcji „Aktualności” wyglądają jak każdy inny slajd. To, że treść pochodzi
   z artykułu, nie jest widoczne z zewnątrz.
 

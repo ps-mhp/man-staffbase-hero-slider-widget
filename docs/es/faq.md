@@ -10,7 +10,7 @@ o introduce una dirección.
 **Pregunta:** He introducido una dirección de vídeo, pero la diapositiva solo muestra
 un área oscura.
 
-Respuesta: Por lo general, el vídeo no se puede reproducir sin iniciar sesión, o bien **Tipo** aparece
+Respuesta: Normalmente, el vídeo no se puede reproducir sin iniciar sesión, o bien **Tipo** aparece
 como **Imagen** porque la dirección no tiene extensión. Abre la dirección en
 una ventana privada del navegador: si allí no se reproduce, los
 lectores tampoco lo verán. Un mensaje justo debajo del campo indica que la dirección
@@ -33,7 +33,7 @@ Colóquelo en una línea propia en la parte superior de la página.
 **Pregunta:** El texto no aparece donde comienza el resto del contenido de la página.
 
 Respuesta: El área de trabajo se ajusta al ancho de contenido que indica la página.
-Si difiere, comunique el caso indicando la dirección de la página.
+Si difiere, notifique el caso indicando la dirección de la página.
 
 **Pregunta:** En lugar del editor, veo un campo de texto «Entradas» con
 llaves en su interior.
@@ -123,7 +123,7 @@ Respuesta: La configuración solo se aplica si se cumplen tres condiciones: la p
 una barra de navegación, la barra está situada en la parte superior de la página y
 no hay ningún otro contenido por encima de ella. Si no se cumple alguna de estas condiciones, la
 escena debajo de la ruta de navegación; una ruta de navegación en el centro de la página sería
-peor que no haber realizado ningún cambio. En el editor, en este caso aparece una nota
+peor que no haber realizado ningún cambio. En el editor, en este caso, aparece una nota
 encima de la escena. En la página publicada no aparece; allí
 no se puede modificar la configuración.
 
@@ -135,15 +135,15 @@ se crea así una franja blanca entre el menú o la ruta de navegación y la imag
 compensa este espacio por sí mismo en cuanto se sitúa en la parte superior. Si hay
 otro bloque encima de él, el espacio se mantiene tal y como lo establece la página.
 
-**Pregunta:** He seleccionado «Ninguno» en **Espacio inferior**, pero debajo del escenario
-sigue habiendo espacio.
+**Pregunta:** En **Espacio inferior** aparece «Ninguno», pero debajo del escenario todavía hay
+espacio.
 
-Respuesta: «Ninguno» elimina el espacio con respecto al siguiente bloque de la misma
+Respuesta: «Ninguno» elimina el espacio respecto al siguiente bloque de la misma
 sección. Si el escenario es el último bloque de su sección, la
 sección termina de todos modos con él. El espacio que queda entonces es el espacio interior
 de la sección siguiente —le pertenece a esta y se puede modificar en sus
 ajustes de sección. Si el contenido siguiente se encuentra en la misma sección
-que la diapositiva, con la opción «Ninguno» se une directamente a ella.
+que la diapositiva, se une directamente a ella con la opción «Ninguno».
 
 **Pregunta:** Sin controles de navegación, ¿cómo se pasa de una diapositiva a otra?
 

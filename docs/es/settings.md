@@ -18,14 +18,14 @@ seleccionada, y todos los ajustes a la derecha en el panel **Ajustes** — pesta
 | --- | --- |
 | Altura | La `altura de sección` está preestablecida. Junto a ella, `Pequeña (320–420 px)`, `Mediana (420–560 px)`, `Grande (560–720 px)` y `Altura de pantalla`. |
 | Ancho completo | Si está activada (ajuste predeterminado), la imagen ocupa todo el ancho de la ventana, mientras que el texto se mantiene alineado con la línea de alineación de la página. Si está desactivada, el escenario permanece dentro de la columna de contenido. |
-| Posición | La opción predeterminada es `Después de la ruta de navegación`: el escenario comienza debajo de la línea de la ruta de navegación. La opción `Antes de la ruta de navegación` lo coloca alineado justo debajo del menú y desplaza la ruta de navegación hacia abajo. Solo se aplica si el panel se encuentra en la parte superior de la página y esta cuenta con una ruta de navegación. |
-| Espacio inferior | La opción predeterminada es `Estándar`: debajo del panel se mantiene el espacio que la página deja entre sus bloques. «Ninguno» hace que el bloque siguiente se coloque directamente a continuación; en el caso de «Delante de la ruta de navegación», directamente debajo de la ruta de navegación. |
+| Posición | La opción predeterminada es `Después de la ruta de navegación`: el escenario comienza debajo de la línea de la ruta de navegación. La opción `Antes de la ruta de navegación` lo coloca alineado justo debajo del menú y desplaza la ruta de navegación hacia abajo. Solo se aplica si el panel se encuentra en la parte superior de la página y esta tiene ruta de navegación. |
+| Espaciado inferior | La opción predeterminada es `Ninguno`: el bloque siguiente se coloca directamente a continuación; en el caso de «Antes de la ruta de navegación», justo debajo de la ruta de navegación. «Espaciado de la página» mantiene debajo del panel el mismo espaciado que la página establece entre sus bloques. |
 
 ### Panel «Configuración», pestaña «Comportamiento»
 
-| Ajuste | Descripción |
+| Configuración | Descripción |
 | --- | --- |
-| Segundos por diapositiva | El valor predeterminado es `5`; se admiten valores entre `0` y `30`; también se admiten números decimales. `0` detiene el escenario; entonces solo se puede pasar de diapositiva a diapositiva con las flechas y las líneas; y si los controles están desactivados, solo con el deslizamiento y las teclas de flecha. Dejar en blanco significa: como hasta ahora. |
+| Segundos por diapositiva | El valor predeterminado es `5`; se admiten valores de `0` a `30`; también se admiten números decimales. Si se establece en `0`, el escenario se detiene; entonces solo se puede pasar de diapositiva a diapositiva con las flechas y las líneas; y, si los controles están desactivados, solo con gestos de deslizamiento y las teclas de flecha. Dejar en blanco significa: como hasta ahora. |
 | Mostrar controles | Si está activado (ajuste predeterminado), aparecen las flechas y las líneas. Si están desactivados, ambos desaparecen; se sigue pasando de diapositiva en diapositiva con el deslizamiento y las teclas de flecha, y el tiempo establecido por diapositiva sigue sin cambios. |
 
 ### Escenarios existentes
@@ -60,7 +60,7 @@ diapositivas que aporta.
 | Fondo | **Imagen o vídeo** (un archivo, véase más abajo) o **animación**: un patrón en movimiento formado por cuadrados en los colores de MAN, que dibuja el propio widget. Una animación se adapta a cualquier tamaño de escenario, no necesita formato vertical y no carga nada adicional. |
 | Patrón | Solo en el caso de la animación. Angular: **Ola** (cuadrados finos por los que recorre una ola y los eleva), **Cuadrícula** (cuadrícula tranquila con una franja de luz que se desplaza), **Módulos** (módulos distribuidos de forma dispersa que pulsan). Redondos: **Puntos** (puntos finos que se elevan formando un ondulado), **Líneas** (curvas de nivel fluidas, algunas en rojo), **anillos** (anillos de puntos que se extienden suavemente desde la derecha), **corriente** (partículas que giran y se desplazan). La parte del texto de la izquierda —en la parte inferior del teléfono— siempre permanece libre. |
 | Fondo | Solo en animación. **Opaco**, **75 %**, **50 %**, **25 %** o **Transparente**: por debajo se ve la sección que hay detrás; los patrones y la tipografía se mantienen intensos. |
-| Color de fondo | Solo en animación. **Oscuro** (antracita) o **Claro** (blanco). La letra se vuelve automáticamente blanca o antracita, según lo que resulte más legible sobre el fondo visible, incluso si el fondo es translúcido sobre una sección de color. |
+| Color de fondo | Solo en animación. **Oscuro** (antracita) o **Claro** (blanco). La letra se vuelve automáticamente blanca o antracita, según lo que resulte más legible sobre el fondo visible, incluso con un fondo translúcido sobre una sección de color. |
 | Velocidad | Solo en animación. **Lenta** (una repetición en 20 segundos) o **Rápida** (12 segundos). Si está activada la opción «Reducir movimiento» del dispositivo, la animación se detiene. |
 | Acentos rojos | Solo en animación. Interruptor: los elementos rojos se desplazan con la animación —aproximadamente uno de cada cien en el campo; en el caso de líneas y anillos, líneas o anillos completos individuales—. |
 | Imagen o vídeo | Obligatorio si el fondo es una **imagen o un vídeo**. De la biblioteca multimedia o mediante una dirección (`https://…`). Horizontal, con un ancho mínimo de 1920 píxeles. Si no hay imagen ni vídeo, no se muestra la diapositiva. |
@@ -146,7 +146,7 @@ línea de alineación. En el panel de la derecha se encuentra el catálogo de bl
 | Texto | Texto, tamaño (**L**, **M**, **S**), color. |
 | Etiqueta | Texto breve sobre un título, color. |
 | Botones | Hasta tres botones, igual que en la diapositiva fija. |
-| Imagen o logotipo | De la biblioteca multimedia o mediante dirección, descripción, tamaño: **S** un tercio, **M** dos tercios, **L** todo el ancho de la zona — como máximo una quinta parte, dos quintas partes o tres quintas partes de la altura del escenario (en dispositivos móviles, con **L**, poco menos de la mitad). Para una imagen grande, amplía la zona (**Ancho**). Las imágenes con fondo transparente (PNG, SVG) se ven bien sobre cualquier fondo. |
+| Imagen o logotipo | De la biblioteca multimedia o mediante URL, descripción, tamaño: **S** un tercio, **M** dos tercios, **L** todo el ancho de la zona — como máximo una quinta parte, dos quintas partes o tres quintas partes de la altura del escenario (en dispositivos móviles, con **L**, poco menos de la mitad). Para una imagen grande, amplía la zona (**Ancho**). Las imágenes con fondo transparente (PNG, SVG) se ven bien sobre cualquier fondo. |
 | Icono | Símbolo, tamaño, color. |
 
 Además, para cada módulo: **Zona** (una selección de 3×3 como el escenario),

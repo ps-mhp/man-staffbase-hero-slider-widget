@@ -69,7 +69,6 @@ Liczba osiem dotyczy wszystkich slajdów łącznie: wpis kanału zawierający pi
 pozwala na dodanie obok niego tylko trzech kolejnych slajdów.
 
 **Pytanie:** Czy muszę aktualizować scenę, gdy w sekcji wiadomości pojawi się nowy wpis?
-Odpowiedź:
 
 Odpowiedź: W przypadku wpisu z **kanału wiadomości** — nie — zawsze wyświetla on aktualne
 wpisy z kanału zgodnie z ustawionymi filtrami. Natomiast wpis **„Wpis z wiadomości”**
@@ -106,8 +105,8 @@ strony?
 
 Odpowiedź: Tłumaczone są wszystkie teksty napisane samodzielnie: nagłówek,
 podtytuł, etykieta przycisku i opis obrazu na slajdzie,
-a także nadpisany tytuł i etykieta wpisu z aktualnościami.
-Obrazy, linki, kanały, filtry i kolejność pozostają niezmienione.
+a także nadpisany tytuł i etykieta wpisu w sekcji aktualności.
+Obrazy, linki docelowe, kanały, filtry i kolejność pozostają niezmienione.
 
 **Pytanie:** Wpisy w sekcji aktualności na przetłumaczonej stronie zawierają inne teksty niż w
 języku źródłowym — czy to błąd?
@@ -128,7 +127,7 @@ gorsze niż brak jakiejkolwiek zmiany. W edytorze w takim przypadku pojawia się
 nad sceną. Na opublikowanej stronie nie jest ona widoczna; tam
 nie można zmienić tego ustawienia.
 
-**Pytanie:** Nad sceną był kiedyś biały pasek. Gdzie się podział?
+**Pytanie:** Nad sceną znajdował się wcześniej biały pasek. Gdzie się podział?
 
 Odpowiedź: Sekcja, w której znajduje się scena, zachowuje nad swoim pierwszym blokiem
 odstęp wewnętrzny. W przypadku tekstu jest to właściwe, ale w przypadku sceny powoduje to
@@ -136,15 +135,15 @@ powstanie białego paska między menu lub ścieżką nawigacyjną a obrazem. Sce
 sama wyrównuje ten odstęp, gdy tylko znajdzie się na samym szczycie. Jeśli nad nią
 znajduje się inny blok, odstęp pozostaje taki, jak ustalono na stronie.
 
-**Pytanie:** Wybrałem opcję „Brak” w polu **Odstęp od dołu**, ale pod sceną
-nadal jest miejsce.
+**Pytanie:** W polu **Odstęp od dołu** widnieje „Brak”, ale pod sceną jest jeszcze
+miejsce.
 
 Odpowiedź: Opcja „Brak” usuwa odstęp od następnego bloku w tej samej
 sekcji. Jeśli scena jest ostatnim blokiem swojej sekcji, sekcja ta
-i tak kończy się wraz z nią. Pozostała przestrzeń to odstęp wewnętrzny
+i tak kończy się wraz z nią. Miejsce, które pozostaje, to odstęp wewnętrzny
 następnej sekcji — należy on do niej i można go zmienić w jej
 ustawieniach sekcji. Jeśli następująca treść znajduje się w tej samej sekcji
-co scena, przy „Brak” przylega do niej bezpośrednio.
+co scena, przylega do niej bezpośrednio przy ustawieniu „Brak”.
 
 **Pytanie:** Bez elementów sterujących — jak w takim razie przewijać?
 
@@ -156,14 +155,14 @@ sama scena staje się wybieralna, gdy tylko brakuje elementów sterujących.
 oknie dialogowym Staffbase już ich nie widzę.
 
 Odpowiedź: Znajdują się one w edytorze po prawej stronie w panelu **Widget**: wysokość, pełna szerokość,
-położenie i odstęp na dole w sekcji **Układ**, sekund na slajd oraz
-elementy sterujące w sekcji **Zachowanie**. Przycisk **Anuluj** cofa te
-ustawienia. Dotychczasowe ustawienia pozostają ważne, dopóki ich tam
+położenie i odstęp na dole w sekcji **Układ**, sekundy na slajd oraz
+elementy sterujące w sekcji **Zachowanie**. Przycisk **Anuluj** powoduje cofnięcie tych
+ustawień. Dotychczasowe ustawienia pozostają ważne, dopóki ich tam
 nie zmienisz.
 
 **Pytanie:** W panelu **Widget** widnieje napis „Tak jak dotychczas”. Co to oznacza?
 
-Odpowiedź: Ustawienie, które blok miał już wcześniej. Edytor nie mógł
-prawidłowo odczytać danych ze starego pola i dlatego nie wyświetla domyślnej wartości, która
-być może w ogóle nie ma zastosowania. Gdy tylko wybierzesz tam coś i zatwierdzisz, obowiązuje
-Twój wybór.
+Odpowiedź: Ustawienie, które blok miał już wcześniej. Edytor nie mógł poprawnie odczytać
+danych ze starego pola i dlatego nie wyświetla domyślnej wartości, która
+być może w ogóle nie ma zastosowania. Gdy tylko wybierzesz tam coś i zatwierdzisz,
+obowiązuje Twój wybór.

@@ -13,7 +13,7 @@ a dark area.
 Answer: Usually, the video isn’t accessible without logging in, or **Type** is set
 to **Image** because the URL lacks an extension. Open the URL in
 a private browser window: if it doesn’t play there, the
-readers won’t be able to see it either. A message directly below the field indicates that the address
+readers won’t see it either. A message directly below the field indicates that the address
 was not accepted—it must begin with `https://`.
 
 **Question:** I entered a label for the button, but
@@ -99,7 +99,7 @@ strangely cropped?
 
 Answer: Article images are cropped for the feed format, not for a
 full-screen stage. In the entry, under **Override Stage Image**,
-upload your own image that is landscape and at least 1920 px wide.
+upload your own image that is landscape orientation and at least 1920 px wide.
 
 **Question:** What happens to the stage when the
 page is automatically translated?
@@ -123,7 +123,7 @@ leaving the slide blank.
 Answer: This setting only takes effect if three conditions are met: the page has
 a breadcrumb trail at all, the stage is positioned at the very top of the page, and
 there is no other content above it. If any of these conditions are not met, the
-stage remains below the breadcrumbs—a breadcrumb bar in the middle of the page would be
+stage will remain below the breadcrumbs—a breadcrumb bar in the middle of the page would be
 worse than no change at all. In the editor, a note appears
 above the stage in this case. It does not appear on the published page; there,
 the setting cannot be changed.
@@ -136,17 +136,17 @@ it creates a white strip between the menu or breadcrumbs and the image. The stag
 compensates for this spacing on its own as soon as it is positioned at the very top. If there is
 another block above it, the spacing remains as set by the page.
 
-**Question:** I selected “None” for **Bottom Spacing**, but there is
-still space below the stage.
+**Question:** Under **Bottom Spacing**, it says “None,” but there is still
+space below the stage.
 
 Answer: “None” removes the spacing from the next block in the same
 section. If the stage is the last block in its section, the
-section ends with it anyway. Any remaining space is the internal spacing
+section ends with it anyway. Any space that remains is the inner spacing
 of the following section—it belongs to that section and can be adjusted in its
 section settings. If the following content is in the same section
 as the slide, it will connect directly to it with “None.”
 
-**Question:** Without controls—how do you navigate through the slides?
+**Question:** Without controls—how do you navigate then?
 
 Answer: Swipe with your finger, use the arrow keys to turn the pages, or let it happen automatically:
 the set time per slide runs unchanged. For the keyboard, the
@@ -155,7 +155,7 @@ stage itself becomes selectable as soon as the controls are missing.
 **Question:** Where did the height, full width, and seconds per slide go? I
 can’t find them in the Staffbase dialog anymore.
 
-Answer: They’re located in the **Widget** panel on the right side of the editor: Height, Full Width,
+Answer: They’re in the **Widget** panel on the right side of the editor: Height, Full Width,
 Position, and Spacing at the bottom under **Design**, seconds per slide and
 controls under **Behavior**. Clicking **Cancel** resets them to their
 previous settings. The previous settings remain in effect until you

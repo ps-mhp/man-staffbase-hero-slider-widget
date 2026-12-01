@@ -2,7 +2,7 @@
 
 Tout est géré dans l'éditeur, qui s'affiche automatiquement à l'ouverture des paramètres
 : les entrées à gauche, au centre la scène de l'entrée sélectionnée
-en grand, tous les paramètres à droite dans le panneau **Paramètres** — onglet
+en grand format, et tous les paramètres à droite dans le panneau **Paramètres** — onglet
 **Diapositive** (ou **Contribution**, **Chaîne**) pour l’entrée, **Mise en page** et
 **Comportement** pour l’ensemble de la scène. En l’absence d’entrée, ce panneau s’intitule **Widget**. Dans la boîte de dialogue de Staffbase, seul le champ de texte
 « Entrées » derrière l’éditeur ; il s’agit de la version brute et il n’est pas nécessaire de la modifier
@@ -17,16 +17,16 @@ en grand, tous les paramètres à droite dans le panneau **Paramètres** — ong
 | Paramètre | Description |
 | --- | --- |
 | Hauteur | `Hauteur de section` est sélectionné par défaut. À côté : `Petit (320–420 px)`, `Moyen (420–560 px)`, `Grand (560–720 px)` et `Hauteur de l'écran`. |
-| Pleine largeur | Lorsque cette option est activée (par défaut), l’image s’étend sur toute la largeur de la fenêtre, tandis que le texte reste aligné sur la ligne de guidage de la page. Lorsqu’elle est désactivée, la scène reste dans la colonne de contenu. |
-| Position | `Après le fil d’Ariane` est la valeur par défaut : la scène commence sous la ligne du fil d’Ariane. `Avant le fil d’Ariane` la place au ras du menu et déplace le fil d’Ariane en dessous. Ne s’applique que si la scène se trouve en haut de la page et si la page comporte un fil d’Ariane. |
-| Espace en bas | `Par défaut` est sélectionné par défaut : l’espace laissé par la page entre ses blocs est conservé sous la scène. « Aucun » permet au bloc suivant de s’aligner directement — dans le cas de « Avant le fil d’Ariane », directement sous le fil d’Ariane. |
+| Pleine largeur | Lorsque cette option est activée (par défaut), l’image s’étend sur toute la largeur de la fenêtre, tandis que le texte reste aligné sur la ligne de flottaison de la page. Lorsqu’elle est désactivée, la scène reste dans la colonne de contenu. |
+| Position | `Après le fil d’Ariane` est la valeur par défaut : la scène commence sous la ligne du fil d’Ariane. `Avant le fil d’Ariane` la place au ras du menu et déplace le fil d’Ariane en dessous. Ne s’applique que si la scène se trouve en haut de la page et si celle-ci comporte un fil d’Ariane. |
+| Espace en bas | « Aucun » est la valeur par défaut : le bloc suivant s’aligne directement — dans le cas de « Avant le fil d’Ariane », directement sous le fil d’Ariane. « Espacement de la page » maintient sous le panneau l’espacement que la page applique entre ses blocs. |
 
 ### Panneau « Paramètres », onglet « Comportement »
 
 | Paramètre | Description |
 | --- | --- |
-| Secondes par diapositive | `5` est la valeur par défaut, les valeurs autorisées vont de `0` à `30` ; les nombres décimaux sont également acceptés. `0` met la scène en pause ; le défilement ne se fait alors qu’à l’aide des flèches et des traits — et si les commandes sont désactivées, uniquement par glissement et à l’aide des touches fléchées. Laisser vide signifie : comme auparavant. |
-| Afficher les commandes | Activé (réglage par défaut) : les flèches et les traits apparaissent. Lorsqu’ils sont désactivés, les deux disparaissent ; le défilement se poursuit par glissement et à l’aide des touches fléchées, et la durée définie par diapositive reste inchangée. |
+| Secondes par diapositive | `5` est la valeur par défaut, les valeurs autorisées vont de `0` à `30` ; les nombres décimaux sont également acceptés. `0` met la scène en pause ; le défilement s’effectue alors uniquement à l’aide des flèches et des traits — et si les commandes sont désactivées, uniquement par glissement et à l’aide des touches fléchées. Laisser vide signifie : comme auparavant. |
+| Afficher les commandes | Lorsque cette option est activée (réglage par défaut), les flèches et les traits s’affichent. Lorsqu’ils sont désactivés, les deux disparaissent ; le défilement se poursuit par glissement et à l’aide des touches fléchées, et la durée définie par diapositive reste inchangée. |
 
 ### Scènes existantes
 
@@ -56,7 +56,7 @@ diapositives qu’elle apporte.
 
 | Champ | Description |
 | --- | --- |
-| Structure | **Fixe** : titre, sous-titre et boutons à un emplacement fixe en bas à gauche. **Personnalisée** : éléments répartis dans neuf zones, disposés sur la scène (voir ci-dessous). Le changement conserve ce qui s’y trouve. |
+| Structure | **Fixe** : titre, sous-titre et boutons à un emplacement fixe en bas à gauche. **Personnalisée** : modules répartis dans neuf zones, disposés sur la scène (voir ci-dessous). Le changement conserve ce qui s’y trouve. |
 | Arrière-plan | **Image ou vidéo** (un fichier, voir ci-dessous) ou **animation** : un motif animé composé de carrés aux couleurs de MAN, dessiné par le widget lui-même. Une animation s’adapte à toutes les tailles de scène, ne nécessite pas de format portrait et ne charge aucun élément supplémentaire. |
 | Motif | Uniquement en cas d’animation. Angulaire : **Vague** (petits carrés traversés par une vague qui les fait onduler), **Grille** (grille immobile avec une bande lumineuse mobile), **Modules** (modules répartis de manière aléatoire qui pulsent). Ronds : **Points** (petits points soulevés par une ondulation), **Lignes** (courbes de niveau fluides, certaines en rouge), **anneaux** (anneaux de points se propageant doucement depuis la droite), **courant** (particules tournoyant et dérivant). La partie texte à gauche — en bas sur le téléphone — reste toujours libre. |
 | Fond | Uniquement en animation. **Opaque**, **75 %**, **50 %**, **25 %** ou **Transparent** : la section située derrière transparaît ; les motifs et le texte restent bien visibles. |
@@ -145,7 +145,7 @@ ligne d’alignement. Le panneau de droite contient le catalogue des modules.
 | Titre | Texte, taille (**Display**, **H1**–**H3**), couleur. Le premier titre de la diapositive est son titre principal. |
 | Texte | Texte, taille (**L**, **M**, **S**), couleur. |
 | Libellé | Court texte au-dessus d’un titre, couleur. |
-| Boutons | Jusqu’à trois boutons, comme pour la diapositive fixe. |
+| Boutons | Jusqu’à trois boutons, comme sur la diapositive fixe. |
 | Image ou logo | Provenant de la médiathèque ou via une adresse, description, taille : **S** un tiers, **M** deux tiers, **L** toute la largeur de la zone — au maximum un cinquième, deux cinquièmes ou trois cinquièmes de la hauteur de la scène (sur mobile, pour **L**, un peu moins de la moitié). Pour une grande image, élargissez la zone (**Largeur**). Les images détourées (PNG, SVG) s’affichent sur n’importe quel arrière-plan. |
 | Icône | Symbole, taille, couleur. |
 

@@ -19,7 +19,7 @@ n’a pas été prise en compte — elle doit commencer par `https://`.
 **Question :** J’ai saisi un libellé pour le bouton, mais
 il n’apparaît pas.
 
-Réponse : Le bouton a besoin des **deux** — un libellé et une destination. Tant que
+Réponse : Le bouton a besoin des **deux** — du libellé et de la destination. Tant que
 l’un des champs est vide, il ne s’affiche pas. Pour une adresse libre,
 seuls `https://…`, `mailto:…`, `tel:…` et les chemins tels que `/content/…` sont acceptés ; le
 formulaire affiche un avertissement si une adresse n’est pas prise en compte.
@@ -43,12 +43,12 @@ les paramètres et rouvrez-les. Le texte dans le champ correspond à la
 version brute des entrées ; ne la modifiez pas manuellement — une faute de frappe
 dans ce champ ferait disparaître toutes les diapositives.
 
-**Question :** La scène ne change pas d’elle-même.
+**Question :** La scène ne change pas automatiquement.
 
 Réponse : Il existe trois causes possibles : il n’y a qu’une seule diapositive ; le paramètre **Secondes par diapositive**
-(dans l’éditeur, à droite sous **Comportement**) est réglé sur `0` ; ou bien l’option « Réduire les mouvements » est activée dans le système d’exploitation.
+(dans l’éditeur, à droite sous **Comportement**) est réglé sur `0` ; ou bien l’option « Réduire les animations » est activée dans le système d’exploitation.
 Dans ce dernier cas, c’est voulu — il est toujours possible de faire défiler les diapositives à l’aide des flèches
-et des tirets.
+et des traits.
 
 **Question :** Je ne vois pas de flèches sur mon téléphone.
 
@@ -131,17 +131,17 @@ il n’est pas possible de modifier ce paramètre.
 **Question :** Auparavant, il y avait une bande blanche au-dessus de la scène. Où est-elle passée ?
 
 Réponse : La section dans laquelle se trouve la scène conserve un espacement intérieur
-au-dessus de son premier bloc. Au-dessus d’un texte, cela convient, mais au-dessus d’une scène, cela crée
-une bande blanche entre le menu ou le fil d’Ariane et l’image. La scène
+au-dessus de son premier bloc. Au-dessus d’un texte, cela convient, mais au-dessus d’une scène, cela
+crée une bande blanche entre le menu ou le fil d’Ariane et l’image. La scène
 compense elle-même cet espacement dès qu’elle se trouve tout en haut. Si un
 autre bloc se trouve au-dessus d’elle, l’espacement reste tel que défini par la page.
 
-**Question :** J’ai sélectionné « Aucun » dans **Espacement en bas**, mais il y a
-encore de l’espace sous la scène.
+**Question :** Dans « **Espacement en bas** », il est indiqué « Aucun », mais il reste encore
+de la place sous la scène.
 
 Réponse : « Aucun » supprime l’espacement par rapport au bloc suivant dans la même
 section. Si la scène est le dernier bloc de sa section, celle-ci
-se termine de toute façon avec elle. L’espace qui reste alors correspond à l’espacement interne
+se termine de toute façon avec elle. L’espace qui reste alors correspond à l’espacement intérieur
 de la section suivante — il lui appartient et peut être modifié dans ses
 paramètres de section. Si le contenu suivant se trouve dans la même section
 que la scène, il s’y raccorde directement avec « Aucun ».
@@ -155,7 +155,7 @@ scène elle-même devient sélectionnable dès que les éléments de commande so
 **Question :** Où sont passés la hauteur, la largeur totale et les secondes par diapositive ? Dans la
 boîte de dialogue de Staffbase, je ne les trouve plus.
 
-Réponse : Ils se trouvent dans l’éditeur, à droite, dans le panneau **Widget** : hauteur, largeur totale,
+Réponse : Ils se trouvent dans l’éditeur, à droite dans le panneau **Widget** : hauteur, largeur totale,
 position et espacement en bas sous **Mise en page**, les secondes par diapositive et
 les éléments de commande sous **Comportement**. Ainsi, **Annuler** les supprime avec les
 entrées. Les paramètres précédemment définis restent valables jusqu’à ce que vous les

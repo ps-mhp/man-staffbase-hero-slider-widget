@@ -1,7 +1,7 @@
 # Hero-Slider
 
 O Hero-Slider é o **palco** na parte superior de uma página: uma imagem grande que ocupa toda a
-largura da janela, com um título por cima, opcionalmente uma linha secundária e
+largura da janela, com um título por cima, opcionalmente uma linha de subtítulo e
 um botão. O modelo a seguir é o palco em man.eu.
 
 Quem criar vários slides terá um mecanismo de alternância: os slides

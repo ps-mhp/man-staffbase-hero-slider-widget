@@ -8,9 +8,9 @@ janela.
 - **Barra superior:** à esquerda, **Fechar**; ao lado, o estado — indica se e
   quantas entradas ainda não foram guardadas. No centro, os botões de alternância
   **Editor** · **Desktop** · **Tablet** · **Móvel**. À direita, **Reverter**,
-  **Repetir** e **Ajuda**; na extrema direita, **Cancelar** e
+  **Repetir** e **Ajuda**; na extremidade direita, **Cancelar** e
   **Aplicar**.
-- **Lista à esquerda:** todas as entradas pela ordem da fase; acima,
+- **Lista à esquerda:** todas as entradas pela ordem do palco; acima,
   **+ Novo** e o número de entradas («3 de 8»). Pela alça à esquerda de uma linha,
   pode arrastar uma entrada para uma nova posição.
   Por baixo de cada título encontram-se o tipo e o código de identificação, por exemplo **Diapositivo · 2
@@ -57,8 +57,8 @@ janela.
    **página** ou **artigo de notícias** do Staffbase —, o **estilo** e, se
    necessário, um **ícone**. Um botão só aparece se o texto **e**
    o destino estiverem preenchidos. No telemóvel, o palco não exibe a sublinha nem o primeiro
-   botão: nesse caso, apresenta o título, e todo o slide direciona
-   para o destino do primeiro botão; os restantes botões permanecem visíveis. O que estiver na
+   botão: nesse caso, apresenta o título, e todo o slide conduz
+   ao destino do primeiro botão; os restantes botões permanecem visíveis. O que estiver na
    sublinha não deve, portanto, ser algo que tenha de ser lido
    obrigatoriamente.
 9. À direita, em **Comportamento**, defina **Segundos por diapositivo** para `0` —
@@ -92,17 +92,17 @@ na parte superior da barra fecha-a sem sair do editor.
 ## Colocar uma única notícia no palco
 
 1. Abra as definições e, com isso, o editor.
-2. Clique em **+ Novo**, acima da lista, e selecione **Notícia**.
+2. Clique em **+ Novo** acima da lista e selecione **Notícia**.
    À esquerda, aparece uma entrada com a menção **Artigo de notícias** por baixo do título.
 3. Em **Canal**, selecione o canal de notícias. Só depois é que é possível
    selecionar o artigo.
 4. Em **Artigo**, selecione o artigo pretendido. Estão disponíveis para seleção
    as cinquenta publicações mais recentes do canal, com as mais recentes em primeiro lugar.
 5. Selecione **Área de trabalho** na parte superior: a pré-visualização mostra a imagem, o título e
-   o texto de resumo exatamente como a apresentação ficará mais tarde. **Editor** leva de volta.
-6. Opcionalmente, em **Apresentação**: pode definir um **título** próprio, desativar a opção **Mostrar texto de resumo**
-   ou alterar o **texto do botão**. O
-   botão remete sempre para a própria publicação.
+   o texto de resumo exatamente como a apresentação ficará mais tarde. **Editor** leva-o de volta.
+6. Opcionalmente, em **Apresentação**: pode definir um **título** próprio, desativar a opção **Mostrar texto de resumo
+  ** ou alterar a **legenda do botão**. O
+  botão remete sempre para a própria publicação.
 7. Opcionalmente, em **Meio**: uma **imagem de fundo** personalizada. A imagem da publicação é
    recortada para o feed e nem sempre suporta uma imagem de fundo de grande dimensão.
 8. **Aplicar**, guardar, verificar na pré-visualização.
@@ -175,7 +175,7 @@ pois será carregado sempre que a página for acedida.
 3. Altere os campos à direita. Através do ícone **duplicar**, é criada uma
    cópia da entrada selecionada imediatamente a seguir; através de **apagar**, esta
    desaparece. As funções «Mover», «Duplicar» e «Apagar» aplicam-se a todos os três tipos
-   da mesma forma. Quando existem oito entradas, as opções **+ Novo** e **duplicar**
+   de forma idêntica. Quando existem oito entradas, as opções **+ Novo** e **duplicar**
    ficam bloqueadas.
 4. **Anular** e **Repetir** Na barra superior, os botões permitem
    reverter ou repor passos individuais.
@@ -210,7 +210,7 @@ pois será carregado sempre que a página for acedida.
    não são afetados. Verifique a entrada na pré-visualização do editor.
 7. **Uma entrada de canal apresenta menos diapositivos do que o definido.** Os filtros estão
    demasiado restritos — na maioria das vezes **Apenas publicações com imagem** num canal sem imagens — ou
-   a plataforma já está cheia com oito diapositivos.
+   o palco já está cheio com oito diapositivos.
 
 ## Personalizar um diapositivo
 
@@ -219,7 +219,7 @@ pois será carregado sempre que a página for acedida.
    botões — fica então disponível como blocos na parte inferior esquerda.
 2. Arraste um bloco do catálogo à direita para uma zona do palco.
    Ao arrastar, a zona sobre a qual soltar o botão fica destacada. Sem arrastar:
-   clique no bloco; este ficará então no canto inferior esquerdo.
+   clique no bloco, que ficará então no canto inferior esquerdo.
 3. Um clique num bloco da cena abre as suas definições à direita:
    Texto, tamanho, cor, a **zona** e **ocultar em dispositivos móveis**. **Voltar ao
    slide** leva ao catálogo. Os blocos também podem ser arrastados na cena para uma

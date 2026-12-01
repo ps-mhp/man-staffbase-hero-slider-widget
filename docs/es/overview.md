@@ -26,7 +26,7 @@ noticias de un canal.
   tiene una columna de contenido más estrecha.
 - El escenario queda **alineado en la parte superior**: si la página tiene una barra de navegación,
   el escenario se sitúa justo debajo; si no la tiene, se une directamente al
-  menú. Se elimina la franja blanca vacía que la página suele dejar sobre el primer
+  menú. Se suprime la franja blanca vacía que la página suele dejar sobre el primer
   contenido.
 - El **texto se mantiene en la línea de alineación de la página**: comienza en la misma
   línea vertical que el encabezado, el menú y el texto situado debajo del escenario. No

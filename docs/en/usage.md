@@ -11,25 +11,25 @@ window.
   **Redo**, and **Help**; on the far right: **Cancel** and
   **Apply**.
 - **List on the left:** all entries in the order of the stage, with
-  **+ New** and the number of entries (“3 of 8”). Drag an entry to a new location by holding the handle
-  on the left side of a row.
+  **+ New** and the number of entries (“3 of 8”). Drag an entry to a new location by holding the handle on the left side of a row
+  .
   Below each title are the category and identifier, such as **Slide · 2
   Buttons**, **News Article · Technology Channel**, or **News Channel · 3 Latest**.
 - **Center:** at the top, **Entry 2 of 3** with the category and four icons:
   **Up**, **down**, **duplicate**, **delete**. Your name
-  appears when you hover over it with the mouse. Below that, in large view, is the stage for the
+  appears when you hover over it with the mouse. Below that, in large view, is the stage of the
   selected entry, live—any changes on the right are immediately visible,
   and animations play.
 - **Right:** the **Settings** panel. The first tab configures the
   selected entry: **Slide** with **Medium**, **Text**, and **Buttons**,
   **Post** or **Channel** for news entries. Under **Design**, you’ll find
-  **Height**, **Full Width**, **Position**, and **Bottom Margin** for the entire
+  **Height**, **Full Width**, **Position**, and **Bottom Spacing** for the entire
   stage; under **Behavior**, **Seconds per Slide** and **Show Controls
   **. **As before** means: not yet specified here; the
   previous setting for the block applies.
 - **Desktop**, **Tablet**, and **Mobile** display the selected entry in the
   respective width; news entries appear as the slides generated from the posts
- ; the panel remains next to them. **Editor** returns you to the large
+ ; the panel remains next to them. **Editor** takes you back to the large
   stage.
 
 ## Setting Up the Stage with an Image
@@ -50,7 +50,7 @@ window.
 6. Under **Image Description**, enter a description of what is shown. Leave the
    field blank only if the image is purely decorative.
 7. Enter the **Headline**. Keep it short: up to about
-   24 characters will keep it on one line.
+   24 characters, it will remain on a single line.
 8. Optional: **Subtitle** and up to three **buttons** (**Add
    Button**). The buttons appear as a list; clicking on a row
    expands its fields. For each button, select the **Destination**—**address**,
@@ -59,8 +59,8 @@ window.
    the destination are filled in. On a phone, the stage does not display the subtitle or the first
    button: instead, it shows the headline, and the entire slide leads
    to the destination of the first button; additional buttons remain visible. Therefore, the
-   text in the subtitle should not contain anything that absolutely must be read
-  .
+   text in the subtitle should not be anything that absolutely needs to be
+   read.
 9. On the right, under **Behavior**, set **Seconds per Slide** to `0` —
    for a single slide, there’s nothing to change.
 10. Click **Apply** in the upper-right corner.
@@ -87,7 +87,7 @@ at the top of the bar closes it without leaving the editor.
    form. The first slide is the one that appears when the page loads.
 4. Under **Behavior** on the right, check that **Seconds per Slide** is empty
    or shows `5` (default).
-5. Click **Apply**, save, and check the preview.
+5. **Apply**, save, and check the preview.
 
 ## Bringing a Single News Post to the Stage
 
@@ -139,8 +139,8 @@ is omitted.
    their format (such as `MP4`). The version converted by Staffbase is used
    version—it plays in any browser and is usually significantly smaller than the
    original.
-3. If the video is located elsewhere: Instead, use **Insert URL** to
-   enter its address. It must begin with `https://`
+3. If the video is located elsewhere: Instead, use **Insert URL**
+   to enter its address. It must begin with `https://`
   , and all readers must be able to access the video without logging in
   . If it ends in `.mp4`, `.webm`, or `.mov`, **Type** automatically changes
   to **Video**; otherwise, change it manually.
@@ -180,9 +180,9 @@ since it loads every time the page is viewed.
 4. **Undo** and **Redo** In the header bar, you can undo or redo individual
    steps.
 5. **Apply** saves the changes to the widget—only then does
-   saving the page take effect. If a slide is missing an image, the editor
+   saving the page take effect. If an image is missing from a slide, the editor
    does not apply any changes: the status indicates the slide, and the list highlights it.
-6. **Cancel** or **Close** prompt you to choose an action as long as nothing has
+6. **Cancel** or **Close** prompt you to choose an option as long as nothing has
    been applied: **Discard**, **Continue Editing**, or **Apply**.
 
 ## If something isn’t working
@@ -215,15 +215,15 @@ since it loads every time the page is viewed.
 ## Customizing a Slide
 
 1. Select the slide on the left and, on the right in the **Slide** tab under **Layout**,
-   choose **Custom**. Whatever the slide already contained—heading, subheading,
+   select **Custom**. Whatever the slide already contained—heading, subheading,
    buttons—will then appear as building blocks in the lower-left corner.
 2. Drag a building block from the catalog on the right onto a zone on the stage.
    As you drag, the zone where you release the block is highlighted. Without dragging:
    click the building block; it will then appear in the lower-left corner.
 3. Clicking a building block on the stage opens its settings on the right:
    Text, Size, Color, the **Zone**, and **Hide on Mobile**. **Back to
-   Slide** takes you to the catalog. Building blocks can also be dragged to a
-   different zone on the stage.
+   Slide** takes you to the catalog. Building blocks can also be dragged on the stage to a
+   different zone.
 4. If you want a zone to be wider or taller—such as the entire top row—
    click its name and select **Width** or **Height** on the right.
 5. Switch to **Mobile** at the top and check the order; hide

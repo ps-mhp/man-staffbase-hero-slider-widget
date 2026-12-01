@@ -35,10 +35,10 @@ Plaats hem in een aparte regel bovenaan de pagina.
 Antwoord: Het werkgebied past zich aan aan de inhoudsbreedte die de pagina aangeeft.
 Als deze afwijkt, meld dit dan samen met het pagina-adres.
 
-**Vraag:** In plaats van de editor zie ik een tekstveld „Invoer“ met accolades
+**Vraag:** In plaats van de editor zie ik een tekstveld „Invoer” met accolades
 erin.
 
-Antwoord: De editor kon niet in het dialoogvenster worden geïntegreerd. Sluit
+Antwoord: De editor kon geen verbinding maken met het dialoogvenster. Sluit
 de instellingen en open ze opnieuw. De tekst in het veld is de
 ruwe versie van de items; bewerk deze niet handmatig — één typefout
 daarin zorgt ervoor dat alle dia’s verdwijnen.
@@ -47,7 +47,7 @@ daarin zorgt ervoor dat alle dia’s verdwijnen.
 
 Antwoord: Drie mogelijke oorzaken: er is slechts één dia; **seconden per dia**
 (in de editor rechts onder **Gedrag**) staat op `0`; of in het besturingssysteem is „Beweging verminderen“ ingeschakeld.
-In het laatste geval is dit de bedoeling — je kunt nog steeds door de dia’s bladeren met pijltjes
+In het laatste geval is dit de bedoeling — je kunt nog steeds bladeren met pijltjes
 en streepjes.
 
 **Vraag:** Op de telefoon zie ik geen pijltjes.
@@ -98,7 +98,7 @@ in het adres van het kanaal in het CMS.
 vreemd bijgesneden?
 
 Antwoord: Afbeeldingen bij berichten zijn bijgesneden voor het feed-formaat, niet voor een
-podium dat de volledige schermhoogte beslaat. Voeg in het bericht onder **Podiumafbeelding
+podium ter hoogte van het scherm. Voeg in het bericht onder **Podiumafbeelding
 overschrijven** een eigen afbeelding toe, in liggend formaat en minimaal 1920 px breed.
 
 **Vraag:** Wat gebeurt er met het podium bij de automatische vertaling van de
@@ -136,15 +136,15 @@ daardoor een witte strook tussen het menu of de broodkruimels en de afbeelding. 
 compenseert deze afstand zelf zodra het helemaal bovenaan staat. Als er boven het podium
 een ander blok staat, blijft de afstand zoals de pagina die instelt.
 
-**Vraag:** Ik heb bij **Afstand onder** „Geen“ gekozen, maar onder het podium is
-nog steeds ruimte.
+**Vraag:** Bij **Afstand onder** staat „Geen“, maar onder het podium is nog
+ruimte.
 
 Antwoord: „Geen“ verwijdert de afstand tot het volgende blok in dezelfde
 sectie. Als het podium het laatste blok van zijn sectie is, eindigt de
 sectie sowieso bij het podium. De ruimte die dan nog overblijft, is de interne afstand
 van de volgende sectie — die hoort bij die sectie en kan in de
 sectie-instellingen. Als de volgende inhoud in dezelfde sectie ligt
-als het podium, sluit deze bij „Geen“ direct aan.
+als het podium, sluit deze met „Geen“ direct aan.
 
 **Vraag:** Zonder bedieningselementen — hoe blader je dan?
 
