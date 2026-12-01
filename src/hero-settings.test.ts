@@ -177,7 +177,7 @@ describe("resolveHeroOptions", () => {
       autoplayDelayMs: 5000,
       position: "post",
       controls: true,
-      bottomSpacing: "default",
+      bottomSpacing: "none",
     });
   });
 });

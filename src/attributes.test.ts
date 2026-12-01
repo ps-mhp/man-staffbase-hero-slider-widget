@@ -77,14 +77,14 @@ describe("readPosition", () => {
 });
 
 describe("readBottomSpacing", () => {
-  it("nimmt den Abstand nur auf ausdrückliche Ansage weg", () => {
-    expect(readBottomSpacing("none")).toBe("none");
+  it("behält den Blockabstand der Seite nur auf ausdrückliche Ansage", () => {
+    expect(readBottomSpacing("default")).toBe("default");
   });
 
-  it("lässt alles andere beim Blockabstand der Seite", () => {
-    // Bestandsseiten tragen das Attribut nicht und dürfen sich nicht ändern.
-    expect(readBottomSpacing(undefined)).toBe("default");
-    expect(readBottomSpacing("")).toBe("default");
-    expect(readBottomSpacing("0")).toBe("default");
+  it("lässt sonst den nächsten Block direkt anschliessen", () => {
+    expect(readBottomSpacing("none")).toBe("none");
+    expect(readBottomSpacing(undefined)).toBe("none");
+    expect(readBottomSpacing("")).toBe("none");
+    expect(readBottomSpacing("0")).toBe("none");
   });
 });

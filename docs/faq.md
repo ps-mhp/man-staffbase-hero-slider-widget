@@ -136,8 +136,8 @@ dadurch ein weisser Streifen zwischen Menü oder Brotkrumen und Bild. Die Bühne
 gleicht diesen Abstand selbst aus, sobald sie ganz oben steht. Steht über ihr
 ein anderer Block, bleibt der Abstand, wie die Seite ihn setzt.
 
-**Frage:** Ich habe bei **Abstand unten** „Keiner“ gewählt, unter der Bühne ist
-aber noch Platz.
+**Frage:** Bei **Abstand unten** steht „Keiner“, unter der Bühne ist aber noch
+Platz.
 
 Antwort: „Keiner“ nimmt den Abstand zum nächsten Block im selben
 Abschnitt weg. Ist die Bühne der letzte Block ihres Abschnitts, endet der

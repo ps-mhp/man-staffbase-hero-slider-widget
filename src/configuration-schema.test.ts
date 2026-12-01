@@ -54,16 +54,16 @@ describe("configurationSchema", () => {
 });
 
 describe("Abstand nach unten", () => {
-  it("lässt Bestandsseiten beim Blockabstand der Seite", () => {
+  it("lässt den nächsten Block ohne Festlegung direkt anschliessen", () => {
     const property = configurationSchema.properties?.[BOTTOM_SPACING_ATTRIBUTE];
-    expect(property).toMatchObject({ default: "default" });
+    expect(property).toMatchObject({ default: "none" });
   });
 
-  it("bietet genau Standard und keinen Abstand an", () => {
+  it("bietet genau keinen Abstand und den der Seite an", () => {
     const property = configurationSchema.properties?.[BOTTOM_SPACING_ATTRIBUTE] as {
       oneOf: { const: string }[];
     };
-    expect(property.oneOf.map((option) => option.const)).toEqual(["default", "none"]);
+    expect(property.oneOf.map((option) => option.const)).toEqual(["none", "default"]);
     expect(uiSchema).toHaveProperty([BOTTOM_SPACING_ATTRIBUTE, "ui:help"]);
   });
 });

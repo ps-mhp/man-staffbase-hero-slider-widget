@@ -74,9 +74,9 @@ export function readPosition(raw: unknown): HeroPosition {
 }
 
 /**
- * Der Blockabstand unter der Bühne fällt nur auf ausdrückliche Ansage weg.
- * Alles andere behält den Abstand, den die Seite zwischen ihre Blöcke setzt.
+ * Unter der Bühne schliesst der nächste Block direkt an; den Blockabstand der
+ * Seite behält sie nur auf ausdrückliche Ansage.
  */
 export function readBottomSpacing(raw: unknown): BottomSpacing {
-  return raw === "none" ? "none" : "default";
+  return raw === "default" ? "default" : "none";
 }

@@ -73,8 +73,8 @@ const POSITION_OPTIONS: readonly { id: HeroPosition; label: string }[] = [
 ];
 
 const SPACING_OPTIONS: readonly SegmentedOption<BottomSpacing>[] = [
-  { id: "default", label: "Standard" },
   { id: "none", label: "Keiner" },
+  { id: "default", label: "Abstand der Seite" },
 ];
 
 const NOT_SET = "Noch nicht hier festgelegt: es gilt, was der Block bisher hatte.";
@@ -154,11 +154,11 @@ function DesignTab({ known, set }: TabProps): ReactElement {
       <SegmentedField
         label="Abstand unten"
         hint={hintFor(
-          "„Keiner“ lässt den folgenden Block direkt anschließen; der Innenabstand am Ende eines Abschnitts bleibt.",
+          "„Keiner“ (Vorgabe) lässt den folgenden Block direkt anschließen; der Innenabstand am Ende eines Abschnitts bleibt.",
           known.bottomSpacing === undefined,
         )}
         options={SPACING_OPTIONS}
-        value={known.bottomSpacing ?? "default"}
+        value={known.bottomSpacing ?? "none"}
         onChange={(bottomSpacing) => set("bottomSpacing", bottomSpacing)}
       />
     </div>

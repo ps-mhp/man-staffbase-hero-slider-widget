@@ -210,7 +210,7 @@ describe("Attribute an der Bühne", () => {
       autoplayDelayMs: DEFAULT_AUTOPLAY_DELAY_MS,
       position: "post",
       controls: true,
-      bottomSpacing: "default",
+      bottomSpacing: "none",
     });
   });
 

@@ -101,10 +101,10 @@ export const configurationSchema: JSONSchema7 = {
     [BOTTOM_SPACING_ATTRIBUTE]: {
       type: "string",
       title: "Abstand nach unten",
-      default: "default",
+      default: "none",
       oneOf: [
-        { const: "default", title: "Standard (Vorgabe)" },
-        { const: "none", title: "Kein Abstand" },
+        { const: "none", title: "Kein Abstand (Vorgabe)" },
+        { const: "default", title: "Abstand der Seite" },
       ],
     },
   },
@@ -152,8 +152,8 @@ export const uiSchema: UiSchema = {
   },
   [BOTTOM_SPACING_ATTRIBUTE]: {
     "ui:help":
-      "„Standard“ hält unter der Bühne den Abstand, den die Seite zwischen ihre Blöcke setzt. " +
-      "„Kein Abstand“ lässt den folgenden Block direkt anschliessen — bei „vor den Brotkrumen“ " +
-      "direkt unter den Brotkrumen. Der Innenabstand am Ende eines Abschnitts bleibt.",
+      "„Kein Abstand“ (Vorgabe) lässt den folgenden Block direkt anschliessen — bei „vor den " +
+      "Brotkrumen“ direkt unter den Brotkrumen. „Abstand der Seite“ hält unter der Bühne den " +
+      "Abstand, den die Seite zwischen ihre Blöcke setzt. Der Innenabstand am Ende eines Abschnitts bleibt.",
   },
 };

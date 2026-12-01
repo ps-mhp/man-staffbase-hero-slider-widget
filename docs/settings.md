@@ -19,7 +19,7 @@ werden.
 | Höhe | `Abschnittshöhe` ist voreingestellt. Daneben `Klein (320–420 px)`, `Mittel (420–560 px)`, `Groß (560–720 px)` und `Bildschirmhöhe`. |
 | Volle Breite | Eingeschaltet (Voreinstellung) läuft das Bild über die volle Fensterbreite, während der Text auf der Fluchtlinie der Seite bleibt. Ausgeschaltet bleibt die Bühne in der Inhaltsspalte. |
 | Lage | `Nach den Brotkrumen` ist voreingestellt: die Bühne beginnt unter der Brotkrumen-Zeile. `Vor den Brotkrumen` setzt sie bündig unter das Menü und rückt die Brotkrumen darunter. Greift nur, wenn die Bühne oben auf der Seite steht und die Seite überhaupt Brotkrumen hat. |
-| Abstand unten | `Standard` ist voreingestellt: unter der Bühne bleibt der Abstand, den die Seite zwischen ihre Blöcke setzt. `Keiner` lässt den folgenden Block direkt anschliessen — bei „Vor den Brotkrumen“ direkt unter den Brotkrumen. |
+| Abstand unten | `Keiner` ist voreingestellt: der folgende Block schliesst direkt an — bei „Vor den Brotkrumen“ direkt unter den Brotkrumen. `Abstand der Seite` hält unter der Bühne den Abstand, den die Seite zwischen ihre Blöcke setzt. |
 
 ### Panel „Einstellungen“, Reiter „Verhalten“
 
