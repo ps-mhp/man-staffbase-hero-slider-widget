@@ -34,6 +34,7 @@ import {
   SlideItem,
   isNewsChannelItem,
   isNewsPostItem,
+  isSlideItem,
 } from "./hero-items";
 import { SlideBlock, SlideLayout, ZONES, blocksInReadingOrder } from "./slide-layout";
 import { SlideImage } from "./slides-model";
@@ -128,6 +129,7 @@ function itemFields(item: HeroItem, index: number): Field[] {
     return textField(index, "cta", effectiveCtaLabel(item));
   }
 
+  if (!isSlideItem(item)) return [];
   const slide = item as SlideItem;
   return [
     ...textField(index, "headline", slide.headline),
@@ -148,7 +150,7 @@ function itemFields(item: HeroItem, index: number): Field[] {
 export function heroItemsToTranslatableHtml(items: HeroItem[]): string | null {
   const headingFields = new Set(
     items.flatMap((item, index) =>
-      isNewsPostItem(item) || isNewsChannelItem(item) || item.mode !== "custom"
+      !isSlideItem(item) || item.mode !== "custom"
         ? []
         : blocksInReadingOrder(item.layout)
             .filter(({ block }) => block.type === "heading")
@@ -250,6 +252,7 @@ export function applyTranslatedFields(
       return { ...item, ctaLabel: pick(fields, index, "cta", effectiveCtaLabel(item)) };
     }
 
+    if (!isSlideItem(item)) return item;
     const slide = item as SlideItem;
     return {
       ...slide,

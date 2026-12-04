@@ -133,6 +133,15 @@ describe("isTranslatedHeroHtml", () => {
 });
 
 describe("applyTranslatedFields", () => {
+  it("lässt eine News-Seite beim Übersetzen anderer Einträge unverändert", () => {
+    const page = { type: "news-page" as const, id: "seite", menuId: "menu" };
+    const items: HeroItem[] = [page, slide()];
+    const html = heroItemsToTranslatableHtml(items) as string;
+    const translated = applyTranslatedFields(items, readTranslatedFields(translateAll(html, (text) => `EN:${text}`)));
+    expect(translated[0]).toStrictEqual(page);
+    expect((translated[1] as SlideItem).headline).toBe("EN:Überschrift");
+  });
+
   const items: HeroItem[] = [
     slide({ subline: "Unterzeile", ctas: [{ label: "Mehr", href: "https://example.test" }] }),
     post({ headline: "Eigen" }),

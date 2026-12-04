@@ -30,6 +30,7 @@ import {
   HeroItemType,
   heroItemType,
   isNewsChannelItem,
+  isNewsPageItem,
   isNewsPostItem,
   serializeHeroItems,
 } from "./hero-items";
@@ -49,6 +50,7 @@ const KIND_NAMES: Readonly<Record<HeroItemType, string>> = {
   slide: "Folie",
   "news-post": "News-Beitrag",
   "news-channel": "News-Kanal",
+  "news-page": "News-Seite",
 };
 
 export function entryKindName(item: HeroItem): string {
@@ -64,6 +66,7 @@ export function entryKindName(item: HeroItem): string {
 export function missingPart(item: HeroItem): string | undefined {
   if (isNewsPostItem(item)) return item.postId.trim() === "" ? "Beitrag fehlt" : undefined;
   if (isNewsChannelItem(item)) return item.channelId.trim() === "" ? "Kanal fehlt" : undefined;
+  if (isNewsPageItem(item)) return item.menuId.trim() === "" ? "Seite fehlt" : undefined;
   return hasMedium(item.image) ? undefined : "Bild fehlt";
 }
 

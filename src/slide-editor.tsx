@@ -135,7 +135,7 @@ function EntryForm({ item, entries, source, onPick, onPickBlockImage }: EntryFor
 }
 
 /** Kurz genug für einen Reiter im Panel rechts. */
-const ENTRY_TAB_LABELS = { slide: "Folie", "news-post": "Beitrag", "news-channel": "Kanal" } as const;
+const ENTRY_TAB_LABELS = { slide: "Folie", "news-post": "Beitrag", "news-channel": "Kanal", "news-page": "Seite" } as const;
 
 export function entryTabLabel(item: HeroItem): string {
   return ENTRY_TAB_LABELS[heroItemType(item)];

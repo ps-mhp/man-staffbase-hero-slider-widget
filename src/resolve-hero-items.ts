@@ -30,6 +30,7 @@ import {
   NewsPostItem,
   isNewsChannelItem,
   isNewsPostItem,
+  isSlideItem,
 } from "./hero-items";
 import type { Post as NewsPost } from "@shared/staffbase/posts";
 import { postToSlide } from "./news-slides";
@@ -158,7 +159,7 @@ export async function resolveHeroItems(
     items.map(async (item): Promise<Slide[]> => {
       if (isNewsPostItem(item)) return resolveNewsPost(item, deps);
       if (isNewsChannelItem(item)) return resolveNewsChannel(item, deps);
-      return hasMedium(item.image) ? [item] : [];
+      return isSlideItem(item) && hasMedium(item.image) ? [item] : [];
     }),
   );
 

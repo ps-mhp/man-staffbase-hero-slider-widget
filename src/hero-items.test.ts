@@ -14,12 +14,15 @@
 import {
   HeroItem,
   NewsChannelItem,
+  NewsPageItem,
   NewsPostItem,
   SlideItem,
   emptyNewsChannelItem,
+  emptyNewsPageItem,
   emptyNewsPostItem,
   encodeHeroItemsAttribute,
   heroItemType,
+  isNewsPageItem,
   parseHeroItems,
   serializeHeroItems,
 } from "./hero-items";
@@ -47,6 +50,41 @@ const channelItem = (over: Partial<NewsChannelItem> = {}): NewsChannelItem => ({
   count: 3,
   order: "newest",
   ...over,
+});
+
+const pageItem: NewsPageItem = {
+  type: "news-page",
+  id: "seite",
+  pageId: "page-id",
+  menuId: "menu-id",
+};
+
+describe("News-Seiten", () => {
+  it("liest und schreibt eine News-Seite mit beiden Kennungen", () => {
+    const parsed = parseHeroItems(JSON.stringify([pageItem]));
+    expect(parsed).toEqual([pageItem]);
+    expect(JSON.parse(serializeHeroItems(parsed))).toEqual([pageItem]);
+    expect(isNewsPageItem(parsed[0])).toBe(true);
+    expect(heroItemType(parsed[0])).toBe("news-page");
+  });
+
+  it.each([undefined, "", "   ", 42])("verwirft eine News-Seite ohne Menükennung (%s)", (menuId) => {
+    expect(parseHeroItems(JSON.stringify([{ type: "news-page", id: "seite", menuId }]))).toEqual([]);
+  });
+
+  it("bewahrt unbekannte Felder und trimmt Kennungen ohne optionale Seitenkennung", () => {
+    const raw = { type: "news-page", id: " seite ", menuId: " menu-id ", pageId: " ", future: { enabled: true } };
+    const parsed = parseHeroItems(JSON.stringify([raw]));
+    expect(parsed).toEqual([{ type: "news-page", id: "seite", menuId: "menu-id", unknown: { future: { enabled: true } } }]);
+    expect(JSON.parse(serializeHeroItems(parsed))).toEqual([{ type: "news-page", id: "seite", menuId: "menu-id", future: { enabled: true } }]);
+  });
+
+  it("erstellt einen leeren Seiteneintrag mit eigener Kennung", () => {
+    const page = emptyNewsPageItem();
+    expect(page).toMatchObject({ type: "news-page", menuId: "" });
+    expect(page.id).not.toBe("");
+    expect(page.id).not.toBe(emptyNewsPageItem().id);
+  });
 });
 
 describe("parseHeroItems — Folien", () => {

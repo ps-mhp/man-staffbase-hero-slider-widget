@@ -25,7 +25,7 @@
 
 import * as React from "react";
 import { ReactElement } from "react";
-import { ImageIcon, Newspaper, Rss } from "lucide-react";
+import { FileText, ImageIcon, Newspaper, Rss } from "lucide-react";
 import type { IconComponent } from "@man/config-ui/form/segmented";
 import { useConfigShell } from "@man/config-ui/shell/shell-context";
 import { ItemList, type ListItem } from "@man/config-ui/sidebar/item-list";
@@ -57,6 +57,7 @@ const KIND_ICONS: Readonly<Record<HeroItemType, IconComponent>> = {
   slide: ImageIcon,
   "news-post": Newspaper,
   "news-channel": Rss,
+  "news-page": FileText,
 };
 
 /** Bild, erstes Videobild oder – ohne Bild – das Zeichen der Sorte. */

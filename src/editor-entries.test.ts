@@ -16,7 +16,7 @@
  * Duplizieren, Löschen und Umsortieren.
  */
 
-import { HeroItem, NewsChannelItem, NewsPostItem } from "./hero-items";
+import { HeroItem, NewsChannelItem, NewsPageItem, NewsPostItem } from "./hero-items";
 import {
   changesStatus,
   duplicateEntry,
@@ -50,6 +50,12 @@ const channel = (id: string, channelId = "c1"): NewsChannelItem => ({
   order: "newest",
 });
 
+const page = (menuId: string): NewsPageItem => ({
+  type: "news-page",
+  id: "seite",
+  menuId,
+});
+
 const ids = (items: HeroItem[]): string[] => items.map((item) => item.id);
 
 describe("validateHeroItems", () => {
@@ -69,6 +75,13 @@ describe("validateHeroItems", () => {
       { id: "b", message: "News-Beitrag 1: Beitrag fehlt" },
       { id: "c", message: "News-Kanal 3: Kanal fehlt" },
     ]);
+  });
+
+  it("meldet eine fehlende Menükennung einer News-Seite", () => {
+    expect(validateHeroItems([page("  ")])).toEqual([
+      { id: "seite", message: "News-Seite 1: Seite fehlt" },
+    ]);
+    expect(validateHeroItems([page("menu-id")])).toEqual([]);
   });
 });
 
@@ -106,6 +119,7 @@ describe("entryKindName", () => {
     expect(entryKindName(slide("a"))).toBe("Folie");
     expect(entryKindName(post("b"))).toBe("News-Beitrag");
     expect(entryKindName(channel("c"))).toBe("News-Kanal");
+    expect(entryKindName(page("menu-id"))).toBe("News-Seite");
   });
 });
 

@@ -61,6 +61,13 @@ const resolve = (items: HeroItem[], over: Partial<ResolveDeps> = {}) =>
   resolveHeroItems(items, deps(over));
 
 describe("resolveHeroItems", () => {
+  it("überspringt eine News-Seite bis ihre Auflösung implementiert ist", async () => {
+    const page = { type: "news-page" as const, id: "page", menuId: "menu", image: slideItem("x").image };
+    const dependencies = deps();
+    expect(await resolveHeroItems([page, slideItem("a")], dependencies)).toEqual([slideItem("a")]);
+    expect(dependencies.fetchChannelPosts).not.toHaveBeenCalled();
+  });
+
   it("fasst eine reine Folienliste durch, ohne das Netz zu fragen", async () => {
     const dependencies = deps();
 

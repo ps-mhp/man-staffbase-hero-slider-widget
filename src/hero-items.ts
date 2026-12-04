@@ -21,7 +21,7 @@
  * *Konfigurationsform* (`HeroItem`), `slides-model.ts` die *Darstellungsform*
  * (`Slide`), und `resolve-hero-items.ts` führt von der einen zur anderen.
  *
- * Alle drei Sorten liegen weiterhin in derselben Liste im Attribut `slides`.
+ * Alle Sorten liegen weiterhin in derselben Liste im Attribut `slides`.
  * Ein zweites Attribut würde die Reihenfolge zwischen ihnen verlieren, und
  * genau die soll die Redaktion bestimmen können.
  *
@@ -50,7 +50,7 @@ import { encodeAnimation, parseAnimation } from "./slide-animation";
 import { BlockCodec, encodeLayout, firstHeading, parseLayout, parseZoneAlign } from "./slide-layout";
 import { foldLayout, parseZoneSpan } from "./zone-spans";
 
-export type HeroItemType = "slide" | "news-post" | "news-channel";
+export type HeroItemType = "slide" | "news-post" | "news-channel" | "news-page";
 
 /**
  * Die Marke des Eintrags, der die Einstellungen der Bühne trägt
@@ -120,7 +120,18 @@ export interface NewsChannelItem {
   unknown?: Record<string, unknown>;
 }
 
-export type HeroItem = SlideItem | NewsPostItem | NewsChannelItem;
+/** Eine News-Seite als Wurzel für die Suche nach untergeordneten Kanälen. */
+export interface NewsPageItem {
+  type: "news-page";
+  id: string;
+  /** Optional when the editor only has a manually entered menu ID. */
+  pageId?: string;
+  /** The menu node used as the root of descendant-channel discovery. */
+  menuId: string;
+  unknown?: Record<string, unknown>;
+}
+
+export type HeroItem = SlideItem | NewsPostItem | NewsChannelItem | NewsPageItem;
 
 /** Die Beschriftung der Schaltfläche, solange niemand eine eigene setzt. */
 export const DEFAULT_CTA_LABEL = "Mehr erfahren";
@@ -171,6 +182,8 @@ const KNOWN_CHANNEL_KEYS = new Set([
   "showTeaser",
   "ctaLabel",
 ]);
+
+const KNOWN_PAGE_KEYS = new Set(["type", "id", "pageId", "menuId"]);
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
   typeof value === "object" && value !== null && !Array.isArray(value);
@@ -375,10 +388,27 @@ const parseNewsChannelItem = (value: Record<string, unknown>): NewsChannelItem |
   return item;
 };
 
+const parseNewsPageItem = (value: Record<string, unknown>): NewsPageItem | null => {
+  const menuId = asTrimmedString(value.menuId);
+  if (menuId === "") return null;
+
+  const item: NewsPageItem = {
+    type: "news-page",
+    id: asTrimmedString(value.id) || newSlideId(),
+    menuId,
+  };
+  const pageId = asTrimmedString(value.pageId);
+  if (pageId !== "") item.pageId = pageId;
+
+  const unknown = collectUnknown(value, KNOWN_PAGE_KEYS);
+  if (unknown !== undefined) item.unknown = unknown;
+  return item;
+};
+
 /** Welche Sorte ein Eintrag ist; ein fehlendes `type` bedeutet „Folie“. */
 export function heroItemType(item: HeroItem): HeroItemType {
   const type = (item as { type?: unknown }).type;
-  return type === "news-post" || type === "news-channel" ? type : "slide";
+  return type === "news-post" || type === "news-channel" || type === "news-page" ? type : "slide";
 }
 
 export function isSlideItem(item: HeroItem): item is SlideItem {
@@ -391,6 +421,10 @@ export function isNewsPostItem(item: HeroItem): item is NewsPostItem {
 
 export function isNewsChannelItem(item: HeroItem): item is NewsChannelItem {
   return heroItemType(item) === "news-channel";
+}
+
+export function isNewsPageItem(item: HeroItem): item is NewsPageItem {
+  return heroItemType(item) === "news-page";
 }
 
 /** Ein leerer Eintrag je Sorte, wie ihn der Editor beim Hinzufügen einsetzt. */
@@ -406,6 +440,10 @@ export function emptyNewsChannelItem(): NewsChannelItem {
     count: DEFAULT_CHANNEL_COUNT,
     order: "newest",
   };
+}
+
+export function emptyNewsPageItem(): NewsPageItem {
+  return { type: "news-page", id: newSlideId(), menuId: "" };
 }
 
 /**
@@ -467,6 +505,7 @@ export function parseHeroEntries(entries: readonly unknown[]): HeroItem[] {
     let item: HeroItem | null;
     if (entry.type === "news-post") item = parseNewsPostItem(entry);
     else if (entry.type === "news-channel") item = parseNewsChannelItem(entry);
+    else if (entry.type === "news-page") item = parseNewsPageItem(entry);
     // Unbekannte `type`-Werte werden wie eine Folie gelesen: sie stammen
     // entweder aus einer neueren Fassung — dann fehlt ihnen das Bild und sie
     // fallen ohnehin weg — oder es ist gar keins da, und dann ist es eine.
@@ -587,6 +626,14 @@ const encodeNewsChannelItem = (item: NewsChannelItem): Record<string, unknown> =
   return out;
 };
 
+const encodeNewsPageItem = (item: NewsPageItem): Record<string, unknown> => ({
+  ...(item.unknown ?? {}),
+  type: "news-page",
+  id: item.id,
+  ...(item.pageId === undefined ? {} : { pageId: item.pageId }),
+  menuId: item.menuId,
+});
+
 /**
  * Die Einträge als JSON — die Form, die *im* Attribut steckt, nicht die des
  * Attributs selbst. Dafür ist {@link encodeHeroItemsAttribute} zuständig.
@@ -605,6 +652,7 @@ export function heroItemsToJson(items: readonly HeroItem[]): Record<string, unkn
   return items.map((item) => {
     if (isNewsPostItem(item)) return encodeNewsPostItem(item);
     if (isNewsChannelItem(item)) return encodeNewsChannelItem(item);
+    if (isNewsPageItem(item)) return encodeNewsPageItem(item);
     return encodeSlideItem(item);
   });
 }
