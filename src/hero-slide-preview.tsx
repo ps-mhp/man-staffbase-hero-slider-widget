@@ -37,7 +37,7 @@ import { useResolvedSlides } from "./editors/use-resolved-slides";
 import { SlideMedia, SlideText, slideClassName, useBackdrop, useMediaQuery } from "./hero-slide-media";
 import { SlideZones } from "./slide-zones";
 import type { StageEditing } from "./editors/zone-stage";
-import { HeroItem, isNewsPostItem, isSlideItem } from "./hero-items";
+import { HeroItem, isNewsPageItem, isNewsPostItem, isSlideItem } from "./hero-items";
 import { Slide, hasMedium, isAnimation } from "./slides-model";
 import heroSliderCss from "./styles/hero-slider.scss";
 
@@ -126,13 +126,20 @@ function NewsPlaceholder({ item, text }: { item: HeroItem; text: string }): Reac
 function NewsStages({ item, source }: { item: HeroItem; source: NewsSource }): ReactElement {
   const resolved = useResolvedSlides(item, source);
   if (resolved.state === "idle") {
-    const text = isNewsPostItem(item) ? "Wähle einen Beitrag, dann steht er hier." : "Wähle einen Kanal, dann stehen seine Beiträge hier.";
+    const text = isNewsPostItem(item)
+      ? "Wähle einen Beitrag, dann steht er hier."
+      : isNewsPageItem(item)
+        ? "Wähle eine Seite, dann stehen ihre Beiträge hier."
+        : "Wähle einen Kanal, dann stehen seine Beiträge hier.";
     return <NewsPlaceholder item={item} text={text} />;
   }
   if (resolved.state === "loading") return <NewsPlaceholder item={item} text="Wird geladen …" />;
   const { slides } = resolved;
   if (slides.length === 0) {
-    return <NewsPlaceholder item={item} text="Dazu gibt es nichts zu zeigen. Prüfe die Filter – Beiträge ohne Bild werden standardmäßig übersprungen." />;
+    const text = isNewsPageItem(item)
+      ? "Dazu gibt es nichts zu zeigen. Prüfe die Seite und ihre untergeordneten News-Kanäle."
+      : "Dazu gibt es nichts zu zeigen. Prüfe die Filter – Beiträge ohne Bild werden standardmäßig übersprungen.";
+    return <NewsPlaceholder item={item} text={text} />;
   }
   return (
     <div className="flex flex-col gap-2">

@@ -23,7 +23,7 @@
  * in Gerätebreite; das Panel bleibt daneben.
  *
  * Ein Eintrag ist entweder eine handgepflegte Folie oder ein Verweis auf die
- * News: ein einzelner Beitrag oder ein ganzer Kanal. Nur die Felder in der
+ * News: ein einzelner Beitrag, ein ganzer Kanal oder eine Seite. Nur die Felder in der
  * Mitte wechseln mit der Sorte.
  *
  * Er schreibt nichts selbst zurück und zeichnet keine Knöpfe zum Übernehmen
@@ -50,13 +50,14 @@ import { MediaAccept, PickedMedia } from "@shared/media/media-picker";
 import { useMediaPanel } from "@shared/media/use-media-panel";
 
 import { HeroEntryPreview } from "./hero-slide-preview";
-import { HeroItem, heroItemType, isNewsChannelItem, isNewsPostItem, isSlideItem } from "./hero-items";
+import { HeroItem, heroItemType, isNewsChannelItem, isNewsPageItem, isNewsPostItem, isSlideItem } from "./hero-items";
 import { MAX_ITEMS, entryKindName } from "./editor-entries";
 import type { HeroEditorValue } from "./editor-value";
 import { EditorMedia, EditorMediaContext } from "./editors/editor-media";
 import { EntrySidebar } from "./editors/entry-sidebar";
 import { useItemLabels } from "./editors/item-label";
 import { NewsChannelForm } from "./editors/news-channel-form";
+import { NewsPageForm } from "./editors/news-page-form";
 import { NewsPostForm } from "./editors/news-post-form";
 import { NewsSource, cacheNewsSource, defaultNewsSource } from "./editors/news-source";
 import { SlideForm } from "./editors/slide-form";
@@ -130,6 +131,9 @@ function EntryForm({ item, entries, source, onPick, onPickBlockImage }: EntryFor
   }
   if (isNewsChannelItem(item)) {
     return <NewsChannelForm item={item} onPatch={entries.patch} source={source} />;
+  }
+  if (isNewsPageItem(item)) {
+    return <NewsPageForm key={item.id} item={item} onPatch={entries.patch} source={source} />;
   }
   return null;
 }

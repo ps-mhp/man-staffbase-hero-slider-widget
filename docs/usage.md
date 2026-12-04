@@ -22,7 +22,7 @@ Fenster.
   Animationen laufen.
 - **Rechts:** das Panel **Einstellungen**. Der erste Reiter stellt den
   gewählten Eintrag ein: **Folie** mit **Medium**, **Text** und **Buttons**,
-  **Beitrag** bzw. **Kanal** bei News-Einträgen. Unter **Gestaltung** stehen
+  **Beitrag**, **Kanal** bzw. **Seite** bei News-Einträgen. Unter **Gestaltung** stehen
   **Höhe**, **Volle Breite**, **Lage** und **Abstand unten** der ganzen
   Bühne, unter **Verhalten** **Sekunden pro Folie** und **Bedienelemente
   zeigen**. **Wie bisher** heißt: hier noch nicht festgelegt, es gilt die
@@ -131,6 +131,22 @@ Der Eintrag zählt in der Liste als **einer**, bringt aber mehrere Folien mit.
 Insgesamt zeigt die Bühne nie mehr als acht Folien; was darüber hinausgeht,
 fällt hinten weg.
 
+## News-Seite als Quelle
+
+1. Öffnen Sie den Editor und wählen Sie unter **+ Neu** die **News-Seite**.
+2. Wählen Sie unter **News-Seite** die gewünschte Seite. Ist die Seitenliste
+   nicht erreichbar, können Sie stattdessen die Menükennung der Seite eingeben.
+3. Die Bühne zeigt Beiträge aus allen untergeordneten News-Kanälen, neueste
+   zuerst, bis zu acht Folien. Zusammen mit anderen Einträgen gilt weiterhin
+   die Grenze von acht Folien insgesamt.
+4. Prüfen Sie die Vorschau, klicken Sie auf **Übernehmen** und speichern Sie
+   die Seite.
+
+Bleibt die Vorschau leer, prüfen Sie, ob die gewählte Seite untergeordnete
+News-Kanäle mit veröffentlichten, für Sie sichtbaren Beiträgen enthält und ob
+die Menükennung stimmt. Prüfen Sie auch die Erreichbarkeit der News und laden
+Sie den Editor gegebenenfalls neu.
+
 ## Ein Video als Bühne zeigen
 
 1. Wählen Sie im Editor die Folie aus.
@@ -170,11 +186,11 @@ denn sie wird bei jedem Seitenaufruf geladen.
 1. Öffnen Sie die Einstellungen des Widgets; der Editor öffnet sich mit den
    vorhandenen Einträgen.
 2. Wählen Sie links den zu ändernden Eintrag. Der Zusatz unter dem Titel
-   sagt, um welche Sorte es sich handelt: **Folie**, **News-Beitrag** oder
-   **News-Kanal**.
+   sagt, um welche Sorte es sich handelt: **Folie**, **News-Beitrag**,
+   **News-Kanal** oder **News-Seite**.
 3. Ändern Sie die Felder rechts. Über das Symbol **duplizieren** entsteht eine
    Kopie des gewählten Eintrags direkt dahinter, über **löschen** verschwindet
-   er. Verschieben, Duplizieren und Löschen gelten für alle drei Sorten
+   er. Verschieben, Duplizieren und Löschen gelten für alle Sorten
    gleichermaßen. Bei acht Einträgen sind **+ Neu** und **duplizieren**
    gesperrt.
 4. **Rückgängig** und **Wiederholen** in der Kopfleiste nehmen einzelne

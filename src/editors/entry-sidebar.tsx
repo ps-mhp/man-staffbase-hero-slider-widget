@@ -13,9 +13,9 @@
 
 /**
  * Die linke Spalte des Folien-Editors: alle Einträge in Bühnenreihenfolge,
- * „Neu“ mit den drei Sorten, Sortieren per Ziehen.
+ * „Neu“ mit den vier Sorten, Sortieren per Ziehen.
  *
- * Die Liste behandelt alle drei Sorten gleich — Reihenfolge, Duplizieren und
+ * Die Liste behandelt alle Sorten gleich — Reihenfolge, Duplizieren und
  * Löschen gehören zum Eintrag, nicht zu seiner Sorte. Jede Zeile wie im
  * Screen: Vorschaubild (bei News das Beitragsbild, sonst das Zeichen der
  * Sorte), Titel und „Sorte · Erkennungszeichen“. Fehlerhafte Einträge
@@ -32,7 +32,7 @@ import { ItemList, type ListItem } from "@man/config-ui/sidebar/item-list";
 import { SidebarPanel, type SidebarAddOption } from "@man/config-ui/sidebar/sidebar-panel";
 
 import { MAX_ITEMS, missingPart } from "../editor-entries";
-import { HeroItem, HeroItemType, emptyNewsChannelItem, emptyNewsPostItem } from "../hero-items";
+import { HeroItem, HeroItemType, emptyNewsChannelItem, emptyNewsPageItem, emptyNewsPostItem } from "../hero-items";
 import { emptySlide, firstFrameUrl } from "../slides-model";
 import { ItemLabel } from "./item-label";
 
@@ -88,7 +88,7 @@ function listItems(items: HeroItem[], labels: ItemLabel[], issuesVisible: boolea
   });
 }
 
-/** Der Nachsatz sagt, wofür die Sorte gut ist; ohne ihn müsste man alle drei anlegen, um es zu sehen. */
+/** Der Nachsatz sagt, wofür die Sorte gut ist. */
 function addOptions(onAdd: (fresh: HeroItem) => void): SidebarAddOption[] {
   return [
     {
@@ -111,6 +111,13 @@ function addOptions(onAdd: (fresh: HeroItem) => void): SidebarAddOption[] {
       description: "Die neuesten Beiträge eines Kanals, je eine Folie",
       icon: Rss,
       onSelect: () => onAdd(emptyNewsChannelItem()),
+    },
+    {
+      id: "news-page",
+      label: "News-Seite",
+      description: "Die neuesten Beiträge untergeordneter News-Kanäle, je eine Folie",
+      icon: FileText,
+      onSelect: () => onAdd(emptyNewsPageItem()),
     },
   ];
 }

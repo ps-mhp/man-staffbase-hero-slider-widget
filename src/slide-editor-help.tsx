@@ -36,10 +36,14 @@ export const SLIDE_EDITOR_HELP = (
       nach.
     </li>
     <li>
+      <strong>News-Seite</strong>: Beiträge untergeordneter News-Kanäle, neueste zuerst,
+      bis zu acht Folien.
+    </li>
+    <li>
       Die <strong>Reihenfolge</strong> der Liste ist die Reihenfolge im Slider: am Griff ziehen
       oder über dem Formular nach oben und unten schieben.
     </li>
-    <li>Höchstens {MAX_ITEMS} Einträge; ein Kanal zählt als einer.</li>
+    <li>Höchstens {MAX_ITEMS} Einträge; ein Kanal oder eine Seite zählt als einer.</li>
     <li>Eine Folie ohne Bild wird nicht gezeigt; „Übernehmen“ nennt sie.</li>
     <li>
       Desktop, Tablet und Mobil zeigen den gewählten Eintrag im Gerätrahmen – News als die

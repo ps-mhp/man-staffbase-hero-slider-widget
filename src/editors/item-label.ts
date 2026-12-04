@@ -31,20 +31,23 @@ import {
   HeroItem,
   HeroItemType,
   NewsChannelItem,
+  NewsPageItem,
   NewsPostItem,
   SlideItem,
   heroItemType,
   isNewsChannelItem,
+  isNewsPageItem,
   isNewsPostItem,
   isSlideItem,
 } from "../hero-items";
 import { documentLocales } from "@shared/staffbase/posts";
 import type { NewsChannel } from "@shared/staffbase/channels";
+import type { PageOption } from "@shared/staffbase/pages";
 import { entryKindName } from "../editor-entries";
 import { pickPostContent, pickPostImage } from "../news-slides";
 import { isAnimation, isVideo } from "../slides-model";
 import { animationThumbnail } from "../slide-animation-canvas";
-import { NewsSource, useNewsChannels } from "./news-source";
+import { NewsSource, useNewsChannels, usePages } from "./news-source";
 
 export interface ItemLabel {
   type: HeroItemType;
@@ -102,6 +105,16 @@ function channelLabel(item: NewsChannelItem, kind: string, channels: NewsChannel
   };
 }
 
+function pageLabel(item: NewsPageItem, kind: string, pages: PageOption[]): Omit<ItemLabel, "type"> {
+  return {
+    kind,
+    title: pages.find((page) => page.menuId === item.menuId)?.title ?? (item.menuId === "" ? "Keine Seite gewählt" : item.menuId),
+    description: kind,
+    thumbUrl: undefined,
+    thumbVideo: false,
+  };
+}
+
 /** Titel und Bild der gewählten Beiträge, nachgeladen über ihre Kennungen. */
 function usePostFacts(items: HeroItem[], source: NewsSource): Record<string, PostFacts> {
   const [facts, setFacts] = useState<Record<string, PostFacts>>({});
@@ -152,6 +165,7 @@ function usePostFacts(items: HeroItem[], source: NewsSource): Record<string, Pos
 export function useItemLabels(items: HeroItem[], source: NewsSource): ItemLabel[] {
   const needsChannels = items.some((item) => isNewsChannelItem(item) || (isNewsPostItem(item) && item.channelId !== ""));
   const channels = useNewsChannels(source, needsChannels).entries;
+  const pages = usePages(source, items.some(isNewsPageItem)).entries;
   const facts = usePostFacts(items, source);
 
   return items.map((item) => {
@@ -160,6 +174,7 @@ export function useItemLabels(items: HeroItem[], source: NewsSource): ItemLabel[
     if (isSlideItem(item)) return { type, ...slideLabel(item, kind) };
     if (isNewsPostItem(item)) return { type, ...postLabel(item, kind, facts[item.postId], channels) };
     if (isNewsChannelItem(item)) return { type, ...channelLabel(item, kind, channels) };
+    if (isNewsPageItem(item)) return { type, ...pageLabel(item, kind, pages) };
     return { type, kind, title: "Unbekannter Eintrag", description: kind, thumbUrl: undefined, thumbVideo: false };
   });
 }

@@ -28,7 +28,7 @@ import { fakeDataTransfer } from "@man/config-ui/drop/drag-testing";
 import { MediaClient, MediaItem } from "@shared/media/media-client";
 import { forgetDraggedForTests } from "@shared/media/media-drag";
 import { MAX_ITEMS, SlideEditor } from "./slide-editor";
-import { HeroItem, DEFAULT_CHANNEL_COUNT, NewsChannelItem, NewsPostItem } from "./hero-items";
+import { HeroItem, DEFAULT_CHANNEL_COUNT, NewsChannelItem, NewsPostItem, parseHeroItems, serializeHeroItems } from "./hero-items";
 import type { HeroEditorValue } from "./editor-value";
 import type { Post as NewsPost } from "@shared/staffbase/posts";
 import { NewsChannel } from "@shared/staffbase/channels";
@@ -1009,17 +1009,18 @@ describe("SlideEditor", () => {
       });
     });
 
-    it("bietet die drei Sorten mit ihrem Zweck erst an, wenn das Menü offen ist", async () => {
+    it("bietet die vier Sorten mit ihrem Zweck erst an, wenn das Menü offen ist", async () => {
       setup([]);
       expect(screen.queryByRole("menu")).toBeNull();
 
       await userEvent.click(screen.getByRole("button", { name: "Neu" }));
       const menu = await screen.findByRole("menu");
 
-      expect(within(menu).getAllByRole("menuitem")).toHaveLength(3);
+      expect(within(menu).getAllByRole("menuitem")).toHaveLength(4);
       expect(menu).toHaveTextContent("Bild oder Video mit Text und Buttons");
       expect(menu).toHaveTextContent("Ein Beitrag aus einem Kanal");
       expect(menu).toHaveTextContent("Die neuesten Beiträge eines Kanals, je eine Folie");
+      expect(menu).toHaveTextContent("Die neuesten Beiträge untergeordneter News-Kanäle, je eine Folie");
     });
 
     it("schließt das Menü nach der Wahl", async () => {
@@ -1079,6 +1080,75 @@ describe("SlideEditor", () => {
 
       await waitFor(() => expect(rows()[0]).toHaveTextContent("Beitrag p1"));
       expect(rows()[0]!.querySelector("img")).toHaveAttribute("src", "https://cdn.example.test/eigen.jpg");
+    });
+  });
+
+  describe("News-Seite als Quelle", () => {
+    it("legt eine Seite an, speichert beide Kennungen und zeigt ihre Beiträge in der Vorschau", async () => {
+      const source = stubNewsSource({
+        pages: jest.fn(async () => [{ id: "page-id", menuId: "menu-id", title: "Meine News", href: "/content/page/menu-id" }]),
+        fetchNewsChannelIdsBelow: jest.fn(async () => ["c1"]),
+      });
+      const h = setupLive([], { newsSource: source });
+      await addVia(/^News-Seite/);
+      await choose(await screen.findByTestId("news-page-source"), "Meine News");
+
+      expect(h.latest()[0]).toMatchObject({ type: "news-page", menuId: "menu-id", pageId: "page-id" });
+      expect(parseHeroItems(serializeHeroItems(h.latest()))[0]).toMatchObject({
+        type: "news-page", menuId: "menu-id", pageId: "page-id",
+      });
+      await waitFor(() => expect(rows()[0]).toHaveTextContent("Meine News"));
+      await waitFor(() => expect(source.fetchNewsChannelIdsBelow).toHaveBeenCalledWith("menu-id"));
+      await waitFor(() => expect(screen.getAllByTestId("hero-slide-preview")[0]).toHaveTextContent("Erster Beitrag"));
+    });
+
+    it("erlaubt eine manuelle Menükennung ohne Seitenkatalog und verwirft veraltete Seitenmetadaten", async () => {
+      const h = setupLive([{ type: "news-page", id: "p", menuId: "old", pageId: "old-page" }], {
+        newsSource: stubNewsSource({ pages: jest.fn(async () => []) }),
+      });
+      const input = await screen.findByTestId("news-page-source-manual");
+      expect(screen.getByText(/Die Seitenliste ist hier nicht erreichbar/)).toBeInTheDocument();
+      fireEvent.change(input, { target: { value: "manual-menu" } });
+      expect(h.latest()[0]).toMatchObject({ type: "news-page", menuId: "manual-menu", pageId: undefined });
+      expect(rows()[0]).toHaveTextContent("manual-menu");
+      await waitFor(() => expect(screen.getByTestId("hero-news-preview")).toHaveTextContent("Dazu gibt es nichts zu zeigen"));
+    });
+
+    it("markiert eine fehlende Seite erst nach dem Anzeigen der Fehler", async () => {
+      setup([{ type: "news-page", id: "p", menuId: "" }], { shell: { issuesVisible: true } });
+      expect(within(rows()[0]!).getByText("Fehlerhaft")).toBeInTheDocument();
+      expect(rows()[0]).toHaveTextContent("Seite fehlt");
+      const select = await screen.findByTestId("news-page-source");
+      expect(select).toHaveAttribute("aria-required", "true");
+      expect(select).toHaveAttribute("aria-invalid", "true");
+    });
+
+    it("zeigt wieder die Auswahl, wenn man nach einer manuellen Eingabe zu einer anderen Seite wechselt", async () => {
+      setupLive([
+        { type: "news-page", id: "p1", menuId: "" },
+        { type: "news-page", id: "p2", menuId: "" },
+      ]);
+      await choose(await screen.findByTestId("news-page-source"), "Andere Kennung eingeben …");
+      expect(screen.getByTestId("news-page-source-manual")).toBeInTheDocument();
+      await userEvent.click(rows()[1]!);
+      expect(await screen.findByTestId("news-page-source")).toBeInTheDocument();
+    });
+
+    it("lädt den Seitenkatalog nicht für andere Einträge", () => {
+      const source = stubNewsSource();
+      setup([slide("s")], { newsSource: source });
+      expect(source.pages).not.toHaveBeenCalled();
+    });
+
+    it("erklärt in der Vorschau die fehlende Seite und ein leeres Seitenergebnis passend", async () => {
+      const h = setupLive([{ type: "news-page", id: "p", menuId: "" }], {
+        newsSource: stubNewsSource({ pages: jest.fn(async () => []) }),
+      });
+      expect(screen.getByTestId("hero-news-preview")).toHaveTextContent("Wähle eine Seite");
+      fireEvent.change(await screen.findByTestId("news-page-source-manual"), { target: { value: "manual-menu" } });
+      await waitFor(() => expect(h.latest()[0]).toMatchObject({ menuId: "manual-menu" }));
+      await waitFor(() => expect(screen.getByTestId("hero-news-preview")).toHaveTextContent("untergeordneten News-Kanäle"));
+      expect(screen.getByTestId("hero-news-preview")).not.toHaveTextContent("Filter");
     });
   });
 
