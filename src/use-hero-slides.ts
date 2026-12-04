@@ -35,6 +35,7 @@ import { fetchNewsChannelIdsBelow } from "./news-page-channels";
 export interface HeroSlidesSource {
   fetchPost: (postId: string) => Promise<NewsPost | null>;
   fetchChannelPosts: (channelId: string, limit: number) => Promise<NewsPost[]>;
+  fetchNewsChannelIdsBelow: (menuId: string) => Promise<string[]>;
   locales: () => Promise<string[]>;
 }
 
@@ -42,6 +43,7 @@ export interface HeroSlidesSource {
 export const defaultHeroSlidesSource: HeroSlidesSource = {
   fetchPost,
   fetchChannelPosts,
+  fetchNewsChannelIdsBelow,
   locales: userLocales,
 };
 
@@ -68,7 +70,7 @@ export function useHeroSlides(
       const deps: ResolveDeps = {
         fetchPost: source.fetchPost,
         fetchChannelPosts: source.fetchChannelPosts,
-        fetchNewsChannelIdsBelow,
+        fetchNewsChannelIdsBelow: source.fetchNewsChannelIdsBelow,
         locales,
       };
       const resolved = await resolveHeroItems(items, deps);

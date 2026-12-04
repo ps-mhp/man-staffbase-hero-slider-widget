@@ -25,12 +25,14 @@ import { Post as NewsPost, fetchPost, userLocales } from "@shared/staffbase/post
 import { NewsChannel, fetchChannelPosts, fetchNewsChannels } from "@shared/staffbase/channels";
 import { fetchEntityCatalog } from "@shared/entity-picker/entity-catalog";
 import { PageOption, pageCatalogSource } from "@shared/staffbase/pages";
+import { fetchNewsChannelIdsBelow } from "../news-page-channels";
 
 export interface NewsSource {
   channels: () => Promise<NewsChannel[]>;
   /** Beiträge eines Kanals, neueste zuerst. */
   posts: (channelId: string, limit: number) => Promise<NewsPost[]>;
   post: (postId: string) => Promise<NewsPost | null>;
+  fetchNewsChannelIdsBelow: (menuId: string) => Promise<string[]>;
   locales: () => Promise<string[]>;
   /** Die Seiten des Tenants für das Ziel einer Schaltfläche, zuletzt geänderte zuerst. */
   pages: () => Promise<PageOption[]>;
@@ -44,6 +46,7 @@ export const defaultNewsSource: NewsSource = {
   channels: fetchNewsChannels,
   posts: fetchChannelPosts,
   post: fetchPost,
+  fetchNewsChannelIdsBelow,
   locales: userLocales,
   pages: fetchPageOptions,
 };
@@ -68,6 +71,7 @@ export function cacheNewsSource(source: NewsSource): NewsSource {
   const channels = new Map<string, Promise<NewsChannel[]>>();
   const posts = new Map<string, Promise<NewsPost[]>>();
   const post = new Map<string, Promise<NewsPost | null>>();
+  const newsChannelsBelow = new Map<string, Promise<string[]>>();
   let locales: Promise<string[]> | undefined;
   let pages: Promise<PageOption[]> | undefined;
 
@@ -84,6 +88,8 @@ export function cacheNewsSource(source: NewsSource): NewsSource {
     posts: (channelId, limit) =>
       once(posts, `${channelId}:${String(limit)}`, () => source.posts(channelId, limit)),
     post: (postId) => once(post, postId, () => source.post(postId)),
+    fetchNewsChannelIdsBelow: (menuId) =>
+      once(newsChannelsBelow, menuId, () => source.fetchNewsChannelIdsBelow(menuId)),
     locales: () => {
       locales ??= source.locales();
       return locales;

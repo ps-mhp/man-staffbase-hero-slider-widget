@@ -121,14 +121,15 @@ describe("HeroEntryPreview", () => {
       channels: jest.fn(async () => []),
       posts: jest.fn(async () => [newsPost("p1", "Erster Beitrag"), newsPost("p2", "Zweiter Beitrag")]),
       post: jest.fn(async (id: string) => newsPost(id, `Beitrag ${id}`)),
+      fetchNewsChannelIdsBelow: jest.fn(async () => []),
       locales: jest.fn(async () => ["de_DE"]),
       pages: jest.fn(async () => []),
     });
 
-    const renderWithSource = (item: HeroItem): void => {
+    const renderWithSource = (item: HeroItem, newsSource: NewsSource = source()): void => {
       render(
         <ConfigShellProvider value={{ view: "desktop", setView: () => undefined, preview: true, issuesVisible: false }}>
-          <HeroEntryPreview item={item} source={source()} />
+          <HeroEntryPreview item={item} source={newsSource} />
         </ConfigShellProvider>,
       );
     };
@@ -148,6 +149,22 @@ describe("HeroEntryPreview", () => {
       await waitFor(() => expect(screen.getAllByTestId("hero-slide-preview")).toHaveLength(2));
       expect(screen.getByText("Folie 1 von 2")).toBeInTheDocument();
       expect(screen.getAllByTestId("hero-slide-preview")[1]).toHaveTextContent("Zweiter Beitrag");
+    });
+
+    it("zeigt Beiträge aus Kanälen unter einer News-Seite", async () => {
+      const discover = jest.fn(async () => ["page-channel"]);
+      const posts = jest.fn(async () => [newsPost("page-post", "Seitennachricht")]);
+      renderWithSource({ type: "news-page", id: "page", menuId: "menu" }, {
+        ...source(),
+        fetchNewsChannelIdsBelow: discover,
+        posts,
+      });
+
+      const stage = await screen.findByTestId("hero-slide-preview");
+      expect(stage).toHaveTextContent("Seitennachricht");
+      expect(stage.querySelector("img")).toHaveAttribute("src", "https://cdn.example.test/page-post.jpg");
+      expect(discover).toHaveBeenCalledWith("menu");
+      expect(posts).toHaveBeenCalledWith("page-channel", 8);
     });
 
     it("sagt ohne gewählten Beitrag, was fehlt", () => {

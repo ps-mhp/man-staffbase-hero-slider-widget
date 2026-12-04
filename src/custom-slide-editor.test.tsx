@@ -39,6 +39,7 @@ const news: NewsSource = {
   post: jest.fn(async () => {
     throw new Error("kein Beitrag");
   }),
+  fetchNewsChannelIdsBelow: jest.fn(async () => []),
   locales: jest.fn(async () => ["de_DE"]),
   pages: jest.fn(async () => []),
 };

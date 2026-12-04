@@ -103,6 +103,7 @@ const stubNewsSource = (overrides: Partial<NewsSource> = {}): NewsSource => ({
   channels: jest.fn(async () => [newsChannel("c1", "Unternehmen"), newsChannel("c2", "Technik")]),
   posts: jest.fn(async () => [newsPost("p1", "Erster Beitrag"), newsPost("p2", "Zweiter Beitrag")]),
   post: jest.fn(async (id: string) => newsPost(id, `Beitrag ${id}`)),
+  fetchNewsChannelIdsBelow: jest.fn(async () => []),
   locales: jest.fn(async () => ["de_DE"]),
   pages: jest.fn(async () => [
     { id: "pg1", title: "Fahrzeuge", href: "/content/page/6a5e6703cb02c92e74be1e01", menuId: "6a5e6703cb02c92e74be1e01" },

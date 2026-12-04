@@ -48,6 +48,7 @@ const channelItem: NewsChannelItem = {
 const source = (over: Partial<HeroSlidesSource> = {}): HeroSlidesSource => ({
   fetchPost: jest.fn(async (id: string) => post(id)),
   fetchChannelPosts: jest.fn(async () => [post("x"), post("y")]),
+  fetchNewsChannelIdsBelow: jest.fn(async () => []),
   locales: jest.fn(async () => ["de_DE"]),
   ...over,
 });
@@ -78,6 +79,23 @@ describe("HeroSliderLoader", () => {
     await screen.findByTestId("hero-slider");
     expect(screen.getByTestId("hero-slide-k:x")).toBeInTheDocument();
     expect(screen.getByTestId("hero-slide-k:y")).toBeInTheDocument();
+  });
+
+  it("zeigt Beiträge aus Kanälen unter einer News-Seite", async () => {
+    const discover = jest.fn(async () => ["page-channel"]);
+    const posts = jest.fn(async () => [post("page-post")]);
+    renderLoader([{ type: "news-page", id: "page", menuId: "menu" }], {
+      fetchNewsChannelIdsBelow: discover,
+      fetchChannelPosts: posts,
+    });
+
+    expect(await screen.findByText("Titel page-post")).toBeInTheDocument();
+    expect(screen.getByTestId("hero-slide-page:page-post").querySelector("img")).toHaveAttribute(
+      "src",
+      "https://cdn.test/page-post.jpg",
+    );
+    expect(discover).toHaveBeenCalledWith("menu");
+    expect(posts).toHaveBeenCalledWith("page-channel", 8);
   });
 
   it("zeigt nichts, wenn kein Eintrag eine Folie ergibt", async () => {

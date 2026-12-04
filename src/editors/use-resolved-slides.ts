@@ -26,7 +26,6 @@ import { useEffect, useState } from "react";
 import { HeroItem, isNewsChannelItem, isNewsPageItem, isNewsPostItem, isSlideItem } from "../hero-items";
 import { resolveHeroItems } from "../resolve-hero-items";
 import { Slide } from "../slides-model";
-import { fetchNewsChannelIdsBelow } from "../news-page-channels";
 import { NewsSource } from "./news-source";
 
 export type ResolvedSlides =
@@ -62,7 +61,7 @@ export function useResolvedSlides(item: HeroItem | undefined, source: NewsSource
       const slides = await resolveHeroItems([JSON.parse(key) as HeroItem], {
         fetchPost: source.post,
         fetchChannelPosts: source.posts,
-        fetchNewsChannelIdsBelow,
+        fetchNewsChannelIdsBelow: source.fetchNewsChannelIdsBelow,
         locales,
       });
       if (!cancelled) setResolved({ key, slides });
