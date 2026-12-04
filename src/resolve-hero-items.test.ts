@@ -13,6 +13,7 @@
 
 import { HeroItem, NewsChannelItem, NewsPostItem, SlideItem } from "./hero-items";
 import type { Post as NewsPost } from "@shared/staffbase/posts";
+import { MAX_PARALLEL_LEVEL_REQUESTS } from "@shared/staffbase/menu-tree";
 import { FETCH_LIMIT, MAX_SLIDES, ResolveDeps, resolveHeroItems } from "./resolve-hero-items";
 
 const post = (id: string, over: Partial<NewsPost> = {}): NewsPost => ({
@@ -53,6 +54,7 @@ const channelItem = (over: Partial<NewsChannelItem> = {}): NewsChannelItem => ({
 const deps = (over: Partial<ResolveDeps> = {}): ResolveDeps => ({
   fetchPost: jest.fn(async (id: string) => post(id)),
   fetchChannelPosts: jest.fn(async () => []),
+  fetchNewsChannelIdsBelow: jest.fn(async () => []),
   locales: ["de_DE"],
   ...over,
 });
@@ -61,11 +63,74 @@ const resolve = (items: HeroItem[], over: Partial<ResolveDeps> = {}) =>
   resolveHeroItems(items, deps(over));
 
 describe("resolveHeroItems", () => {
-  it("überspringt eine News-Seite bis ihre Auflösung implementiert ist", async () => {
-    const page = { type: "news-page" as const, id: "page", menuId: "menu", image: slideItem("x").image };
-    const dependencies = deps();
-    expect(await resolveHeroItems([page, slideItem("a")], dependencies)).toEqual([slideItem("a")]);
-    expect(dependencies.fetchChannelPosts).not.toHaveBeenCalled();
+  it("aggregates posts from descendant channels newest first", async () => {
+    const page = { type: "news-page" as const, id: "page", menuId: "menu" };
+    const fetchNewsChannelIdsBelow = jest.fn(async () => ["channel-a", "channel-b"]);
+    const slides = await resolveHeroItems([page], deps({
+      fetchNewsChannelIdsBelow,
+      fetchChannelPosts: jest.fn(async (channelId) => channelId === "channel-a"
+        ? [post("older", { published: "2026-01-01T00:00:00Z" })]
+        : [post("newer", { published: "2026-02-01T00:00:00Z" })]),
+    }));
+
+    expect(slides.map((slide) => slide.id)).toEqual(["page:newer", "page:older"]);
+    expect(fetchNewsChannelIdsBelow).toHaveBeenCalledWith("menu");
+  });
+
+  it("limits page results to eight slides and requests eight posts per channel", async () => {
+    const page = { type: "news-page" as const, id: "page", menuId: "menu" };
+    const fetchChannelPosts = jest.fn(async (channelId: string) =>
+      Array.from({ length: 8 }, (_unused, index) =>
+        post(`${channelId}-${index}`, { published: `2026-02-${String(8 - index).padStart(2, "0")}T00:00:00Z` }),
+      ),
+    );
+
+    const slides = await resolveHeroItems([page], deps({
+      fetchNewsChannelIdsBelow: async () => ["channel-a", "channel-b"],
+      fetchChannelPosts,
+    }));
+
+    expect(fetchChannelPosts).toHaveBeenCalledTimes(2);
+    expect(fetchChannelPosts).toHaveBeenCalledWith("channel-a", MAX_SLIDES);
+    expect(fetchChannelPosts).toHaveBeenCalledWith("channel-b", MAX_SLIDES);
+    expect(slides).toHaveLength(MAX_SLIDES);
+    expect(slides[0].id).toBe("page:channel-a-0");
+  });
+
+  it("keeps posts from healthy channels when another channel rejects", async () => {
+    const page = { type: "news-page" as const, id: "page", menuId: "menu" };
+    const slides = await resolveHeroItems([page], deps({
+      fetchNewsChannelIdsBelow: async () => ["broken", "healthy"],
+      fetchChannelPosts: jest.fn(async (channelId: string) => {
+        if (channelId === "broken") throw new Error("unavailable");
+        return [post("available", { published: "2026-01-01T00:00:00Z" })];
+      }),
+    }));
+
+    expect(slides.map((slide) => slide.id)).toEqual(["page:available"]);
+  });
+
+  it("fetches channels in bounded parallel batches", async () => {
+    const page = { type: "news-page" as const, id: "page", menuId: "menu" };
+    const channels = Array.from({ length: MAX_PARALLEL_LEVEL_REQUESTS + 2 }, (_unused, index) => `channel-${index}`);
+    let active = 0;
+    let peak = 0;
+    const fetchChannelPosts = jest.fn(async () => {
+      active += 1;
+      peak = Math.max(peak, active);
+      await new Promise((resolve) => setTimeout(resolve, 1));
+      active -= 1;
+      return [];
+    });
+
+    await resolveHeroItems([page], deps({
+      fetchNewsChannelIdsBelow: async () => channels,
+      fetchChannelPosts,
+    }));
+
+    expect(fetchChannelPosts).toHaveBeenCalledTimes(channels.length);
+    expect(peak).toBeLessThanOrEqual(MAX_PARALLEL_LEVEL_REQUESTS);
+    expect(peak).toBeGreaterThan(1);
   });
 
   it("fasst eine reine Folienliste durch, ohne das Netz zu fragen", async () => {

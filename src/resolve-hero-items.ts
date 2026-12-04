@@ -27,12 +27,15 @@
 import {
   HeroItem,
   NewsChannelItem,
+  NewsPageItem,
   NewsPostItem,
   isNewsChannelItem,
+  isNewsPageItem,
   isNewsPostItem,
   isSlideItem,
 } from "./hero-items";
 import type { Post as NewsPost } from "@shared/staffbase/posts";
+import { MAX_PARALLEL_LEVEL_REQUESTS } from "@shared/staffbase/menu-tree";
 import { postToSlide } from "./news-slides";
 import { Slide, hasMedium } from "./slides-model";
 
@@ -57,6 +60,7 @@ export const FETCH_LIMIT = 50;
 export interface ResolveDeps {
   fetchPost: (postId: string) => Promise<NewsPost | null>;
   fetchChannelPosts: (channelId: string, limit: number) => Promise<NewsPost[]>;
+  fetchNewsChannelIdsBelow: (menuId: string) => Promise<string[]>;
   /** Sprachen der lesenden Person, vertrauenswürdigste zuerst. */
   locales: string[];
 }
@@ -144,6 +148,37 @@ const resolveNewsChannel = async (
   );
 };
 
+const resolveNewsPage = async (
+  item: NewsPageItem,
+  deps: ResolveDeps,
+): Promise<Slide[]> => {
+  const channelIds = await deps.fetchNewsChannelIdsBelow(item.menuId);
+  const posts: NewsPost[] = [];
+  for (let offset = 0; offset < channelIds.length; offset += MAX_PARALLEL_LEVEL_REQUESTS) {
+    const batch = channelIds.slice(offset, offset + MAX_PARALLEL_LEVEL_REQUESTS);
+    const settled = await Promise.allSettled(
+      batch.map((channelId) => deps.fetchChannelPosts(channelId, MAX_SLIDES)),
+    );
+    for (const result of settled) {
+      if (result.status === "fulfilled") posts.push(...result.value);
+    }
+  }
+
+  const timestamp = (published: string | undefined): number => {
+    const parsed = Date.parse(published ?? "");
+    return Number.isFinite(parsed) ? parsed : 0;
+  };
+  return posts
+    .map((post, index) => ({ post, index }))
+    .sort((left, right) =>
+      timestamp(right.post.published) - timestamp(left.post.published) || left.index - right.index,
+    )
+    .slice(0, MAX_SLIDES)
+    .map(({ post }) =>
+      postToSlide(post, { slideId: slideId(item.id, post.id) }, deps.locales),
+    );
+};
+
 /**
  * Löst alle Einträge zu den Folien auf, die die Bühne zeigt.
  *
@@ -159,6 +194,7 @@ export async function resolveHeroItems(
     items.map(async (item): Promise<Slide[]> => {
       if (isNewsPostItem(item)) return resolveNewsPost(item, deps);
       if (isNewsChannelItem(item)) return resolveNewsChannel(item, deps);
+      if (isNewsPageItem(item)) return resolveNewsPage(item, deps);
       return isSlideItem(item) && hasMedium(item.image) ? [item] : [];
     }),
   );

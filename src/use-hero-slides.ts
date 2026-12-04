@@ -29,6 +29,7 @@ import { Post as NewsPost, fetchPost, userLocales } from "@shared/staffbase/post
 import { fetchChannelPosts } from "@shared/staffbase/channels";
 import { ResolveDeps, resolveHeroItems } from "./resolve-hero-items";
 import { Slide } from "./slides-model";
+import { fetchNewsChannelIdsBelow } from "./news-page-channels";
 
 /** Was der Hook ans Netz gibt; in Tests und im Editor austauschbar. */
 export interface HeroSlidesSource {
@@ -67,6 +68,7 @@ export function useHeroSlides(
       const deps: ResolveDeps = {
         fetchPost: source.fetchPost,
         fetchChannelPosts: source.fetchChannelPosts,
+        fetchNewsChannelIdsBelow,
         locales,
       };
       const resolved = await resolveHeroItems(items, deps);
