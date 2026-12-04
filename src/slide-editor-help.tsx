@@ -33,9 +33,7 @@ export const SLIDE_EDITOR_HELP = (
     </li>
     <li>
       <strong>News-Kanal</strong>: je Beitrag eines Kanals eine Folie – er führt sich selbst
-      nach.
-    </li>
-    <li>
+      nach.{" "}
       <strong>News-Seite</strong>: Beiträge untergeordneter News-Kanäle, neueste zuerst,
       bis zu acht Folien.
     </li>

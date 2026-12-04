@@ -172,12 +172,13 @@ describe("slideEditorShell", () => {
     );
   });
 
-  it("erklärt in der Hilfe die drei Sorten und die Reihenfolge", () => {
+  it("erklärt in der Hilfe die vier Sorten und die Reihenfolge", () => {
     const { container } = render(<>{slideEditorShell.help}</>);
 
     expect(container).toHaveTextContent("Folie");
     expect(container).toHaveTextContent("News-Beitrag");
     expect(container).toHaveTextContent("News-Kanal");
+    expect(container).toHaveTextContent("News-Seite");
     expect(container).toHaveTextContent("Reihenfolge");
     expect(container.querySelectorAll("li").length).toBeLessThanOrEqual(8);
   });
