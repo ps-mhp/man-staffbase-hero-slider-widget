@@ -6,16 +6,61 @@
  *     http://www.apache.org/licenses/LICENSE-2.0
  */
 
-import { fetchMenuLevel } from "@shared/staffbase/menu";
+import { MENU_ENDPOINT, readMenuHref } from "@shared/staffbase/menu";
 import type { MenuEntry } from "@shared/staffbase/menu";
+import type { MenuLevel } from "@shared/staffbase/menu";
+import { isStaffbaseId } from "@shared/staffbase/ids";
 import {
   loadLevelsInParallel,
   MAX_TREE_REQUESTS,
 } from "@shared/staffbase/menu-tree";
 import type { MenuLevelLoader } from "@shared/staffbase/menu-tree";
 
-const NEWS_CHANNEL = /^\/openlink\/content\/news\/([0-9a-f]{24})(?:[/?#]|$)/i;
+const NEWS_CHANNEL = /^\/(?:openlink\/content\/news|news\/archive)\/([0-9a-f]{24})(?:[/?#]|$)/i;
 const MAX_PAGE_DEPTH = 8;
+
+const inFlightLevels = new Map<string, Promise<MenuLevel | null>>();
+
+const loadFreshMenuLevel: MenuLevelLoader = (id) => {
+  if (id === undefined || !isStaffbaseId(id)) return Promise.resolve(null);
+  const known = inFlightLevels.get(id);
+  if (known !== undefined) return known;
+  const request = (async (): Promise<MenuLevel | null> => {
+    try {
+      const response = await fetch(`${MENU_ENDPOINT}/${id}`, {
+        credentials: "same-origin",
+        headers: { Accept: "application/json" },
+      });
+      if (!response.ok) return null;
+      const raw = await response.json() as {
+        id?: unknown;
+        children?: { data?: unknown[] };
+      };
+      if (raw === null || !isStaffbaseId(raw.id)) return null;
+      const entry = (node: { id: string; target?: { url?: unknown }; childrenIds?: unknown; visibility?: unknown }): MenuEntry => {
+        const target = readMenuHref(node.target?.url);
+        return {
+          id: node.id.toLowerCase(), title: node.id, href: target?.href ?? null,
+          external: target?.external ?? false,
+          hasChildren: Array.isArray(node.childrenIds) && node.childrenIds.length > 0,
+          hidden: Array.isArray(node.visibility) && node.visibility.length === 0,
+        };
+      };
+      const children = Array.isArray(raw.children?.data) ? raw.children.data : [];
+      return {
+        entry: entry({ id: raw.id }), parentId: null,
+        children: children.flatMap((child: unknown) => {
+          if (typeof child !== "object" || child === null || !("id" in child) || !isStaffbaseId(child.id)) return [];
+          return [entry(child as Parameters<typeof entry>[0])];
+        }),
+      };
+    } catch {
+      return null;
+    }
+  })().finally(() => inFlightLevels.delete(id));
+  inFlightLevels.set(id, request);
+  return request;
+};
 
 const addChannel = (entry: MenuEntry, ids: Set<string>): void => {
   const match = NEWS_CHANNEL.exec(entry.href ?? "");
@@ -24,7 +69,7 @@ const addChannel = (entry: MenuEntry, ids: Set<string>): void => {
 
 export async function fetchNewsChannelIdsBelow(
   menuId: string,
-  load: MenuLevelLoader = fetchMenuLevel,
+  load: MenuLevelLoader = loadFreshMenuLevel,
 ): Promise<string[]> {
   const root = await load(menuId).catch(() => null);
   if (root === null) return [];

@@ -14,23 +14,23 @@ okno.
   **+ Nowy** oraz liczba wpisów („3 z 8”). Za pomocą uchwytu po lewej stronie wiersza
   można przeciągnąć wpis w nowe miejsce.
   Pod każdym tytułem znajduje się kategoria i oznaczenie, na przykład **Slajd · 2
-  przycisków**, **Wpis z aktualności · Kanał Technika** lub **Kanał aktualności · 3 najnowsze**.
+  przycisków**, **Artykuł z aktualności · Kanał Technika** lub **Kanał aktualności · 3 najnowsze**.
 - **Środek:** u góry **Wpis 2 z 3** z kategorią i czterema symbolami:
   **w górę**, **w dół**, **duplikuj**, **usuń**. Twoje imię
   pojawia się po najechaniu myszką. Poniżej, w dużym formacie, widoczna jest scena
   wybranego wpisu na żywo — każda zmiana po prawej stronie jest natychmiast widoczna,
   animacje działają.
 - **Po prawej:** panel **Ustawienia**. Pierwsza zakładka służy do
-  konfiguracji wybranego wpisu: **slajd** z **nośnikiem**, **tekstem** i **przyciskami**,
-  **wpis** lub **kanał** w przypadku wpisów z aktualności. W sekcji **Układ** znajdują się
-  **wysokość**, **pełna szerokość**, **położenie** i **odstęp od dołu** całej
+  konfiguracji wybranego wpisu: **Slajd** z **nośnikiem**, **tekstem** i **przyciskami**,
+  **Wpis**, **Kanał** lub **Strona** w przypadku wpisów z kategorii „Aktualności”. W sekcji **Układ** znajdują się
+  **Wysokość**, **Pełna szerokość**, **Położenie** i **Odstęp od dołu** całej
   sceny, a w sekcji **Zachowanie** – **sekundy na slajd** oraz **Pokaż elementy sterujące
   **. **Jak dotychczas** oznacza: nie ustalono jeszcze tutaj, obowiązuje
   dotychczasowe ustawienie bloku.
 - **Komputer stacjonarny**, **tablet** i **urządzenie mobilne** wyświetlają wybrany wpis w
-  odpowiedniej szerokości, a wpisy z aktualności jako slajdy utworzone z postów
- ; panel pozostaje obok. **Edytor** przenosi z powrotem do dużego
-  ekranu.
+  odpowiedniej szerokości, a wpisy z aktualności jako slajdy utworzone na podstawie postów
+ ; panel pozostaje obok. **Edytor** przenosi z powrotem do dużej
+  sceny.
 
 ## Konfiguracja sceny z jednym obrazem
 
@@ -38,51 +38,51 @@ okno.
    1920 px; scena przycina go w zależności od szerokości okna do proporcji 21:9 lub
    4:3 — dlatego motyw nie powinien sięgać aż do krawędzi.
 2. Umieść widżet **Hero-Slider** na górze strony, w wierszu
-   bez innych widżetów obok. Jeśli znajduje się w kolumnie obok innych
-   treściami, nie będzie mógł prawidłowo wyświetlać się na całej szerokości.
+   bez innych widżetów obok. Jeśli znajduje się on w kolumnie obok innych
+   treści, nie będzie mógł wyświetlać się poprawnie na całej szerokości.
 3. Otwórz ustawienia widżetu. Edytor otworzy się
-   samoczynnie.
+   automatycznie.
 4. Kliknij nad listą **+ Nowy** i wybierz **Slajd**.
-5. Kliknij w sekcji **Nośnik** na przerywaną powierzchnię **Wybierz zdjęcie lub wideo
+5. Pod pozycją **Nośnik** kliknij na obszar zaznaczony linią przerywaną **Wybierz zdjęcie lub wideo
   ** i wybierz zdjęcie z biblioteki multimediów — lub wprowadź za pomocą
-   opcji **Wstaw adres** adres zdjęcia lub filmu. Bez zdjęcia
+   opcji **Wstaw adres** adres zdjęcia lub filmu. Bez obrazu
    slajd nie zostanie wyświetlony.
 6. W polu **Opis obrazu** wpisz, co jest na nim widoczne. Pozostaw to
-   pole puste tylko wtedy, gdy obraz ma charakter wyłącznie dekoracyjny.
+   pole puste tylko wtedy, gdy obraz pełni wyłącznie funkcję dekoracyjną.
 7. Wpisz **nagłówek**. Niech będzie krótki: do około
    24 znaków zmieści się w jednym wierszu.
 8. Opcjonalnie: **podtytuł** i maksymalnie trzy **przyciski** (**Dodaj
    przycisk**). Przyciski są wyświetlane w formie listy; kliknięcie w wiersz
-   powoduje rozwinięcie jego pól. Dla każdego przycisku wybierz **cel** — **adres**,
+   powoduje rozwinięcie jego pól. Dla każdego przycisku należy wybrać **cel** — **adres**,
    **stronę** lub **artykuł z aktualności** w Staffbase —, **styl** oraz, w razie
-   potrzeby, **ikonę**. Przycisk pojawi się tylko wtedy, gdy wypełnione są zarówno etykieta, **jak i**
-   miejsce docelowe. Na telefonie ekran nie wyświetla dolnego wiersza ani pierwszego
+   w razie potrzeby **symbol**. Przycisk pojawia się tylko wtedy, gdy wypełniono etykietę **i**
+   cel. Na telefonie scena nie wyświetla podtytułu ani pierwszego
    przycisku: wyświetla tam nagłówek, a cały slajd prowadzi
-   do miejsca docelowego pierwszego przycisku; pozostałe przyciski pozostają widoczne. To, co znajduje się w
-   dolnym wierszu, nie powinno więc zawierać treści, które koniecznie muszą zostać
+   do celu pierwszego przycisku; pozostałe przyciski pozostają widoczne. Treść w
+   podtytule nie powinna zatem zawierać niczego, co koniecznie musi zostać
    przeczytane.
 9. Po prawej stronie, w sekcji **Zachowanie**, ustaw **Sekundy na slajd** na `0` —
    w przypadku pojedynczego slajdu nie ma czego zmieniać.
-10. Kliknij **Zastosuj** w prawym górnym rogu.
+10. Kliknij w prawym górnym rogu **Zastosuj**.
 11. Zapisz stronę i sprawdź ją w podglądzie, raz w trybie pełnoekranowym
     i raz w wąskim oknie.
 
-**Biblioteka multimediów jako pasek.** Wybierz **obraz lub wideo** i kliknij **Zastąp**,
-aby otworzyć bibliotekę multimediów jako pasek obok panelu; jej tytuł określa miejsce docelowe, na przykład
+**Biblioteka multimediów jako pasek.** Wybierz **obraz lub wideo** i otwórz **Zastąp**,
+aby wyświetlić bibliotekę multimediów jako pasek obok panelu; jej tytuł określa cel, na przykład
 „Obraz dla slajdu 2”. Kliknięcie obrazu – lub naciśnięcie klawisza Enter – powoduje umieszczenie go
 w tym miejscu. Obrazy z paska można również przeciągać bezpośrednio na dowolne pole obrazu,
 na przykład na wiersz **Format pionowy**: odpowiednie pola zostaną
-zaznaczone podczas przeciągania, a nad miejscem docelowym pojawi się napis „Umieść tutaj”. Filmy można umieszczać tylko
-na slajdach, a nie w polach obrazów artykułu z aktualności. Klawisz Escape lub strzałka
+zaznaczone ramką podczas przeciągania, a nad miejscem docelowym pojawi się napis „Umieść tutaj”. Filmy można umieszczać tylko
+slajdy, a nie pola obrazów w artykule z serwisu informacyjnego. Klawisz Escape lub strzałka
 u góry paska zamyka je bez opuszczania edytora.
 
 ## Tworzenie wielu slajdów
 
 1. Otwórz ustawienia, a tym samym edytor.
-2. Dla każdej kolejnej slajdu wybierz pod **+ Nowy** opcję **Slajd** i
+2. Dla każdej kolejnej slajdu wybierz w sekcji **+ Nowy** opcję **Slajd** i
    wypełnij go tak jak powyżej. Nie można utworzyć więcej niż osiem slajdów — nikt nie przewija
    aż tak daleko.
-3. Zmieniaj kolejność, przeciągając slajd za uchwyt po lewej stronie w nowe miejsce
+3. Zmień kolejność, przeciągając slajd za uchwyt po lewej stronie w nowe miejsce
    lub korzystając z ikon **w górę** i **w dół** nad
    formularzem. Pierwszy slajd to ten, który jest widoczny po załadowaniu strony.
 4. Sprawdź po prawej stronie w sekcji **Zachowanie**, czy pole **Sekundy na slajd** jest puste
@@ -97,14 +97,14 @@ u góry paska zamyka je bez opuszczania edytora.
 3. W sekcji **Kanał** wybierz kanał aktualności. Dopiero wtedy można
    wybrać wpis.
 4. W sekcji **Wpis** wybierz żądany wpis. Do wyboru jest
-   pięćdziesiąt najnowszych wpisów z kanału, z najnowszym na początku.
+   pięćdziesiąt najnowszych wpisów z kanału, z najnowszymi na początku.
 5. Przełącz u góry na **Pulpit**: podgląd pokazuje zdjęcie, nagłówek i
    fragment tekstu dokładnie tak, jak będzie wyglądał później slajd. **Edytor** powoduje powrót.
-6. Opcjonalnie w sekcji **Wygląd**: można wprowadzić własny **nagłówek**, wyłączyć opcję **Pokaż fragment
+6. Opcjonalnie w sekcji **Wygląd**: można wprowadzić własny **nagłówek**, wyłączyć opcję **pokaż fragment
    tekstu** lub zmienić **napis na przycisku**. Przycisk
    zawsze prowadzi do samego wpisu.
-7. Opcjonalnie w sekcji **Medium**: własna **szata graficzna**. Zdjęcie wpisów jest
-   przycinane na potrzeby kanału i nie zawsze dobrze prezentuje się w większym formacie.
+7. Opcjonalnie w sekcji **Medium**: własna **szata graficzna**. Zdjęcie wpisu jest
+   przycięte na potrzeby kanału i nie zawsze dobrze prezentuje się w większym formacie.
 8. **Zastosuj**, zapisz, sprawdź w podglądzie.
 
 ## Wyświetlanie wszystkich wpisów z kanału
@@ -114,7 +114,7 @@ u góry paska zamyka je bez opuszczania edytora.
    Po lewej stronie pojawi się wpis z dopiskiem **Kanał wiadomości** pod tytułem.
 3. W sekcji **Kanał** wybierz kanał wiadomości.
 4. Ustaw **Liczbę wpisów** (domyślnie `3`, maksymalnie osiem).
-5. Wybierz **kolejność**: `Najnowsze najpierw` lub `Najstarsze najpierw`.
+5. Wybierz **Kolejność**: `Najnowsze najpierw` lub `Najstarsze najpierw`.
 6. W razie potrzeby włącz opcje w sekcji **Wybór**:
    - **Tylko wyróżnione posty** — ogranicza wyświetlanie do treści przypiętych
      w aktualnościach.
@@ -131,32 +131,56 @@ Wpis ten liczy się na liście jako **jeden**, ale zawiera kilka slajdów.
 W sumie scena nigdy nie wyświetla więcej niż osiem slajdów; wszystko, co wykracza poza ten limit,
 zostaje pominięte.
 
+## Strona z aktualnościami jako źródło
+
+1. Otwórz edytor i wybierz w sekcji **+ Nowy** opcję **Strona z aktualnościami**.
+2. W sekcji **Strona z aktualnościami** wybierz żądaną stronę. Jeśli lista stron
+   jest niedostępna, możesz zamiast tego wpisać identyfikator menu tej strony.
+3. Scena wyświetla wpisy ze wszystkich podrzędnych kanałów wiadomości, najnowsze
+   na początku, maksymalnie osiem slajdów. W połączeniu z innymi wpisami nadal obowiązuje
+   limit ośmiu slajdów łącznie.
+4. Sprawdź podgląd, kliknij **Zastosuj** i zapisz
+   stronę.
+
+Wyszukiwanie obejmuje do ośmiu poziomów menu poniżej wybranej strony i sprawdza
+maksymalnie 150 pozycji menu, wliczając samą stronę. Kanały znajdujące się głębiej
+lub następujące po nich nie są brane pod uwagę. Wyświetlane są również wpisy bez zdjęcia;
+jeśli brakuje zapowiedzi, jako krótki fragment służy tekst wpisu.
+Zmiany w menu są uwzględniane przy ponownym wyświetleniu, na przykład po
+odświeżeniu strony lub ponownym zaznaczeniu w edytorze; otwarta scena
+nie sprawdza tego samodzielnie w regularnych odstępach czasu.
+
+Jeśli podgląd pozostaje pusty, sprawdź, czy wybrana strona zawiera podrzędne
+kanały wiadomości z opublikowanymi wpisami widocznymi dla Ciebie oraz czy
+identyfikator menu jest prawidłowy. Sprawdź również dostępność wiadomości i w razie potrzeby
+odśwież edytor.
+
 ## Wyświetlanie filmu jako sceny
 
 1. W edytorze wybierz slajd.
-2. W sekcji **Obraz lub wideo** kliknij **Wybierz obraz lub wideo** i
-   wybierz wideo z biblioteki multimediów. Filmy są tam oznaczone symbolem
-   odpowiadającym ich formatowi (np. `MP4`). Przejęta zostanie wersja przekonwertowana przez Staffbase
-   — działa w każdej przeglądarce i zazwyczaj jest znacznie mniejsza niż
+2. W sekcji **Obraz lub film** kliknij **Wybierz obraz lub film** i
+   wybierz film z biblioteki multimediów. Filmy są tam oznaczone
+   swoim formatem (np. `MP4`). Przenoszona jest wersja przekonwertowana przez Staffbase
+   — działa ona w każdej przeglądarce i jest zazwyczaj znacznie mniejsza niż
    oryginał.
 3. Jeśli film znajduje się gdzie indziej: zamiast tego wstaw jego adres za pomocą opcji **Wstaw adres**
   . Musi on zaczynać się od `https://`,
-   a wszyscy czytelnicy muszą mieć możliwość odtworzenia filmu bez logowania.
-   Jeśli kończy się na `.mp4`, `.webm` lub `.mov`, **Typ** zmienia się
-   automatycznie na **Film**; w przeciwnym razie należy zmienić go ręcznie.
-4. W polu **Opis filmu** wpisz, co widać na filmie, lub pozostaw
-   to pole puste, jeśli film ma charakter wyłącznie dekoracyjny.
+  a wszyscy czytelnicy muszą mieć możliwość odtworzenia filmu bez logowania
+  . Jeśli kończy się na `.mp4`, `.webm` lub `.mov`, **Typ** zmienia się
+   automatycznie na **Wideo**; w przeciwnym razie należy zmienić go ręcznie.
+4. W polu **Opis wideo** wpisz, co jest na filmie, lub
+   pola puste, jeśli film ma charakter wyłącznie dekoracyjny.
 5. **Zastosuj**, zapisz, sprawdź w podglądzie.
 
-Film odtwarza się bez dźwięku i w pętli, i to tylko tak długo, jak długo jego slajd znajduje się
-na pierwszym miejscu. Użytkownicy, którzy w systemie ustawili mniejszą liczbę zmian, zobaczą swój pierwszy obraz
-w postaci statycznego zdjęcia. Plik powinien być niewielki — kilka megabajtów na kilka sekund —,
-ponieważ jest on ładowany przy każdym wywołaniu strony.
+Film odtwarza się bez dźwięku i w pętli, i tylko tak długo, jak długo jego klatka znajduje się
+na pierwszym planie. Jeśli w systemie ustawiono mniejszą liczbę ruchów, pierwszy obraz
+będzie statyczny. Należy zadbać o to, by plik był niewielki — kilka megabajtów na kilka sekund —,
+ponieważ będzie on ładowany przy każdym wywołaniu strony.
 
-## Dodaj obraz w formacie pionowym
+## Dodawanie obrazu w orientacji pionowej
 
-1. Umieść w bibliotece fragment tego samego motywu przycięty w formacie
-   pionowym.
+1. Umieść w bibliotece multimediów fragment tego samego motywu przycięty
+   w orientacji pionowej.
 2. W edytorze wybierz odpowiedni slajd.
 3. W wierszu **Format pionowy (opcjonalnie)** kliknij **Wybierz zdjęcie lub wideo
   ** lub, korzystając z opcji **Wstaw adres**, wprowadź adres.
@@ -170,27 +194,27 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
 1. Otwórz ustawienia widżetu; edytor otworzy się z
    istniejącymi wpisami.
 2. Wybierz po lewej stronie wpis, który chcesz zmienić. Dodatek pod tytułem
-   wskazuje, o jaki rodzaj wpisu chodzi: **prezentacja**, **artykuł z aktualności** lub
-   **kanał aktualności**.
+   wskazuje, o jaki rodzaj wpisu chodzi: **prezentacja**, **artykuł z aktualności**,
+   **kanał aktualności** lub **strona aktualności**.
 3. Zmień pola po prawej stronie. Za pomocą ikony **duplikuj** tworzona jest
    kopia wybranego wpisu bezpośrednio za nim, a za pomocą **usuń**
-   znika on. Przenoszenie, duplikowanie i usuwanie dotyczą wszystkich trzech rodzajów
+   znika on. Przenoszenie, duplikowanie i usuwanie dotyczą wszystkich rodzajów
    w równym stopniu. Gdy jest osiem wpisów, opcje **+ Nowy** i **duplikuj**
    są zablokowane.
-4. **Cofnij** i **Powtórz** W pasku nagłówkowym można cofać poszczególne
-   kroki lub je przywracać.
-5. Przycisk **Zastosuj** zapisuje zmiany w widżecie — dopiero potem
-   następuje zapisanie strony. Jeśli na slajdzie brakuje obrazu, edytor
-   nie zapisuje żadnych zmian: status wskazuje ten slajd, a lista go zaznacza.
-6. Przyciski **Anuluj** lub **Zamknij** wyświetlają monit, dopóki zmiany nie zostaną
-   zatwierdzone: **Odrzuć**, **Kontynuuj edycję** lub **Zastosuj**.
+4. Przyciski **Cofnij** i **Powtórz** na pasku górnym pozwalają cofnąć poszczególne
+   kroki lub je przywrócić.
+5. **Zastosuj** zapisuje zmiany w widżecie — dopiero potem następuje
+   zapisanie strony. Jeśli na slajdzie brakuje obrazu, edytor
+   niczego nie zapisuje: status wskazuje slajd, a lista go zaznacza.
+6. Przyciski **Anuluj** lub **Zamknij** wyświetlają monit, dopóki nic nie
+   zostało zatwierdzone: **Odrzuć**, **Kontynuuj edycję** lub **Zatwierdź**.
 
 ## Jeśli coś nie działa
 
 1. **Scena pozostaje pusta.** Brakuje co najmniej jednego obrazu: slajdy bez obrazu
    nie są wyświetlane. Otwórz edytor i sprawdź każdy wpis pod kątem
-   obecności obrazu — w przypadku wpisów z aktualnościami w podglądzie (**Desktop**).
-2. **Obraz nie zajmuje całej szerokości.** Czy widget znajduje się w
+   obecności obrazu — w przypadku wpisów z sekcji Aktualności w podglądzie (**Desktop**).
+2. **Obraz nie zajmuje całej szerokości.** Czy widżet znajduje się w
    kolumnie obok innych treści? W takim razie umieść go w osobnym wierszu.
    W przeciwnym razie sprawdź, czy po prawej stronie w sekcji **Układ** opcja **Pełna szerokość**
    jest włączona.
@@ -208,8 +232,8 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
 6. **Na stronie brakuje slajdu z wiadomością.** Artykuł został usunięty,
   przeniesiony lub jest niewidoczny dla czytelnika. Pozostałe slajdy
   pozostają nienaruszone. Sprawdź wpis w podglądzie edytora.
-7. **Wpis na kanale zawiera mniej slajdów niż ustawiono.** Filtry są
-   zbyt wąskie — najczęściej **Tylko wpisy ze zdjęciem** w przypadku kanału bez zdjęć — lub
+7. **Wpis w kanale zawiera mniej slajdów niż ustawiono.** Filtry są
+   zbyt wąskie — zazwyczaj **Tylko wpisy ze zdjęciem** w kanale bez zdjęć — lub
    scena jest już zapełniona ośmioma slajdami.
 
 ## Swobodne projektowanie slajdu
@@ -221,7 +245,7 @@ ponieważ jest on ładowany przy każdym wywołaniu strony.
    Podczas przeciągania strefa, nad którą zwolnisz przycisk myszy, zostanie podświetlona. Bez przeciągania:
    kliknij element, a pojawi się on w lewym dolnym rogu.
 3. Kliknięcie elementu na scenie otwiera jego ustawienia po prawej stronie:
-   tekst, rozmiar, kolor, **strefa** i **ukryj na urządzeniach mobilnych**. **Powrót do
+   tekst, rozmiar, kolor, **strefa** oraz **ukryj na urządzeniach mobilnych**. **Powrót do
    slajdu** prowadzi do katalogu. Elementy można również przeciągać na scenie do
    innej strefy.
 4. Jeśli strefa ma być szersza lub wyższa — na przykład cały górny rząd —,

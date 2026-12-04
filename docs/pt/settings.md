@@ -5,7 +5,7 @@ as entradas à esquerda, no centro, em destaque, a área de trabalho da entrada 
 todas as configurações à direita no painel **Configurações** — separadores
 **Slide** (ou **Publicação**, **Canal**) para a entrada, **Design** e
 **Comportamento** para todo o palco. Sem nenhuma entrada, o painel chama-se **Widget**. Na caixa de diálogo do Staffbase, resta apenas o campo de texto
-«Entradas» atrás do editor; trata-se da versão preliminar e não precisa de ser alterado
+«Entradas» atrás do editor; trata-se da versão preliminar e não deve ser alterada
 .
 
 | Configuração | Descrição |
@@ -18,7 +18,7 @@ todas as configurações à direita no painel **Configurações** — separadore
 | --- | --- |
 | Altura | `Altura da secção` é a predefinição. Ao lado, `Pequena (320–420 px)`, `Média (420–560 px)`, `Grande (560–720 px)` e `Altura do ecrã`. |
 | Largura total | Quando ativada (predefinição), a imagem ocupa toda a largura da janela, enquanto o texto permanece alinhado à margem da página. Quando desativada, o palco permanece na coluna de conteúdo. |
-| Posição | `Após a barra de navegação` é a predefinição: o palco começa abaixo da linha da barra de navegação. `Antes da barra de navegação` coloca-o alinhado com o menu e deslocará a barra de navegação para baixo. Aplica-se apenas se o painel estiver na parte superior da página e se a página tiver, de facto, uma barra de navegação. |
+| Posição | `Após a trilha de navegação` é a predefinição: o palco começa abaixo da linha da trilha de navegação. `Antes da trilha de navegação` coloca-o alinhado com o menu e deslocará a trilha de navegação para baixo. Aplica-se apenas se o painel estiver na parte superior da página e se a página tiver, de facto, uma barra de navegação. |
 | Espaço inferior | `Nenhum` é a predefinição: o bloco seguinte encosta diretamente — na opção «Antes da barra de navegação», diretamente abaixo da barra de navegação. `Espaço da página` mantém, por baixo do painel, o espaço que a página coloca entre os seus blocos. |
 
 ### Painel «Definições», separador «Comportamento»
@@ -49,19 +49,19 @@ nada. Os campos antigos estão ocultos na caixa de diálogo.
 
 Todos os três constam na mesma lista, podem ser misturados e ordenados arrastando a
 alça ou através dos botões **para cima** e **para baixo**. No total,
-o palco mostra, no máximo, oito slides — uma entrada de canal conta com todos os
-slides que contribui.
+o palco exibe, no máximo, oito diapositivos — uma entrada de canal conta com todos os
+diapositivos que contribui.
 
-## Campos de um slide
+## Campos de um diapositivo
 
 | Campo | Descrição |
 | --- | --- |
-| Estrutura | **Fixo**: título, subtítulo e botões numa posição fixa no canto inferior esquerdo. **Definido pelo utilizador**: elementos em nove zonas, dispostos no palco (ver abaixo). A mudança mantém o que já está presente. |
+| Estrutura | **Fixo**: título, subtítulo e botões numa posição fixa no canto inferior esquerdo. **Definido pelo utilizador**: elementos organizados em nove zonas no palco (ver abaixo). A mudança mantém o que já está presente. |
 | Fundo | **Imagem ou vídeo** (um ficheiro, ver abaixo) ou **Animação**: um padrão em movimento composto por quadrados nas cores da MAN, desenhado pelo próprio widget. Uma animação adapta-se a qualquer tamanho de palco, não requer formato vertical e não carrega nada adicional. |
-| Padrão | Apenas com animação. Angular: **Onda** (quadrados finos, por onde passa uma onda que os eleva), **Grelha** (grelha tranquila com uma faixa de luz que se desloca), **Módulos** (módulos distribuídos de forma aleatória que pulsam). Redondos: **Pontos** (pontos finos que criam uma ondulação), **Linhas** (linhas de cota fluidas, algumas em vermelho), **Anéis** (anéis de pontos que se espalham suavemente a partir da direita), **Corrente** (partículas que circulam e flutuam). A página de texto à esquerda — na parte inferior do telemóvel — permanece sempre livre. |
-| Fundo | Apenas na animação. **Opaco**, **75 %**, **50 %**, **25 %** ou **Transparente**: por baixo, a secção por trás do palco é visível; os padrões e a letra mantêm-se nítidos. |
+| Padrão | Apenas com animação. Angular: **Onda** (quadrados finos, por onde passa uma onda que os eleva), **Grelha** (grelha tranquila com uma faixa de luz que se desloca), **Módulos** (módulos distribuídos de forma aleatória que pulsam). Redondos: **Pontos** (pontos finos que criam uma ondulação), **Linhas** (linhas de cota fluidas, algumas em vermelho), **Anéis** (anéis de pontos que se espalham suavemente a partir da direita), **Corrente** (partículas que circulam e flutuam). O lado do texto à esquerda — na parte inferior do telemóvel — permanece sempre livre. |
+| Fundo | Apenas na animação. **Opaco**, **75 %**, **50 %**, **25 %** ou **Transparente**: por baixo, a secção por trás do palco transparece; os padrões e a letra mantêm-se nítidos. |
 | Tom de fundo | Apenas com animação. **Escuro** (antracite) ou **Claro** (branco). A letra torna-se automaticamente branca ou antracite — consoante o que for mais legível no fundo visível, mesmo com um fundo translúcido sobre uma secção colorida. |
-| Ritmo | Apenas na animação. **Lento** (uma repetição em 20 segundos) ou **Rápido** (12 segundos). Se a configuração «Reduzir movimento» do dispositivo estiver ativada, a animação fica parada. |
+| Ritmo | Apenas na animação. **Lento** (uma passagem em 20 segundos) ou **Rápido** (12 segundos). Se a configuração «Reduzir movimento» do dispositivo estiver ativada, a animação fica parada. |
 | Destaques a vermelho | Apenas na animação. Interruptor: os elementos vermelhos acompanham o movimento — aproximadamente um em cada cem no campo; no caso de linhas e anéis, linhas ou anéis inteiros individuais. |
 | Imagem ou vídeo | Obrigatório se o fundo for **imagem ou vídeo**. Da biblioteca multimédia ou através de um endereço (`https://…`). Horizontal, com pelo menos 1920 px de largura. Sem imagem ou vídeo, o slide não é apresentado. |
 | Endereço | Em **Inserir endereço**, em vez da biblioteca multimédia: o endereço `https` de uma imagem ou vídeo. Outros endereços não são aceites. |
@@ -72,7 +72,7 @@ slides que contribui.
 | Subtítulo | Opcional, uma a duas linhas. |
 | Botões | Opcional, até três por diapositivo. Apresentam-se como uma lista com estilo e destino; um clique expande os campos de um botão. Subir/descer, duplicar e eliminar através dos ícones acima dos campos. Um botão só aparece se o texto e o destino estiverem preenchidos. Apenas em slides editados manualmente; os slides de notícias obtêm o seu botão a partir da publicação. |
 | Destino | **Endereço** (`https://…`, `mailto:…`, `tel:…` ou um caminho como `/content/…`), **página** da Staffbase ou **artigo de notícias** da Staffbase (primeiro o canal, depois o artigo). Outros endereços, como `javascript:`, não são aceites. |
-| Estilo | **Preenchido a vermelho** (ação principal, predefinição), **Preenchido a branco**, **Contorno branco** ou **Referência de texto**. Os novos botões, a partir do segundo, começam por um contorno, para que não haja duas áreas vermelhas lado a lado. |
+| Estilo | **Preenchido a vermelho** (ação principal, predefinição), **Preenchido a branco**, **Contorno branco** ou **Referência de texto**. Os novos botões, a partir do segundo, começam com contorno, para que não haja duas áreas vermelhas lado a lado. |
 | Ícone | Opcional: seta, ângulo, ligação externa, descarregar, reproduzir, documento, calendário, e-mail, telefone ou informação. Com o ícone, aparece **O ícone aparece**: antes ou depois do texto. |
 | Abrir num novo separador | Botão. Abre o destino do botão num novo separador. É habitual para destinos externos. |
 
@@ -146,7 +146,7 @@ linha de alinhamento. No painel à direita encontra-se o catálogo dos blocos de
 | Texto | Texto, tamanho (**L**, **M**, **S**), cor. |
 | Etiqueta | Texto curto acima de um título, cor. |
 | Botões | Até três botões, tal como no slide fixo. |
-| Imagem ou logótipo | Da biblioteca multimédia ou por endereço, descrição, tamanho: **S** um terço, **M** dois terços, **L** toda a largura da zona — no máximo um quinto, dois quintos ou três quintos da altura do palco (em dispositivos móveis, com **L**, pouco menos de metade). Para uma imagem grande, alargue a zona (**Largura**). As imagens com fundo transparente (PNG, SVG) ficam bem em qualquer fundo. |
+| Imagem ou logótipo | Da biblioteca multimédia ou por endereço, descrição, tamanho: **S** um terço, **M** dois terços, **L** toda a largura da zona — no máximo um quinto, dois quintos ou três quintos da altura do palco (em dispositivos móveis, no caso de **L**, pouco menos de metade). Para uma imagem grande, alargue a zona (**Largura**). As imagens com fundo transparente (PNG, SVG) ficam bem em qualquer fundo. |
 | Ícone | Símbolo, tamanho, cor. |
 
 Além disso, para cada bloco: **Zona** (uma seleção 3×3 como o palco),

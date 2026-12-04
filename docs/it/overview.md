@@ -43,8 +43,8 @@ di un canale.
   La didascalia e il primo pulsante vengono nascosti — al loro posto, un
   tocco in un punto qualsiasi della diapositiva porta alla destinazione del primo pulsante. Per gli
   screen reader, la sua etichetta rimane il nome di questo link. Gli altri
-  pulsanti rimangono visibili come icone. Se una diapositiva non ha una destinazione, non è
-  possibile toccarla.
+  pulsanti rimangono visibili come icone. Se una diapositiva non ha una destinazione,
+  non è nemmeno cliccabile.
 - Chi ha impostato «Riduci animazioni» nel sistema operativo non vede alcun
   cambio automatico né alcuna dissolvenza — solo gli elementi di controllo.
 - Le diapositive delle notizie hanno lo stesso aspetto di qualsiasi altra diapositiva. Il fatto che il contenuto provenga

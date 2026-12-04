@@ -1,4 +1,4 @@
-# Perguntas frequentes
+# Perguntas Frequentes
 
 **Pergunta:** Criei um slide, mas o palco permanece vazio.
 
@@ -22,7 +22,7 @@ este não aparece.
 Resposta: O botão precisa de **ambos** — texto e destino. Enquanto
 um dos campos estiver vazio, não será apresentado. No caso de um endereço livre,
 só são válidos `https://…`, `mailto:…`, `tel:…` e caminhos como `/content/…`; o
-formulário avisa se um endereço não for aceite.
+formulário avisa quando um endereço não é aceite.
 
 **Pergunta:** A imagem não ocupa toda a largura da janela.
 
@@ -80,7 +80,7 @@ permanece com a publicação que selecionou.
 Resposta: A publicação foi eliminada, movida ou não está visível para o leitor.
 Apenas esse slide desapareceu; os restantes permanecem.
 
-**Pergunta:** A minha entrada do canal mostra menos slides do que os configurados.
+**Pergunta:** A minha entrada do canal mostra menos slides do que os definidos.
 
 Resposta: Na maioria das vezes, os filtros estão demasiado restritos. **Apenas publicações com imagem** é
 a predefinição — um canal sem imagens não apresenta, portanto, nada. Verifique a

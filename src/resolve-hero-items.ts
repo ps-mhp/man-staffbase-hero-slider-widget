@@ -175,7 +175,7 @@ const resolveNewsPage = async (
     )
     .slice(0, MAX_SLIDES)
     .map(({ post }) =>
-      postToSlide(post, { slideId: slideId(item.id, post.id) }, deps.locales),
+      postToSlide(post, { slideId: slideId(item.id, post.id), bodyFallback: true }, deps.locales),
     );
 };
 
@@ -190,11 +190,28 @@ export async function resolveHeroItems(
   items: HeroItem[],
   deps: ResolveDeps,
 ): Promise<Slide[]> {
+  let active = 0;
+  const waiting: Array<() => void> = [];
+  const fetchChannelPosts: ResolveDeps["fetchChannelPosts"] = async (id, limit) => {
+    if (active >= MAX_PARALLEL_LEVEL_REQUESTS) {
+      await new Promise<void>((resume) => waiting.push(resume));
+    } else {
+      active++;
+    }
+    try {
+      return await deps.fetchChannelPosts(id, limit);
+    } finally {
+      const resume = waiting.shift();
+      if (resume === undefined) active--;
+      else resume();
+    }
+  };
+  const boundedDeps = { ...deps, fetchChannelPosts };
   const resolved = await Promise.all(
     items.map(async (item): Promise<Slide[]> => {
-      if (isNewsPostItem(item)) return resolveNewsPost(item, deps);
-      if (isNewsChannelItem(item)) return resolveNewsChannel(item, deps);
-      if (isNewsPageItem(item)) return resolveNewsPage(item, deps);
+      if (isNewsPostItem(item)) return resolveNewsPost(item, boundedDeps);
+      if (isNewsChannelItem(item)) return resolveNewsChannel(item, boundedDeps);
+      if (isNewsPageItem(item)) return resolveNewsPage(item, boundedDeps);
       return isSlideItem(item) && hasMedium(item.image) ? [item] : [];
     }),
   );

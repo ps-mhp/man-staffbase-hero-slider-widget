@@ -20,7 +20,7 @@ non è stato accettato — deve iniziare con `https://`.
 non viene visualizzata.
 
 Risposta: Il pulsante richiede **entrambi** — didascalia e destinazione. Finché
-uno dei campi è vuoto, non viene visualizzato. Per un indirizzo libero
+uno dei campi è vuoto, non viene visualizzato. Per quanto riguarda l’indirizzo,
 sono validi solo `https://…`, `mailto:…`, `tel:…` e percorsi come `/content/…`; il
 modulo avvisa se un indirizzo non viene accettato.
 
@@ -33,7 +33,7 @@ Posizionatelo in una riga a sé stante nella parte superiore della pagina.
 **Domanda:** Il testo non si trova nel punto in cui inizia il resto del contenuto della pagina.
 
 Risposta: L’area di visualizzazione si adatta alla larghezza del contenuto segnalata dalla pagina.
-Se la larghezza differisce, segnali il caso indicando l’indirizzo della pagina.
+Se la larghezza differisce, segnalate il caso indicando l’indirizzo della pagina.
 
 **Domanda:** Al posto dell’editor vedo un campo di testo «Voci» con delle
 parentesi graffe al suo interno.
@@ -45,7 +45,7 @@ al suo interno fa scomparire tutte le diapositive.
 
 **Domanda:** La presentazione non passa automaticamente da una diapositiva all’altra.
 
-Risposta: Tre possibili cause: c’è una sola diapositiva; **secondi per diapositiva**
+Risposta: Tre possibili cause: c’è una sola diapositiva; **Secondi per diapositiva**
 (nell’editor, a destra sotto **Comportamento**) è impostato su `0`; oppure nel sistema operativo è attivata l’opzione «Riduci movimento».
 In quest’ultimo caso è intenzionale: è comunque possibile sfogliare le diapositive tramite le frecce
 e le linee.
@@ -122,7 +122,7 @@ lasciare lo spazio vuoto.
 
 Risposta: L’impostazione ha effetto solo se si verificano tre condizioni: la pagina ha
 effettivamente una barra di navigazione, la barra si trova nella parte superiore della pagina e
-non c’è altro contenuto sopra di essa. Se una di queste condizioni non è soddisfatta, la
+non vi è altro contenuto sopra di essa. Se una di queste condizioni non è soddisfatta, la
 palcoscenico sotto la barra di navigazione — una barra di navigazione al centro della pagina sarebbe
 peggiore che non avere alcuna modifica. Nell’editor, in questo caso, compare un avviso
 sopra il palcoscenico. Sulla pagina pubblicata non compare; lì
@@ -142,7 +142,7 @@ spazio.
 Risposta: «Nessuno» elimina la distanza dal blocco successivo nella stessa
 sezione. Se il palco è l’ultimo blocco della sua sezione, la
 sezione termina comunque con esso. Lo spazio che rimane è la distanza interna
-della sezione seguente — appartiene a quest’ultima e può essere modificata nelle sue
+della sezione successiva — appartiene a quest’ultima e può essere modificata nelle sue
 impostazioni della sezione. Se il contenuto successivo si trova nella stessa sezione
 del palco, con «Nessuno» si allinea direttamente ad esso.
 

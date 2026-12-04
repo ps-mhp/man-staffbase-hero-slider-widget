@@ -23,3 +23,20 @@ it("caches channel discovery promises by menu ID", async () => {
   expect(discover).toHaveBeenNthCalledWith(1, "menu");
   expect(discover).toHaveBeenNthCalledWith(2, "other");
 });
+
+it("refreshes channel discovery after a completed request, including an empty result", async () => {
+  const discover = jest.fn()
+    .mockResolvedValueOnce([])
+    .mockResolvedValueOnce(["new-channel"]);
+  const source = cacheNewsSource({ ...defaultNewsSource, fetchNewsChannelIdsBelow: discover });
+  expect(await source.fetchNewsChannelIdsBelow("menu")).toEqual([]);
+  expect(await source.fetchNewsChannelIdsBelow("menu")).toEqual(["new-channel"]);
+  expect(discover).toHaveBeenCalledTimes(2);
+});
+
+it("retries discovery after rejection", async () => {
+  const discover = jest.fn().mockRejectedValueOnce(new Error("offline")).mockResolvedValueOnce(["channel"]);
+  const source = cacheNewsSource({ ...defaultNewsSource, fetchNewsChannelIdsBelow: discover });
+  await expect(source.fetchNewsChannelIdsBelow("menu")).rejects.toThrow("offline");
+  await expect(source.fetchNewsChannelIdsBelow("menu")).resolves.toEqual(["channel"]);
+});

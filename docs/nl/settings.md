@@ -70,7 +70,7 @@ dia’s die het bijdraagt.
 | Staand formaat | Optioneel. Wordt weergegeven op smalle, staande schermen. Ontbreekt dit, wordt overal het liggende formaat gebruikt. |
 | Kop | Houd het kort: tot ongeveer 24 tekens blijft het op één regel. |
 | Ondertitel | Optioneel, één tot twee regels. |
-| Knoppen | Optioneel, maximaal drie per dia. Worden weergegeven als lijst met stijl en bestemming; een klik opent de velden van een knop. Naar boven/beneden, dupliceren en verwijderen via de pictogrammen boven de velden. Een knop verschijnt alleen als de tekst en de bestemming zijn ingevuld. Alleen bij handmatig bijgewerkte dia’s; nieuwsdia’s krijgen hun knop uit het bericht. |
+| Knoppen | Optioneel, maximaal drie per dia. Worden weergegeven als lijst met stijl en bestemming; een klik opent de velden van een knop. Naar boven/beneden, dupliceren en verwijderen via de pictogrammen boven de velden. Een knop verschijnt alleen als de tekst en de bestemming zijn ingevuld. Alleen bij handmatig onderhouden dia’s; nieuwsdia’s krijgen hun knop uit het bericht. |
 | Bestemming | **Adres** (`https://…`, `mailto:…`, `tel:…` of een pad zoals `/content/…`), **pagina** uit Staffbase of **nieuwsbericht** uit Staffbase (eerst kanaal, dan bericht). Andere adressen, zoals `javascript:`, worden niet overgenomen. |
 | Stijl | **Rood gevuld** (hoofdactie, standaard), **Wit gevuld**, **Witte omtrek** of **Tekstlink**. Nieuwe knoppen vanaf de tweede beginnen als omtrek, zodat er geen twee rode vlakken naast elkaar staan. |
 | Pictogram | Optioneel: pijl, hoek, externe link, downloaden, afspelen, document, kalender, e-mail, telefoon of informatie. Bij gebruik van een pictogram verschijnt **pictogram staat**: voor of na de tekst. |
@@ -105,13 +105,13 @@ dia’s die het bijdraagt.
 
 - **Hoogte** fungeert als grens, niet als vaste hoogte: het podium is op brede
   schermen 21:9 en op smalle schermen 4:3 en wordt alleen aan de randen van het
-  geselecteerde niveau vastgeklemd.
+  geselecteerde niveau vastgezet.
 - `Schermhoogte` vult de zichtbare zijde minus de koptekst,
   maar minimaal 420 px.
 - **Seconden per dia** is pas vanaf de tweede dia van toepassing.
 - Wie in het besturingssysteem „Beweging verminderen“ heeft ingesteld, ziet geen
   wisseling vanzelf — ongeacht deze instelling.
-- Bovenaan sluit het podium altijd gelijk aan — aan de broodkruimels of, bij
+- Bovenaan sluit het podium altijd gelijk op — aan de broodkruimels of, bij
   „Voor de broodkruimels“, aan het menu. De binnenafstand die de sectie boven
   zijn eerste blok aanhoudt, wordt hiervoor gecompenseerd. Dit gebeurt alleen als
   er geen andere inhoud boven het podium staat.
@@ -125,7 +125,7 @@ dia’s die het bijdraagt.
   het daarin alleen staat. Met andere blokken in dezelfde sectie behoudt het
   zijn beeldverhouding, en de blokken schuiven zonder tussenruimte tegen het podium aan.
 - De bedieningselementen verschijnen pas vanaf de tweede dia. Op smalle
-  schermen zijn de pijltjes verborgen; daar wordt geveegd.
+  schermen worden de pijltjes verborgen; daar wordt geveegd.
 - Een bericht dat wordt verwijderd of dat niet zichtbaar is voor de lezer,
   neemt alleen zijn eigen dia mee. De overige dia’s blijven staan.
 - Nieuwsdia’s volgen de taal van de lezer, voor zover het bericht
@@ -146,7 +146,7 @@ uitlijningslijn. In het paneel rechts staat de catalogus met bouwstenen.
 | Tekst | Tekst, grootte (**L**, **M**, **S**), kleur. |
 | Label | Korte tekst boven een kop, kleur. |
 | Knoppen | Maximaal drie knoppen, net als bij de vaste dia. |
-| Afbeelding of logo | Uit de mediabibliotheek of via een adres, beschrijving, grootte: **S** een derde, **M** twee derde, **L** de volledige breedte van de zone — maximaal een vijfde, twee vijfde respectievelijk drie vijfde van de hoogte van het podium (op mobiele apparaten bij **L** iets minder dan de helft). Maak de zone breder voor een grote afbeelding (**Breedte**). Afgesneden afbeeldingen (PNG, SVG) komen op elke achtergrond goed tot hun recht. |
+| Afbeelding of logo | Uit de mediabibliotheek of via adres, beschrijving, grootte: **S** een derde, **M** twee derde, **L** de volledige breedte van de zone — maximaal een vijfde, twee vijfde respectievelijk drie vijfde van de hoogte van het podium (op mobiele apparaten bij **L** iets minder dan de helft). Maak de zone breder voor een grote afbeelding (**Breedte**). Afgesneden afbeeldingen (PNG, SVG) komen op elke achtergrond goed tot hun recht. |
 | Pictogram | Symbool, grootte, kleur. |
 
 Voor elk bouwsteen bovendien: **Zone** (een 3×3-selectie zoals het podium),
@@ -167,12 +167,12 @@ staat linksonder.
 breedte“) of de linkerkolom („links, volledige hoogte“). De zone breidt zich eerst
 naar rechts of naar beneden uit, en aan de rand naar links of naar boven; de bouwstenen van de
 overlappende zones komen achter hun eigen zones te staan, de uitlijning blijft behouden. Bij
-verkleining blijft de zone op de pagina staan waar haar bouwstenen zich bevinden. Een
+verkleining blijft de zone op de zijde staan waar haar bouwstenen zich bevinden. Een
 grootte die een andere samengevoegde zone slechts gedeeltelijk zou raken, wordt niet
 aangeboden.
 
 **Op mobiel** staan de zones in leesvolgorde onder elkaar (linksboven, boven
 midden, rechtsboven, midden links …; een samengevoegde zone op de plaats
 van haar linkerbovenhoek); naar rechts uitgelijnde elementen verschuiven naar links,
-midden uitgelijnde elementen blijven in het midden, knoppen blijven knoppen. Wat op de telefoon te veel is, wordt met **Mobiel verbergen**
+middenuitgelijnde elementen blijven in het midden, knoppen blijven knoppen. Wat op de telefoon te veel is, wordt met **Mobiel verbergen**
 verborgen; dit kan hierboven worden gecontroleerd met **Mobiel**.

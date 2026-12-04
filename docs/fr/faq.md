@@ -19,7 +19,7 @@ n’a pas été prise en compte — elle doit commencer par `https://`.
 **Question :** J’ai saisi un libellé pour le bouton, mais
 il n’apparaît pas.
 
-Réponse : Le bouton a besoin des **deux** — du libellé et de la destination. Tant que
+Réponse : Le bouton a besoin des **deux** — un libellé et une destination. Tant que
 l’un des champs est vide, il ne s’affiche pas. Pour une adresse libre,
 seuls `https://…`, `mailto:…`, `tel:…` et les chemins tels que `/content/…` sont acceptés ; le
 formulaire affiche un avertissement si une adresse n’est pas prise en compte.

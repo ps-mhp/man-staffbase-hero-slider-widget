@@ -19,7 +19,7 @@ modyfikować.
 | Wysokość | Domyślnie ustawiona jest `wysokość sekcji`. Obok znajdują się opcje `Mała (320–420 px)`, `Średnia (420–560 px)`, `Duża (560–720 px)` oraz `Wysokość ekranu`. |
 | Pełna szerokość | Gdy opcja jest włączona (ustawienie domyślne), obraz zajmuje całą szerokość okna, a tekst pozostaje w linii wyznaczającej stronę. Gdy opcja jest wyłączona, obszar roboczy pozostaje w kolumnie treści. |
 | Położenie | Domyślnym ustawieniem jest `Za ścieżką nawigacyjną`: scena zaczyna się poniżej linii ścieżki nawigacyjnej. Opcja `Przed ścieżką nawigacyjną` umieszcza ją równo pod menu, a ścieżkę nawigacyjną przesuwa poniżej. Działa tylko wtedy, gdy obszar roboczy znajduje się u góry strony i strona w ogóle zawiera ścieżkę nawigacyjną. |
-| Odstęp od dołu | Domyślnym ustawieniem jest `Brak`: następny blok przylega bezpośrednio — w przypadku opcji „Przed ścieżką nawigacyjną” bezpośrednio pod ścieżką nawigacyjną. `Odstęp strony` zachowuje pod sceną odstęp, jaki strona ustawia między swoimi blokami. |
+| Odstęp od dołu | Domyślnym ustawieniem jest `Brak`: następny blok przylega bezpośrednio — w przypadku opcji „Przed ścieżką nawigacyjną” bezpośrednio pod ścieżką nawigacyjną. `Odstęp strony` zachowuje pod sceną odstęp, jaki strona stosuje między swoimi blokami. |
 
 ### Panel „Ustawienia”, zakładka „Zachowanie”
 
@@ -35,9 +35,9 @@ Staffbase. Istniejące sceny zachowują je: dopóki ustawienie w panelu
 nie zostało zmienione, nadal obowiązuje wartość starego pola. Panel wyświetla
 ją tam, gdzie można ją odczytać; w przeciwnym razie przy polach wyboru widnieje napis **Tak jak dotychczas**,
 a przy przełącznikach – informacja „Jeszcze nie ustawiono tutaj”. Dopiero po
-ustawienie i wybierze **Zastosuj**, ustala je w edytorze — i
-tylko to jedno. Kto otworzy edytor i zatwierdzi bez zmian, nie zmienia
-nic. Stare pola są ukryte w oknie dialogowym.
+ustawienie i wybierze opcję **Zastosuj**, ustala je w edytorze — i
+tylko to jedno. Kto otworzy edytor i zatwierdzi bez wprowadzania zmian, ten
+nic nie zmienia. Stare pola są ukryte w oknie dialogowym.
 
 ## Rodzaje wpisów
 
@@ -47,7 +47,7 @@ nic. Stare pola są ukryte w oknie dialogowym.
 | Wpis z aktualności | Konkretny wpis jako slajd. Treść i link docelowy pochodzą z wpisu. |
 | Kanał wiadomości | Cały kanał, jedna slajda na każdy wpis. Nowe wpisy pojawiają się bez dodatkowych czynności. |
 
-Wszystkie trzy znajdują się na tej samej liście, można je mieszać i sortować poprzez przeciągnięcie za
+Wszystkie trzy znajdują się na tej samej liście, można je mieszać i sortować, przeciągając za
 uchwyt lub za pomocą przycisków **w górę** i **w dół**. Łącznie
 scena wyświetla maksymalnie osiem slajdów — przy czym jeden wpis kanału liczy się wraz ze wszystkimi
 slajdami, które wnosi.
@@ -59,14 +59,14 @@ slajdami, które wnosi.
 | Układ | **Stały**: nagłówek, podtytuł i przyciski w stałym miejscu w lewym dolnym rogu. **Zdefiniowany przez użytkownika**: elementy w dziewięciu strefach, rozmieszczone na scenie (patrz poniżej). Zmiana zachowuje to, co już tam jest. |
 | Tło | **Obraz lub wideo** (jeden plik, patrz poniżej) lub **animacja**: ruchomy wzór złożony z kwadratów w kolorach MAN, rysowany przez sam widget. Animacja dostosowuje się do każdego rozmiaru sceny, nie wymaga orientacji pionowej i nie ładuje żadnych dodatkowych elementów. |
 | Wzór | Tylko w przypadku animacji. Kanciaste: **Fala** (drobne kwadraty, przez które przebiega fala i je unosi), **Siatka** (spokojna siatka z przemieszczającym się pasmem światła), **Moduły** (luźno rozmieszczone moduły, które pulsują). Okrągłe: **Kropki** (drobne kropki, które podnoszą falowanie), **Linie** (płynne linie wysokościowe, pojedyncze w kolorze czerwonym), **Pierścienie** (pierścienie z punktów, które spokojnie rozprzestrzeniają się od prawej), **Prąd** (cząsteczki, które krążą i dryfują). Strona tekstowa po lewej — na telefonie na dole — pozostaje zawsze pusta. |
-| Tło | Tylko w przypadku animacji. **Nieprzezroczyste**, **75 %**, **50 %**, **25 %** lub **Przezroczyste**: spod niego prześwituje fragment znajdujący się za sceną; wzór i tekst pozostają wyraźne. |
+| Tło | Tylko w animacji. **Nieprzezroczyste**, **75%**, **50%**, **25%** lub **Przezroczyste**: spod niego prześwituje fragment znajdujący się za sceną; wzór i tekst pozostają wyraźne. |
 | Kolor tła | Tylko w przypadku animacji. **Ciemny** (antracyt) lub **Jasny** (biały). Tekst samoczynnie zmienia kolor na biały lub antracytowy — w zależności od tego, co jest lepiej czytelne na widocznym tle, nawet w przypadku przezroczystego tła nad kolorowym fragmentem. |
 | Tempo | Tylko w przypadku animacji. **Spokojne** (jeden cykl w 20 sekund) lub **Dynamiczne** (12 sekund). Gdy w urządzeniu włączone jest ustawienie „Ogranicz ruch”, animacja zatrzymuje się. |
-| Czerwone akcenty | Tylko w przypadku animacji. Przełącznik: czerwone elementy poruszają się wraz z animacją — mniej więcej co setny w polu, w przypadku linii i pierścieni — poszczególne całe linie lub pierścienie. |
+| Czerwone akcenty | Tylko w przypadku animacji. Przełącznik: czerwone elementy poruszają się wraz z animacją — mniej więcej co setny w polu, w przypadku linii i pierścieni — pojedyncze całe linie lub pierścienie. |
 | Obraz lub wideo | Obowiązkowe, jeśli tłem jest **obraz lub wideo**. Z biblioteki multimediów lub poprzez adres (`https://…`). Poziome, szerokość co najmniej 1920 px. Bez obrazu lub wideo slajd nie zostanie wyświetlony. |
 | Adres | W polu **Wstaw adres**, zamiast biblioteki multimediów: adres `https` obrazu lub wideo. Inne adresy nie są akceptowane. |
 | Typ | Zdjęcie lub wideo. Ustalany automatycznie na podstawie rozszerzenia adresu (`.mp4`, `.webm`, `.mov` to pliki wideo); ręcznie wybieraj tylko w przypadku adresów bez rozszerzenia. |
-| Opis zdjęcia lub filmu | Co jest widoczne. Pozostawić puste tylko w przypadku zdjęć i filmów pełniących wyłącznie funkcję dekoracyjną — czytniki ekranu odczytują to pole. |
+| Opis zdjęcia lub filmu | Co jest widoczne. Pozostawić puste tylko w przypadku zdjęć i filmów o charakterze wyłącznie dekoracyjnym — czytniki ekranu odczytują to pole. |
 | Orientacja pionowa | Opcjonalnie. Wyświetlane na wąskich, pionowych ekranach. Jeśli brakuje tej opcji, wszędzie stosowany jest kadr poziomy. |
 | Nagłówek | Należy zachować zwięzłość: do około 24 znaków pozostaje w jednym wierszu. |
 | Podtytuł | Opcjonalne, od jednego do dwóch wierszy. |
@@ -86,7 +86,7 @@ slajdami, które wnosi.
 | Pokaż tekst zapowiedzi | Domyślnie włączone. Tekst zapowiedzi (teaser) pojawia się jako podtytuł i jest skracany do 240 znaków. |
 | Etykieta przycisku | Domyślnie `Dowiedz się więcej`. Pozostaw puste, aby pominąć przycisk; miejscem docelowym jest zawsze wpis. |
 | Obraz tła | Opcjonalne. Przydatne, gdy zdjęcie towarzyszące wpisowi jest zbyt wąskie dla tła. |
-| Orientacja pionowa | Opcjonalne. Wyświetlane na wąskich, pionowych ekranach. |
+| Orientacja pionowa | Opcjonalne. Wyświetlane na wąskich ekranach pionowych. |
 
 ## Pola kanału wiadomości
 
@@ -98,7 +98,7 @@ slajdami, które wnosi.
 | Tylko wyróżnione posty | Domyślnie wyłączone. Ograniczone do treści przypiętych w aktualnościach. |
 | Tylko posty ze zdjęciem | Domyślnie włączone. Bez zdjęcia slajd byłby tylko ciemnym polem z tekstem. |
 | Hashtagi | Opcjonalne, wiele hasztagów oddzielonych przecinkami. Wystarczy jeden wpis, jeśli zawiera którykolwiek z nich. |
-| Pokaż tekst podglądu | Domyślnie włączone. |
+| Pokaż fragment tekstu | Domyślnie włączone. |
 | Etykieta przycisku | Dotyczy wszystkich slajdów kanału. Pozostaw puste, aby pominąć przycisk. |
 
 ## Uwagi
@@ -175,4 +175,4 @@ W trybie **mobilnym** strefy są ułożone jedna pod drugą w kolejności czytan
 pośrodku, u góry po prawej, pośrodku po lewej…; połączona strefa znajduje się w miejscu
 swojego lewego górnego rogu); elementy wyrównane do prawej przesuwają się w lewo,
 elementy wyśrodkowane pozostają wyśrodkowane, a przyciski pozostają przyciskami. To, co na telefonie jest zbędne, ukrywa opcja **Ukryj na urządzeniach mobilnych**
-; można to sprawdzić powyżej za pomocą opcji **Urządzenia mobilne**.
+; można to sprawdzić powyżej za pomocą opcji **Mobil**.

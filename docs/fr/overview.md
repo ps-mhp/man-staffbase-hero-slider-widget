@@ -12,8 +12,8 @@ page d’accueil peut également afficher des **articles issus de l’actualité
 
 - **Article d’actualité** — un article spécifique sous forme de diapositive. L’image, le titre
   et le teaser proviennent de l’article, le bouton renvoie vers celui-ci.
-- **Chaîne d’actualités** — une chaîne entière, une diapositive par article. Le nombre, l’
-  ordre et les filtres sont paramétrables. Lorsqu’un nouvel article paraît dans la
+- **Chaîne d'actualités** — une chaîne entière, une diapositive par article. Le nombre, l’
+  ordre et les filtres applicables sont paramétrables. Lorsqu’un nouvel article paraît dans la
   chaîne, il s’affiche automatiquement sur la scène.
 
 Ces trois types figurent dans la même liste et peuvent être librement combinés et
@@ -30,7 +30,7 @@ articles d’une rubrique.
   contenu est supprimée.
 - Le **texte reste aligné sur la ligne de repère de la page** : il commence sur la même
   ligne verticale que l’en-tête, le menu et le texte situé sous la zone d’affichage. Il
-  n’est expressément pas aligné sur le bord de l’image.
+  n’est expressément pas collé au bord de l’image.
 - Le texte se trouve en bas à gauche, sur un dégradé sombre qui s'estompe de bas en
   haut. Sur les écrans larges, un deuxième dégradé s'ajoute depuis la gauche
   afin que le texte clair reste lisible sur un fond clair.
@@ -45,8 +45,8 @@ articles d’une rubrique.
   lecteurs d’écran, son libellé correspond au nom de ce lien. Les autres
   boutons restent visibles sous forme de boutons. Si une diapositive n’a pas de destination, elle
   ne peut pas non plus être sélectionnée.
-- Les utilisateurs ayant activé l’option « Réduire les animations » dans leur système d’exploitation ne verront pas
-  de transition ni de fondu — seuls les éléments de commande seront visibles.
+- Les utilisateurs ayant activé l’option « Réduire les animations » dans leur système d’exploitation ne voient pas
+  de transition ni de fondu — seuls les éléments de commande sont visibles.
 - Les diapositives issues de la rubrique « Actualités » se présentent comme n’importe quelle autre diapositive. Le fait que le contenu provienne
   d’un article n’est pas identifiable de l’extérieur.
 
@@ -54,6 +54,5 @@ articles d’une rubrique.
 
 L’éditeur affiche la scène à l’intérieur de la colonne de contenu, c’est-à-dire **plus étroite que sur
 la page publiée**. L’étendue réelle de l’image et l’emplacement du texte
-ne peuvent être évalués que dans l’aperçu ou sur la page publiée
-. Vérifiez-le toujours au moins une fois avec une
+ne peuvent être évalués que dans l’aperçu ou sur la page publiée. Vérifiez-le toujours au moins une fois avec une
 fenêtre étroite — c’est là que le recadrage en mode portrait s’applique.

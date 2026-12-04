@@ -167,6 +167,17 @@ describe("HeroEntryPreview", () => {
       expect(posts).toHaveBeenCalledWith("page-channel", 8);
     });
 
+    it("zeigt bildlose Seitenbeiträge ohne irreführenden Hinweis", async () => {
+      renderWithSource({ type: "news-page", id: "page", menuId: "menu" }, {
+        ...source(),
+        fetchNewsChannelIdsBelow: async () => ["channel"],
+        posts: async () => [{ id: "text", contents: { de_DE: { content: "<p>Ein Update</p>" } } }],
+      });
+      const stage = await screen.findByTestId("hero-slide-preview");
+      expect(stage).toHaveTextContent("Ein Update");
+      expect(stage).not.toHaveTextContent("Ohne Bild wird diese Folie nicht gezeigt.");
+    });
+
     it("sagt ohne gewählten Beitrag, was fehlt", () => {
       renderWithSource({ ...post, postId: "" });
       expect(screen.getByTestId("hero-news-preview")).toHaveTextContent("Wähle einen Beitrag");

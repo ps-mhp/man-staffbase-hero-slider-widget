@@ -1,11 +1,11 @@
 # Impostazioni
 
-Tutto viene gestito nell'editor, che si apre automaticamente all'apertura delle impostazioni:
-le voci a sinistra, al centro l'area di lavoro della voce selezionata,
+Tutto viene gestito nell’editor, che si apre automaticamente all’apertura delle impostazioni:
+le voci a sinistra, al centro l’area di lavoro della voce selezionata,
 tutte le impostazioni a destra nel pannello **Impostazioni** — scheda
 **Diapositiva** (o **Contributo**, **Canale**) per la voce, **Aspetto** e
 **Comportamento** per l’intera scena. In assenza di voci, il pannello si chiama **Widget**. Nella finestra di dialogo di Staffbase rimane solo il campo di testo
-«Voci» dietro l’editor; si tratta della bozza iniziale e non deve essere modificata
+"Voci" dietro l’editor; si tratta della bozza iniziale e non deve essere modificata
 .
 
 | Impostazione | Descrizione |
@@ -17,7 +17,7 @@ tutte le impostazioni a destra nel pannello **Impostazioni** — scheda
 | Impostazione | Descrizione |
 | --- | --- |
 | Altezza | `Altezza sezione` è l’impostazione predefinita. Accanto ad essa sono disponibili `Piccola (320–420 px)`, `Media (420–560 px)`, `Grande (560–720 px)` e `Altezza schermo`. |
-| Larghezza intera | Se attivata (impostazione predefinita), l’immagine occupa l’intera larghezza della finestra, mentre il testo rimane allineato alla linea di guida della pagina. Se disattivata, l’area di lavoro rimane nella colonna dei contenuti. |
+| Larghezza intera | Se attivata (impostazione predefinita), l’immagine occupa l’intera larghezza della finestra, mentre il testo rimane allineato alla linea di guida della pagina. Se disattivata, il palco rimane nella colonna dei contenuti. |
 | Posizione | `Dopo il percorso di navigazione` è l’impostazione predefinita: il palco inizia sotto la riga del percorso di navigazione. `Prima del percorso di navigazione` lo posiziona a filo sotto il menu e sposta il percorso di navigazione sotto di esso. Si applica solo se il pannello si trova nella parte superiore della pagina e se la pagina dispone effettivamente di una barra di navigazione. |
 | Distanza inferiore | `Nessuna` è l’impostazione predefinita: il blocco successivo si allinea direttamente — con l’opzione «Prima della barra di navigazione» direttamente sotto la barra di navigazione. `Spazio della pagina` mantiene sotto il pannello lo spazio che la pagina inserisce tra i propri blocchi. |
 
@@ -25,7 +25,7 @@ tutte le impostazioni a destra nel pannello **Impostazioni** — scheda
 
 | Impostazione | Descrizione |
 | --- | --- |
-| Secondi per diapositiva | `5` è l’impostazione predefinita, sono consentiti valori da `0` a `30`; sono ammessi anche i valori decimali. `0` mette in pausa la presentazione; in tal caso lo scorrimento avviene solo tramite frecce e linee — e, se i controlli sono disattivati, solo con il gesto di scorrimento e i tasti freccia. Se il campo è vuoto, il comportamento rimane invariato. |
+| Secondi per diapositiva | `5` è l’impostazione predefinita, sono consentiti valori da `0` a `30`; sono ammessi anche i numeri decimali. `0` mette in pausa la presentazione; in tal caso lo scorrimento avviene solo tramite frecce e linee — e, se i controlli sono disattivati, solo con il gesto di scorrimento e i tasti freccia. Se il campo è vuoto, il comportamento rimane invariato. |
 | Mostra controlli | Se attivato (impostazione predefinita), vengono visualizzate frecce e linee. Se disattivati, entrambi scompaiono; lo scorrimento prosegue con il gesto di scorrimento e i tasti freccia, e il tempo impostato per ogni diapositiva rimane invariato. |
 
 ### Scene esistenti
@@ -58,7 +58,7 @@ diapositive che contribuisce.
 | --- | --- |
 | Struttura | **Fissa**: titolo, sottotitolo e pulsanti in posizione fissa in basso a sinistra. **Personalizzata**: elementi disposti in nove zone sull’area di lavoro (vedi sotto). Il cambio di struttura mantiene ciò che è presente. |
 | Sfondo | **Immagine o video** (un file, vedi sotto) o **animazione**: un motivo in movimento composto da quadrati nei colori MAN, disegnato dal widget stesso. Un’animazione si adatta a qualsiasi dimensione della scena, non richiede il formato verticale e non carica nulla in seguito. |
-| Motivo | Solo con l’animazione. Angolare: **Onda** (quadrati sottili attraversati da un’onda che li solleva), **Griglia** (griglia statica con una fascia luminosa che si sposta), **Moduli** (moduli distribuiti in modo casuale che pulsano). Rotondi: **Punti** (punti sottili che sollevano un'increspatura), **Linee** (curve di livello fluide, alcune in rosso), **Anelli** (anelli di punti che si espandono dolcemente da destra), **Corrente** (particelle che ruotano e fluttuano). Il lato del testo a sinistra — in basso sul telefono — rimane sempre libero. |
+| Motivo | Solo con l’animazione. Angolare: **Onda** (quadratini sottili attraversati da un’onda che li solleva), **Griglia** (griglia statica con una fascia luminosa che si sposta), **Moduli** (moduli distribuiti in modo casuale che pulsano). Rotondi: **Punti** (punti sottili che sollevano un'increspatura), **Linee** (curve di livello fluide, alcune in rosso), **Anelli** (anelli di punti che si espandono dolcemente da destra), **Corrente** (particelle che ruotano e fluttuano). Il lato del testo a sinistra — in basso sul telefono — rimane sempre libero. |
 | Sfondo | Solo con animazione. **Opaco**, **75 %**, **50 %**, **25 %** o **Trasparente**: da sotto traspare la sezione dietro le quinte; motivi e testo rimangono ben visibili. |
 | Tono di fondo | Solo con animazione. **Scuro** (antracite) o **Chiaro** (bianco). Il testo diventa automaticamente bianco o antracite — a seconda di quale sia più leggibile sullo sfondo visibile, anche con uno sfondo traslucido sopra una sezione colorata. |
 | Velocità | Solo in caso di animazione. **Lenta** (un ciclo in 20 secondi) o **Viva** (12 secondi). Se sull’apparecchio è attivata l’impostazione «Riduci movimento», l’animazione si ferma. |
@@ -70,7 +70,7 @@ diapositive che contribuisce.
 | Formato verticale | Opzionale. Viene visualizzato su schermi stretti e verticali. Se manca, viene utilizzato ovunque il ritaglio orizzontale. |
 | Titolo | Si raccomanda di mantenerlo breve: fino a circa 24 caratteri rimane su una sola riga. |
 | Sottotitolo | Facoltativo, da una a due righe. |
-| Pulsanti | Facoltativi, fino a tre per diapositiva. Vengono visualizzati come elenco con stile e destinazione; un clic espande i campi di un pulsante. Su/giù, duplica ed elimina tramite le icone sopra i campi. Un pulsante appare solo se il testo e la destinazione sono stati inseriti. Solo per le diapositive gestite manualmente; le diapositive delle notizie ricevono il pulsante dal contributo. |
+| Pulsanti | Facoltativi, fino a tre per diapositiva. Appaiono come elenco con stile e destinazione; un clic espande i campi di un pulsante. Su/giù, duplica ed elimina tramite le icone sopra i campi. Un pulsante appare solo se il testo e la destinazione sono stati inseriti. Solo per le diapositive gestite manualmente; le diapositive delle notizie ricevono il pulsante dal contributo. |
 | Destinazione | **Indirizzo** (`https://…`, `mailto:…`, `tel:…` o un percorso come `/content/…`), **pagina** da Staffbase o **articolo di notizie** da Staffbase (prima il canale, poi l’articolo). Altri indirizzi, come ad esempio `javascript:`, non vengono accettati. |
 | Stile | **Riempito di rosso** (azione principale, impostazione predefinita), **Riempito di bianco**, **Contorno bianco** o **Riferimento testuale**. I nuovi pulsanti a partire dal secondo iniziano come contorno, in modo che non vi siano due aree rosse una accanto all’altra. |
 | Icona | Opzionale: freccia, angolo, link esterno, scarica, riproduci, documento, calendario, e-mail, telefono o informazioni. Se si seleziona un’icona, questa **appare** prima o dopo il testo. |
@@ -128,7 +128,7 @@ diapositive che contribuisce.
   le frecce sono nascoste; in quel caso si utilizza il gesto di scorrimento.
 - Un articolo che viene cancellato o che non è visibile al lettore
   porta con sé solo la propria diapositiva. Le altre diapositive rimangono al loro posto.
-- Le diapositive delle notizie seguono la lingua del lettore, a condizione che l’articolo
+- Le diapositive delle notizie seguono la lingua del lettore, purché l’articolo
   sia tradotto; altrimenti seguono la prima versione disponibile.
 - L’**anteprima** su desktop, tablet e dispositivi mobili applica alle voci delle notizie
   le stesse regole della pagina pubblicata. Ciò che non è presente lì,
@@ -171,8 +171,8 @@ si riduce la dimensione, la zona rimane sul lato in cui si trovano i suoi elemen
 dimensione che coprirebbe solo parzialmente un’altra zona raggruppata non viene
 proposta.
 
-**Su dispositivi mobili** le zone si dispongono una sotto l’altra nell’ordine di lettura (in alto a sinistra, in alto
+**Su dispositivi mobili** le zone sono disposte una sotto l’altra nell’ordine di lettura (in alto a sinistra, in alto
 al centro, in alto a destra, al centro a sinistra…; una zona raggruppata si trova nella posizione
-del proprio angolo superiore sinistro); gli elementi allineati a destra si spostano a sinistra,
-quelli centrati rimangono al centro, i pulsanti rimangono pulsanti. Ciò che risulta eccessivo sul telefono viene nascosto da **Nascondi su dispositivi mobili**
+del proprio angolo superiore sinistro); ciò che è allineato a destra si sposta a sinistra,
+ciò che è al centro rimane al centro, i pulsanti rimangono pulsanti. Ciò che risulta eccessivo sul telefono viene nascosto da **Nascondi su dispositivi mobili**
 ; è possibile verificarlo in alto con **Dispositivi mobili**.

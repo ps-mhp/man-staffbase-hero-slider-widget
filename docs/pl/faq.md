@@ -7,7 +7,7 @@ pusta, ciemna powierzchnia nie dałaby się odróżnić od błędu na stronie.
 Otwórz edytor i w sekcji **Obraz lub wideo** wybierz obraz
 lub wprowadź adres.
 
-**Pytanie:** Wpisałem adres wideo, ale slajd wyświetla tylko
+**Pytanie:** Wpisałem adres filmu, ale slajd wyświetla tylko
 ciemny obszar.
 
 Odpowiedź: Najczęściej film jest niedostępny bez logowania lub **Typ** jest ustawiony
@@ -33,7 +33,7 @@ Umieść go w osobnym wierszu u góry strony.
 **Pytanie:** Tekst nie znajduje się w miejscu, w którym zaczyna się pozostała treść strony.
 
 Odpowiedź: Obszar roboczy dostosowuje się do szerokości treści zgłaszanej przez stronę.
-Jeśli się różni, zgłoś ten przypadek, podając adres strony.
+Jeśli się ona różni, zgłoś ten przypadek, podając adres strony.
 
 **Pytanie:** Zamiast edytora widzę pole tekstowe „Wpisy” z nawiasami
 falkowymi w środku.
@@ -69,9 +69,10 @@ Liczba osiem dotyczy wszystkich slajdów łącznie: wpis kanału zawierający pi
 pozwala na dodanie obok niego tylko trzech kolejnych slajdów.
 
 **Pytanie:** Czy muszę aktualizować scenę, gdy w sekcji wiadomości pojawi się nowy wpis?
+Odpowiedź:
 
-Odpowiedź: W przypadku wpisu z **kanału wiadomości** — nie — zawsze wyświetla on aktualne
-wpisy z kanału zgodnie z ustawionymi filtrami. Natomiast wpis **„Wpis z wiadomości”**
+Odpowiedź: W przypadku wpisu **kanału wiadomości** — nie — zawsze wyświetla on aktualne
+wpisy z kanału zgodnie z ustawionymi filtrami. Natomiast wpis **wpisu z wiadomości**
 pozostaje przy wpisie, który wybrałeś.
 
 **Pytanie:** Slajd z aktualności nagle zniknął.
@@ -105,7 +106,7 @@ strony?
 
 Odpowiedź: Tłumaczone są wszystkie teksty napisane samodzielnie: nagłówek,
 podtytuł, etykieta przycisku i opis obrazu na slajdzie,
-a także nadpisany tytuł i etykieta wpisu w sekcji aktualności.
+a także nadpisany tytuł i etykieta wpisu z aktualnościami.
 Obrazy, linki docelowe, kanały, filtry i kolejność pozostają niezmienione.
 
 **Pytanie:** Wpisy w sekcji aktualności na przetłumaczonej stronie zawierają inne teksty niż w
@@ -121,7 +122,7 @@ pozostawiać puste miejsce.
 
 Odpowiedź: Ta opcja działa tylko wtedy, gdy spełnione są trzy warunki: strona posiada
 w ogóle pasek nawigacyjny, obszar wyświetlania znajduje się na samym górze strony oraz
-nad nim nie ma żadnej innej treści. Jeśli któryś z tych warunków nie jest spełniony,
+nad nim nie ma żadnej innej treści. Jeśli którykolwiek z tych warunków nie jest spełniony,
 scena poniżej ścieżki nawigacyjnej — umieszczenie ścieżki nawigacyjnej na środku strony byłoby
 gorsze niż brak jakiejkolwiek zmiany. W edytorze w takim przypadku pojawia się wskazówka
 nad sceną. Na opublikowanej stronie nie jest ona widoczna; tam
@@ -155,9 +156,9 @@ sama scena staje się wybieralna, gdy tylko brakuje elementów sterujących.
 oknie dialogowym Staffbase już ich nie widzę.
 
 Odpowiedź: Znajdują się one w edytorze po prawej stronie w panelu **Widget**: wysokość, pełna szerokość,
-położenie i odstęp na dole w sekcji **Układ**, sekundy na slajd oraz
-elementy sterujące w sekcji **Zachowanie**. Przycisk **Anuluj** powoduje cofnięcie tych
-ustawień. Dotychczasowe ustawienia pozostają ważne, dopóki ich tam
+położenie i odstęp na dole w sekcji **Układ**, sekund na slajd oraz
+elementy sterujące w sekcji **Zachowanie**. Przycisk **Anuluj** cofa te
+ustawienia. Dotychczasowe ustawienia pozostają ważne, dopóki ich tam
 nie zmienisz.
 
 **Pytanie:** W panelu **Widget** widnieje napis „Tak jak dotychczas”. Co to oznacza?

@@ -33,7 +33,7 @@ Colóquelo en una línea propia en la parte superior de la página.
 **Pregunta:** El texto no aparece donde comienza el resto del contenido de la página.
 
 Respuesta: El área de trabajo se ajusta al ancho de contenido que indica la página.
-Si difiere, notifique el caso indicando la dirección de la página.
+Si difiere, comunícanos el caso indicando la dirección de la página.
 
 **Pregunta:** En lugar del editor, veo un campo de texto «Entradas» con
 llaves en su interior.
@@ -53,7 +53,7 @@ y las líneas.
 **Pregunta:** No veo flechas en el teléfono.
 
 Respuesta: Así está previsto. En pantallas estrechas se desliza el dedo; las
-líneas situadas debajo del texto siguen indicando qué diapositiva está actualmente en primer plano.
+líneas situadas debajo del texto siguen indicando qué diapositiva está en primer plano.
 
 **Pregunta:** Mi imagen aparece recortada por los bordes.
 
@@ -66,7 +66,7 @@ formato vertical**, seleccione un recorte propio recortado en vertical.
 Respuesta: No. A cinco segundos por diapositiva, una reproducción completa de
 ocho diapositivas ya dura cuarenta segundos; nadie se queda tanto tiempo en un escenario.
 El límite de ocho se aplica al conjunto de todas las diapositivas: una entrada de canal con cinco publicaciones
-solo permite añadir tres diapositivas más.
+solo permite añadir otras tres diapositivas más.
 
 **Pregunta:** ¿Tengo que actualizar el escenario cuando aparece una nueva publicación
 en las noticias?
@@ -99,12 +99,12 @@ recortada de forma extraña?
 
 Respuesta: Las imágenes de las noticias están recortadas para el formato de feed, no para un
 escenario que ocupa toda la pantalla. En la entrada, en **Sobrescribir imagen del escenario
-**, añade una propia, en formato apaisado y con un ancho mínimo de 1920 píxeles.
+**, suba una imagen propia, en formato apaisado y con un ancho mínimo de 1920 px.
 
 **Pregunta:** ¿Qué ocurre con el escenario al traducir automáticamente la
 página?
 
-Respuesta: Se traducen todos los textos escritos por ti mismo: el título,
+Respuesta: Se traducen todos los textos escritos por el usuario: el título,
 el subtítulo, el texto del botón y la descripción de la imagen de una diapositiva,
 así como el título sobrescrito y el texto de una entrada de noticias.
 Las imágenes, los enlaces, los canales, los filtros y el orden permanecen sin cambios.
@@ -120,8 +120,8 @@ dejar la diapositiva en blanco.
 **Pregunta:** He seleccionado «Antes de la ruta de navegación», pero no cambia nada.
 
 Respuesta: La configuración solo se aplica si se cumplen tres condiciones: la página tiene
-una barra de navegación, la barra está situada en la parte superior de la página y
-no hay ningún otro contenido por encima de ella. Si no se cumple alguna de estas condiciones, la
+una barra de navegación, el escenario se encuentra en la parte superior de la página y
+no hay ningún otro contenido por encima de él. Si no se cumple alguna de estas condiciones, el
 escena debajo de la ruta de navegación; una ruta de navegación en el centro de la página sería
 peor que no haber realizado ningún cambio. En el editor, en este caso, aparece una nota
 encima de la escena. En la página publicada no aparece; allí
@@ -155,8 +155,8 @@ propia escena se puede seleccionar en cuanto faltan los controles.
 cuadro de diálogo de Staffbase ya no los encuentro.
 
 Respuesta: Se encuentran en el editor, a la derecha, en el panel **Widget**: Altura, Ancho completo,
-Posición y Distancia inferior en **Diseño**, segundos por diapositiva y
-elementos de control, en **Comportamiento**. Así, al pulsar **Cancelar**, se
+Posición y Distancia inferior en **Diseño**, los segundos por diapositiva y
+los elementos de control, en **Comportamiento**. Así, al pulsar **Cancelar**, se
 deshacen los cambios. Lo que estaba configurado anteriormente sigue vigente hasta que lo
 modifique allí.
 

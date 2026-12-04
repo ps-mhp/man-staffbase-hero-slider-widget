@@ -26,7 +26,7 @@ form will warn you if an address isn’t accepted.
 
 **Question:** The image doesn’t span the full width of the window.
 
-Answer: There are two possible causes. Either **Full Width** (in the editor,
+Answer: There are two possible causes. Either **Full Width** (in the editor
 on the right under **Design**) is turned off, or the widget is in a column next to other content.
 Place it on its own line at the top of the page.
 
@@ -101,8 +101,8 @@ Answer: Article images are cropped for the feed format, not for a
 full-screen stage. In the entry, under **Override Stage Image**,
 upload your own image that is landscape orientation and at least 1920 px wide.
 
-**Question:** What happens to the stage when the
-page is automatically translated?
+**Question:** What happens to the stage during automatic translation of the
+page?
 
 Answer: All user-written text is translated: headings,
 subheadings, button labels, and image descriptions on a slide,
@@ -123,7 +123,7 @@ leaving the slide blank.
 Answer: This setting only takes effect if three conditions are met: the page has
 a breadcrumb trail at all, the stage is positioned at the very top of the page, and
 there is no other content above it. If any of these conditions are not met, the
-stage will remain below the breadcrumbs—a breadcrumb bar in the middle of the page would be
+stage remains below the breadcrumbs—a breadcrumb bar in the middle of the page would be
 worse than no change at all. In the editor, a note appears
 above the stage in this case. It does not appear on the published page; there,
 the setting cannot be changed.
@@ -155,7 +155,7 @@ stage itself becomes selectable as soon as the controls are missing.
 **Question:** Where did the height, full width, and seconds per slide go? I
 can’t find them in the Staffbase dialog anymore.
 
-Answer: They’re in the **Widget** panel on the right side of the editor: Height, Full Width,
+Answer: They’re located in the **Widget** panel on the right side of the editor: Height, Full Width,
 Position, and Spacing at the bottom under **Design**, seconds per slide and
 controls under **Behavior**. Clicking **Cancel** resets them to their
 previous settings. The previous settings remain in effect until you

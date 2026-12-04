@@ -25,10 +25,10 @@ seleccionada, y todos los ajustes a la derecha en el panel **Ajustes** — pesta
 
 | Configuración | Descripción |
 | --- | --- |
-| Segundos por diapositiva | El valor predeterminado es `5`; se admiten valores de `0` a `30`; también se admiten números decimales. Si se establece en `0`, el escenario se detiene; entonces solo se puede pasar de diapositiva a diapositiva con las flechas y las líneas; y, si los controles están desactivados, solo con gestos de deslizamiento y las teclas de flecha. Dejar en blanco significa: como hasta ahora. |
-| Mostrar controles | Si está activado (ajuste predeterminado), aparecen las flechas y las líneas. Si están desactivados, ambos desaparecen; se sigue pasando de diapositiva en diapositiva con el deslizamiento y las teclas de flecha, y el tiempo establecido por diapositiva sigue sin cambios. |
+| Segundos por diapositiva | El valor predeterminado es `5`; se admiten valores entre `0` y `30`; también se admiten números decimales. Si se establece en `0`, el escenario se detiene; entonces solo se puede pasar de diapositiva a diapositiva con las flechas y las líneas; y, si los controles están desactivados, solo con gestos de deslizamiento y las teclas de flecha. Dejar en blanco significa: como hasta ahora. |
+| Mostrar controles | Si está activado (ajuste predeterminado), aparecen las flechas y las líneas. Si están desactivados, desaparecen ambos; se sigue pasando de diapositiva en diapositiva con el deslizamiento y las teclas de flecha, y el tiempo establecido por diapositiva sigue sin cambios. |
 
-### Escenarios existentes
+### Escenas existentes
 
 Hasta la versión 0.4, estos ajustes aparecían como campos individuales en el cuadro de diálogo de
 Staffbase. Los escenarios existentes los conservan: mientras no se haya modificado un ajuste en el panel,
@@ -63,9 +63,9 @@ diapositivas que aporta.
 | Color de fondo | Solo en animación. **Oscuro** (antracita) o **Claro** (blanco). La letra se vuelve automáticamente blanca o antracita, según lo que resulte más legible sobre el fondo visible, incluso con un fondo translúcido sobre una sección de color. |
 | Velocidad | Solo en animación. **Lenta** (una repetición en 20 segundos) o **Rápida** (12 segundos). Si está activada la opción «Reducir movimiento» del dispositivo, la animación se detiene. |
 | Acentos rojos | Solo en animación. Interruptor: los elementos rojos se desplazan con la animación —aproximadamente uno de cada cien en el campo; en el caso de líneas y anillos, líneas o anillos completos individuales—. |
-| Imagen o vídeo | Obligatorio si el fondo es una **imagen o un vídeo**. De la biblioteca multimedia o mediante una dirección (`https://…`). Horizontal, con un ancho mínimo de 1920 píxeles. Si no hay imagen ni vídeo, no se muestra la diapositiva. |
+| Imagen o vídeo | Obligatorio si el fondo es una **imagen o un vídeo**. De la biblioteca multimedia o mediante una dirección (`https://…`). Horizontal, con un ancho mínimo de 1920 px. Si no hay imagen ni vídeo, no se muestra la diapositiva. |
 | Dirección | En **Insertar dirección**, en lugar de la biblioteca multimedia: la dirección `https` de una imagen o un vídeo. No se aceptan otras direcciones. |
-| Tipo | Imagen o vídeo. Se configura automáticamente según la extensión de la dirección (`.mp4`, `.webm`, `.mov` son vídeos); solo hay que seleccionarlo manualmente en direcciones sin extensión. |
+| Tipo | Imagen o vídeo. Se ajusta automáticamente según la extensión de la dirección (`.mp4`, `.webm`, `.mov` son vídeos); solo hay que seleccionarlo manualmente en direcciones sin extensión. |
 | Descripción de la imagen o el vídeo | Lo que se ve. Déjalo en blanco solo en el caso de imágenes y vídeos puramente decorativos; los lectores de pantalla leen este campo en voz alta. |
 | Formato vertical | Opcional. Se muestra en pantallas estrechas y verticales. Si no se indica, se utilizará el recorte horizontal en todos los casos. |
 | Título | Que sea breve: hasta unos 24 caracteres, así se mantendrá en una sola línea. |
@@ -103,7 +103,7 @@ diapositivas que aporta.
 
 ## Notas
 
-- **Altura** actúa como límite, no como altura fija: el escenario es de 21:9 en
+- **Altura** actúa como límite, no como altura fija: el escenario tiene una relación de 21:9 en
   pantallas anchas y de 4:3 en pantallas estrechas, y solo se ajusta a los límites del
   nivel seleccionado.
 - `Altura de pantalla` ocupa la parte visible de la pantalla menos el encabezado,
@@ -146,13 +146,13 @@ línea de alineación. En el panel de la derecha se encuentra el catálogo de bl
 | Texto | Texto, tamaño (**L**, **M**, **S**), color. |
 | Etiqueta | Texto breve sobre un título, color. |
 | Botones | Hasta tres botones, igual que en la diapositiva fija. |
-| Imagen o logotipo | De la biblioteca multimedia o mediante URL, descripción, tamaño: **S** un tercio, **M** dos tercios, **L** todo el ancho de la zona — como máximo una quinta parte, dos quintas partes o tres quintas partes de la altura del escenario (en dispositivos móviles, con **L**, poco menos de la mitad). Para una imagen grande, amplía la zona (**Ancho**). Las imágenes con fondo transparente (PNG, SVG) se ven bien sobre cualquier fondo. |
+| Imagen o logotipo | De la biblioteca multimedia o mediante dirección, descripción, tamaño: **S** un tercio, **M** dos tercios, **L** todo el ancho de la zona — como máximo una quinta parte, dos quintas partes o tres quintas partes de la altura del escenario (en dispositivos móviles, con **L**, poco menos de la mitad). Para una imagen grande, amplía la zona (**Ancho**). Las imágenes con fondo transparente (PNG, SVG) se ven bien sobre cualquier fondo. |
 | Icono | Símbolo, tamaño, color. |
 
 Además, para cada módulo: **Zona** (una selección de 3×3 como el escenario),
 **Ocultar en móvil** y, en la parte superior, **hacia arriba**, **hacia abajo**, **duplicar**,
 **eliminar**. **Color: Automático** sigue la diapositiva — blanco o antracita, según
-lo que se lea mejor sobre el fondo.
+lo que resulte más legible sobre el fondo.
 
 **Alineación por zona:** Al hacer clic en el nombre de una zona (o en su
 área vacía) muestra a la derecha **Horizontal en la zona** (**Izquierda**, **Centro**,

@@ -4,7 +4,7 @@ De Hero-slider is het **podium** bovenaan een pagina: een grote afbeelding over 
 volledige breedte van het venster, met daarboven een kop, eventueel een ondertitel en
 een knop. Het voorbeeld hiervoor is het podium op man.eu.
 
-Als je meerdere dia’s aanmaakt, krijg je een wisselaar: de dia’s
+Als je meerdere dia’s aanmaakt, krijg je een diavoorstelling: de dia’s
 vloeien in elkaar over, en je bladert met pijltjes en de streepjes linksonder.
 
 Een dia hoeft niet handmatig te worden bijgewerkt. Naast eigen dia’s kan de

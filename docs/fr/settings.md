@@ -2,7 +2,7 @@
 
 Tout est géré dans l'éditeur, qui s'affiche automatiquement à l'ouverture des paramètres
 : les entrées à gauche, au centre la scène de l'entrée sélectionnée
-en grand format, et tous les paramètres à droite dans le panneau **Paramètres** — onglet
+en grand format, et tous les paramètres à droite dans le panneau **Paramètres** — onglets
 **Diapositive** (ou **Contribution**, **Chaîne**) pour l’entrée, **Mise en page** et
 **Comportement** pour l’ensemble de la scène. En l’absence d’entrée, ce panneau s’intitule **Widget**. Dans la boîte de dialogue de Staffbase, seul le champ de texte
 « Entrées » derrière l’éditeur ; il s’agit de la version brute et il n’est pas nécessaire de la modifier
@@ -17,9 +17,9 @@ en grand format, et tous les paramètres à droite dans le panneau **Paramètres
 | Paramètre | Description |
 | --- | --- |
 | Hauteur | `Hauteur de section` est sélectionné par défaut. À côté : `Petit (320–420 px)`, `Moyen (420–560 px)`, `Grand (560–720 px)` et `Hauteur de l'écran`. |
-| Pleine largeur | Lorsque cette option est activée (par défaut), l’image s’étend sur toute la largeur de la fenêtre, tandis que le texte reste aligné sur la ligne de flottaison de la page. Lorsqu’elle est désactivée, la scène reste dans la colonne de contenu. |
+| Pleine largeur | Lorsque cette option est activée (réglage par défaut), l’image s’étend sur toute la largeur de la fenêtre, tandis que le texte reste aligné sur la ligne de guidage de la page. Lorsqu’elle est désactivée, la scène reste dans la colonne de contenu. |
 | Position | `Après le fil d’Ariane` est la valeur par défaut : la scène commence sous la ligne du fil d’Ariane. `Avant le fil d’Ariane` la place au ras du menu et déplace le fil d’Ariane en dessous. Ne s’applique que si la scène se trouve en haut de la page et si celle-ci comporte un fil d’Ariane. |
-| Espace en bas | « Aucun » est la valeur par défaut : le bloc suivant s’aligne directement — dans le cas de « Avant le fil d’Ariane », directement sous le fil d’Ariane. « Espacement de la page » maintient sous le panneau l’espacement que la page applique entre ses blocs. |
+| Espace en bas | « Aucun » est la valeur par défaut : le bloc suivant s’aligne directement — dans le cas de « Avant le fil d’Ariane », directement sous le fil d’Ariane. « Espacement de la page » conserve sous le panneau l’espacement que la page applique entre ses blocs. |
 
 ### Panneau « Paramètres », onglet « Comportement »
 
@@ -33,11 +33,11 @@ en grand format, et tous les paramètres à droite dans le panneau **Paramètres
 Jusqu’à la version 0.4, ces paramètres figuraient sous forme de champs individuels dans la boîte de dialogue de
 Staffbase. Les scènes existantes les conservent : tant qu’un paramètre du panneau
 n’a pas été modifié, la valeur de l’ancien champ reste valable. Le panneau l’affiche
-là où elle est lisible ; sinon, la mention **Comme auparavant** apparaît dans les champs de sélection
+là où elle est lisible ; sinon, la mention **Comme auparavant** apparaît dans les zones de sélection
 et la remarque « Pas encore défini ici » s’affiche sur les boutons. Ce n’est qu’après avoir modifié un
 modifie un paramètre et sélectionne **Appliquer** ne le définit dans l’éditeur — et
-uniquement celui-ci. Si l’on ouvre l’éditeur et que l’on applique les modifications sans rien changer,
-rien n’est modifié. Les anciens champs sont masqués dans la boîte de dialogue.
+uniquement celui-ci. Si l’on ouvre l’éditeur et que l’on applique sans modification, rien
+ne change. Les anciens champs sont masqués dans la boîte de dialogue.
 
 ## Types d’entrées
 
@@ -67,7 +67,7 @@ diapositives qu’elle apporte.
 | Adresse | Derrière **Insérer une adresse**, à la place de la médiathèque : l’adresse `https` d’une image ou d’une vidéo. Les autres adresses ne sont pas prises en compte. |
 | Type | Image ou vidéo. Se définit automatiquement en fonction de l’extension de l’adresse (`.mp4`, `.webm`, `.mov` sont des vidéos) ; à sélectionner manuellement uniquement pour les adresses sans extension. |
 | Description de l’image ou de la vidéo | Ce qui est visible. Ne laisser ce champ vide que pour les images et vidéos purement décoratives — les lecteurs d’écran lisent ce champ à voix haute. |
-| Format portrait | Facultatif. S’affiche sur les écrans étroits et verticaux. En l’absence de cette option, le recadrage en format paysage est utilisé partout. |
+| Format portrait | Facultatif. Affiché sur les écrans étroits et verticaux. S’il n’est pas renseigné, le recadrage en format paysage est utilisé partout. |
 | Titre | À rester concis : jusqu’à environ 24 caractères, il tient sur une seule ligne. |
 | Sous-titre | Facultatif, une à deux lignes. |
 | Boutons | Facultatif, jusqu’à trois par diapositive. Affichés sous forme de liste avec style et destination ; un clic déplie les champs d’un bouton. Déplacement vers le haut/bas, duplication et suppression via les icônes situées au-dessus des champs. Un bouton n’apparaît que si le libellé et la destination sont renseignés. Uniquement pour les diapositives gérées manuellement ; les diapositives d’actualités récupèrent leur bouton depuis l’article. |
@@ -110,7 +110,7 @@ diapositives qu’elle apporte.
   avec un minimum de 420 px.
 - **Secondes par diapositive** ne s'applique qu'à partir de la deuxième diapositive.
 - Les utilisateurs ayant activé l’option « Réduire les animations » dans leur système d’exploitation ne verront pas
-  le changement s’afficher automatiquement — quel que soit ce paramètre.
+  le changement s’afficher automatiquement, quel que soit ce paramètre.
 - En haut, la scène s’aligne toujours parfaitement — avec le fil d’Ariane ou, si
   l’option « Avant le fil d’Ariane » est activée, avec le menu. En contrepartie, elle compense l’espacement intérieur que la section
   maintient au-dessus de son premier bloc. Cela ne se produit que s’il
@@ -145,7 +145,7 @@ ligne d’alignement. Le panneau de droite contient le catalogue des modules.
 | Titre | Texte, taille (**Display**, **H1**–**H3**), couleur. Le premier titre de la diapositive est son titre principal. |
 | Texte | Texte, taille (**L**, **M**, **S**), couleur. |
 | Libellé | Court texte au-dessus d’un titre, couleur. |
-| Boutons | Jusqu’à trois boutons, comme sur la diapositive fixe. |
+| Boutons | Jusqu’à trois boutons, comme pour la diapositive fixe. |
 | Image ou logo | Provenant de la médiathèque ou via une adresse, description, taille : **S** un tiers, **M** deux tiers, **L** toute la largeur de la zone — au maximum un cinquième, deux cinquièmes ou trois cinquièmes de la hauteur de la scène (sur mobile, pour **L**, un peu moins de la moitié). Pour une grande image, élargissez la zone (**Largeur**). Les images détourées (PNG, SVG) s’affichent sur n’importe quel arrière-plan. |
 | Icône | Symbole, taille, couleur. |
 

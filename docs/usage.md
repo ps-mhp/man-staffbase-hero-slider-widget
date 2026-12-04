@@ -142,6 +142,14 @@ fällt hinten weg.
 4. Prüfen Sie die Vorschau, klicken Sie auf **Übernehmen** und speichern Sie
    die Seite.
 
+Die Suche reicht bis acht Menüebenen unter der gewählten Seite und fragt
+höchstens 150 Menüeinträge einschließlich der Seite selbst ab. Tiefer liegende
+oder danach folgende Kanäle bleiben unberücksichtigt. Auch Beiträge ohne Bild
+werden angezeigt; fehlt ein Teaser, dient der Beitragstext als kurzer Auszug.
+Menüänderungen werden bei einer erneuten Auflösung berücksichtigt, etwa nach
+dem Neuladen der Seite oder erneutem Auswählen im Editor; die offene Bühne
+fragt nicht selbstständig in regelmäßigen Abständen nach.
+
 Bleibt die Vorschau leer, prüfen Sie, ob die gewählte Seite untergeordnete
 News-Kanäle mit veröffentlichten, für Sie sichtbaren Beiträgen enthält und ob
 die Menükennung stimmt. Prüfen Sie auch die Erreichbarkeit der News und laden

@@ -1,6 +1,32 @@
 {
   "versions": [
     {
+      "version": "0.4.0-rc.21",
+      "date": "2026-12-04",
+      "entries": [
+        {
+          "type": "feat",
+          "text": "add news page editor"
+        },
+        {
+          "type": "feat",
+          "text": "wire page news sources"
+        },
+        {
+          "type": "feat",
+          "text": "aggregate page news"
+        },
+        {
+          "type": "feat",
+          "text": "add news page entry model"
+        },
+        {
+          "type": "fix",
+          "text": "keep help list concise"
+        }
+      ]
+    },
+    {
       "version": "0.4.0-rc.20",
       "date": "2026-12-01",
       "entries": [
@@ -235,24 +261,6 @@
         {
           "type": "fix",
           "text": "Dialogschema und uiSchema fuer position/controls reparieren"
-        }
-      ]
-    },
-    {
-      "version": "0.4.0-rc.7",
-      "date": "2026-10-15",
-      "entries": [
-        {
-          "type": "feat",
-          "text": "Abschnittshoehe wird die Vorgabe"
-        },
-        {
-          "type": "feat",
-          "text": "Hoehenstufe \"Abschnittshoehe\" fuer den neuen Editor"
-        },
-        {
-          "type": "fix",
-          "text": "senkrechtes Abschnitts-Padding im Designer nullen"
         }
       ]
     }

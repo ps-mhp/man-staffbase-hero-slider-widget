@@ -11,9 +11,9 @@ Não é necessário atualizar manualmente um slide. Além dos próprios slides, 
 página inicial também pode apresentar **artigos das notícias**:
 
 - **Artigo de notícias** — um artigo específico como um slide. A imagem, o título
-  e o teaser provêm do artigo, e o botão remete para o mesmo.
+  e o teaser provêm do artigo, e o botão redireciona para o mesmo.
 - **Canal de notícias** — um canal completo, um slide por artigo. É possível definir quantos, em
-  que ordem e de acordo com que filtros. Se surgir um novo artigo no
+  que ordem e com base em que filtros. Se surgir um novo artigo no
   canal, este aparece automaticamente no palco sem necessidade de intervenção adicional.
 
 Os três tipos constam na mesma lista e podem ser livremente combinados e
@@ -55,4 +55,4 @@ notícias de um canal.
 O editor mostra o palco dentro da coluna de conteúdo, ou seja, **mais estreito do que na
 página publicada**. A extensão real da imagem e a localização do texto
 só podem ser avaliadas na pré-visualização ou na página publicada. Verifique sempre, pelo menos uma vez, com a largura da janela reduzida
-— é aí que se aplica o recorte na orientação vertical.
+— é aí que se aplica o recorte em formato vertical.

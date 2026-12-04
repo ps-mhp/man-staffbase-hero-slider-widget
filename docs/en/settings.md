@@ -18,8 +18,8 @@ entry displayed prominently in the center, and all settings on the right in the 
 | --- | --- |
 | Height | `Section Height` is the default. Next to it are `Small (320–420 px)`, `Medium (420–560 px)`, `Large (560–720 px)`, and `Screen Height`. |
 | Full Width | When enabled (default), the image spans the full width of the window, while the text remains aligned with the page’s baseline. When disabled, the stage remains within the content column. |
-| Position | `After the breadcrumbs` is the default: the stage begins below the breadcrumb bar. `Before the breadcrumbs` places it flush with the menu and moves the breadcrumbs below it. Applies only if the stage is at the top of the page and the page has a breadcrumb trail at all. |
-| Bottom Spacing | `None` is the default: the following block starts immediately—directly below the breadcrumb trail when set to “Before the Breadcrumbs.” `Page Spacing` maintains the same spacing below the stage that the page uses between its blocks. |
+| Position | `After the breadcrumbs` is the default: the stage begins below the breadcrumb row. `Before the breadcrumbs` places it flush with the menu and moves the breadcrumbs below it. Applies only if the stage is at the top of the page and the page has a breadcrumb trail at all. |
+| Bottom Spacing | `None` is the default: the following block starts immediately—directly below the breadcrumb trail when “Before the Breadcrumbs” is selected. `Page Spacing` maintains the same spacing below the stage that the page uses between its blocks. |
 
 ### “Settings” Panel, “Behavior” Tab
 
@@ -32,7 +32,7 @@ entry displayed prominently in the center, and all settings on the right in the 
 
 Up to version 0.4, these settings were available as individual fields in the
 Staffbase dialog. Existing stages retain them: As long as a setting in the panel
-has not been changed, the value from the old field remains in effect. The panel displays
+has not been adjusted, the value from the old field remains in effect. The panel displays
 it where it can be read; otherwise, drop-down menus show **As before**
 and toggles display the note “Not yet set here.” Only after a user
 toggle and selects **Apply** sets it in the editor—and
@@ -71,7 +71,7 @@ the slides it contributes.
 | Heading | Keep it short: up to about 24 characters to keep it on one line. |
 | Subheading | Optional, one to two lines. |
 | Buttons | Optional, up to three per slide. Displayed as a list with style and destination; clicking expands a button’s fields. Move up/down, duplicate, and delete using the icons above the fields. A button appears only if the label and destination are filled in. Applies only to manually maintained slides; news slides get their button from the post. |
-| Destination | **Address** (`https://…`, `mailto:…`, `tel:…`, or a path like `/content/…`), **Page** from Staffbase, or **News Post** from Staffbase (first channel, then post). Other addresses, such as `javascript:`, are not accepted. |
+| Destination | **Address** (`https://…`, `mailto:…`, `tel:…`, or a path like `/content/…`), **page** from Staffbase, or **news post** from Staffbase (first channel, then post). Other addresses, such as `javascript:`, are not accepted. |
 | Style | **Solid red** (main action, default), **Solid white**, **White outline**, or **Text link**. New buttons starting with the second one appear as outlines to avoid having two red areas next to each other. |
 | Icon | Optional: Arrow, Angle, External Link, Download, Play, Document, Calendar, Email, Phone, or Information. When an icon is used, **Icon appears**: before or after the text. |
 | Open in a new tab | Toggle. Opens the button’s destination in a new tab. Common for external destinations. |
