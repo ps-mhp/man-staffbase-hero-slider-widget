@@ -71,7 +71,7 @@ function forDevice(slide: Slide, mobile: boolean): Slide {
  * Ablageflächen und die Bausteine wählbar — dann ist die Bühne nicht `inert`,
  * aber kein Link führt aus dem Studio hinaus.
  */
-function SlideStage({ slide, editing }: { slide: Slide; editing?: StageEditing }): ReactElement {
+function SlideStage({ slide, editing, warnMissingImage = false }: { slide: Slide; editing?: StageEditing; warnMissingImage?: boolean }): ReactElement {
   const { view } = useConfigShell();
   const reducedMotion = useMediaQuery(REDUCED_MOTION);
   const shown = forDevice(slide, view === "mobile");
@@ -102,7 +102,7 @@ function SlideStage({ slide, editing }: { slide: Slide; editing?: StageEditing }
               )}
             </div>
           </div>
-          {!hasImage && (
+          {!hasImage && warnMissingImage && (
             <p className="absolute inset-x-0 top-4 text-center text-sm text-white/80">
               Ohne Bild wird diese Folie nicht gezeigt.
             </p>
@@ -169,7 +169,7 @@ export function HeroEntryPreview({ item, source, editing }: HeroEntryPreviewProp
     return (
       <>
         <HeroStageStyle />
-        <SlideStage slide={item} editing={editing} />
+        <SlideStage slide={item} editing={editing} warnMissingImage />
       </>
     );
   }

@@ -63,9 +63,9 @@ export const POST_OPTION_LIMIT = 50;
  * Überschriftfeld ein neuer Netzaufruf. Gepuffert werden die Zusagen, nicht
  * die Ergebnisse — sonst liefen gleichzeitige Fragen doch wieder doppelt.
  *
- * Der Puffer lebt so lange wie der geöffnete Dialog. Beiträge, die währenddessen
- * im CMS entstehen, fehlen also in der Auswahl; das ist der Preis dafür, dass
- * der Dialog nicht bei jedem Zeichen ins Netz greift.
+ * Der Puffer lebt so lange wie der geöffnete Dialog. Die Kanalstruktur einer
+ * Seite wird dagegen nur während laufender Abfragen geteilt und danach erneut
+ * geladen, damit Menüänderungen bei der nächsten Auflösung sichtbar werden.
  */
 export function cacheNewsSource(source: NewsSource): NewsSource {
   const channels = new Map<string, Promise<NewsChannel[]>>();
@@ -88,8 +88,14 @@ export function cacheNewsSource(source: NewsSource): NewsSource {
     posts: (channelId, limit) =>
       once(posts, `${channelId}:${String(limit)}`, () => source.posts(channelId, limit)),
     post: (postId) => once(post, postId, () => source.post(postId)),
-    fetchNewsChannelIdsBelow: (menuId) =>
-      once(newsChannelsBelow, menuId, () => source.fetchNewsChannelIdsBelow(menuId)),
+    fetchNewsChannelIdsBelow: (menuId) => {
+      const known = newsChannelsBelow.get(menuId);
+      if (known !== undefined) return known;
+      const fresh = Promise.resolve().then(() => source.fetchNewsChannelIdsBelow(menuId))
+        .finally(() => newsChannelsBelow.delete(menuId));
+      newsChannelsBelow.set(menuId, fresh);
+      return fresh;
+    },
     locales: () => {
       locales ??= source.locales();
       return locales;

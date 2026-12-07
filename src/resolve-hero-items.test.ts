@@ -77,6 +77,19 @@ describe("resolveHeroItems", () => {
     expect(fetchNewsChannelIdsBelow).toHaveBeenCalledWith("menu");
   });
 
+  it("shows a readable plain-text excerpt for an image-less update with only body text", async () => {
+    const slides = await resolveHeroItems([{ type: "news-page", id: "page", menuId: "menu" }], deps({
+      fetchNewsChannelIdsBelow: async () => ["channel"],
+      fetchChannelPosts: async () => [post("update", {
+        contentType: "updates",
+        contents: { de_DE: { content: "<p>Neuigkeiten &amp; Hinweise</p><p>Heute</p><script>hidden()</script>" } },
+      })],
+    }));
+    expect(slides).toHaveLength(1);
+    expect(slides[0].subline).toBe("Neuigkeiten & Hinweise Heute");
+    expect(slides[0].image.url).toBe("");
+  });
+
   it("limits page results to eight slides and requests eight posts per channel", async () => {
     const page = { type: "news-page" as const, id: "page", menuId: "menu" };
     const fetchChannelPosts = jest.fn(async (channelId: string) =>
@@ -108,6 +121,37 @@ describe("resolveHeroItems", () => {
     }));
 
     expect(slides.map((slide) => slide.id)).toEqual(["page:available"]);
+  });
+
+  it("keeps healthy channels when a channel fetch throws synchronously", async () => {
+    const slides = await resolveHeroItems([{ type: "news-page", id: "page", menuId: "menu" }], deps({
+      fetchNewsChannelIdsBelow: async () => ["broken", "healthy"],
+      fetchChannelPosts: (id) => {
+        if (id === "broken") throw new Error("unavailable");
+        return Promise.resolve([post("healthy")]);
+      },
+    }));
+    expect(slides.map((slide) => slide.id)).toEqual(["page:healthy"]);
+  });
+
+  it("bounds channel requests across multiple page entries and channel entries", async () => {
+    const pages = ["a", "b"].map((id) => ({ type: "news-page" as const, id, menuId: id }));
+    let active = 0;
+    let peak = 0;
+    const fetchChannelPosts = jest.fn(async () => {
+      active++;
+      peak = Math.max(peak, active);
+      await new Promise((resolve) => setTimeout(resolve, 2));
+      active--;
+      return [];
+    });
+    await resolveHeroItems([...pages, channelItem()], deps({
+      fetchNewsChannelIdsBelow: async () => Array.from({ length: 8 }, (_, i) => String(i)),
+      fetchChannelPosts,
+    }));
+    expect(fetchChannelPosts).toHaveBeenCalledTimes(17);
+    expect(peak).toBeLessThanOrEqual(MAX_PARALLEL_LEVEL_REQUESTS);
+    expect(peak).toBeGreaterThan(1);
   });
 
   it("fetches channels in bounded parallel batches", async () => {

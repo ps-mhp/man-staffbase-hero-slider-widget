@@ -8,6 +8,7 @@
 
 import type { MenuEntry, MenuLevel } from "@shared/staffbase/menu";
 import type { MenuLevelLoader } from "@shared/staffbase/menu-tree";
+import { MAX_TREE_REQUESTS } from "@shared/staffbase/menu-tree";
 import { fetchNewsChannelIdsBelow } from "./news-page-channels";
 
 const entry = (id: string, href: string | null = null, hasChildren = false, hidden = false): MenuEntry => ({
@@ -26,6 +27,18 @@ const level = (id: string, children: MenuEntry[] = []): MenuLevel => ({
 });
 
 describe("fetchNewsChannelIdsBelow", () => {
+  it("recognizes channel URLs but not News page URLs", async () => {
+    const load: MenuLevelLoader = async () => level("root", [
+      entry("channel", "/news/archive/0123456789ABCDEF01234567?view=all"),
+      entry("page", "/news/aaaaaaaaaaaaaaaaaaaaaaaa"),
+      entry("other", "/news/archive/0123456789abcdef01234567extra"),
+      entry("legacy", "/openlink/content/news/bbbbbbbbbbbbbbbbbbbbbbbb"),
+    ]);
+
+    await expect(fetchNewsChannelIdsBelow("root", load)).resolves.toEqual([
+      "0123456789abcdef01234567", "bbbbbbbbbbbbbbbbbbbbbbbb",
+    ]);
+  });
   it("finds unique News channels under pages, including hidden descendants", async () => {
     const root = level("root", [
       entry("page", "/content/page", true),
@@ -62,6 +75,28 @@ describe("fetchNewsChannelIdsBelow", () => {
     expect(load).toHaveBeenCalledTimes(1);
   });
 
+  it("refreshes real menu levels on subsequent discoveries", async () => {
+    const rootId = "aaaaaaaaaaaaaaaaaaaaaaaa";
+    const channelId = "bbbbbbbbbbbbbbbbbbbbbbbb";
+    const node = (children: unknown[]) => ({
+      id: rootId,
+      children: { data: children },
+    });
+    const fetchMock = jest.spyOn(global, "fetch")
+      .mockResolvedValueOnce({ ok: true, json: async () => node([]) } as Response)
+      .mockResolvedValueOnce({ ok: true, json: async () => node([{
+        id: channelId,
+        config: { localization: { de_DE: { title: "News" } } },
+        target: { url: `/news/archive/${channelId}` },
+      }]) } as Response);
+    try {
+      expect(await fetchNewsChannelIdsBelow(rootId)).toEqual([]);
+      expect(await fetchNewsChannelIdsBelow(rootId)).toEqual([channelId]);
+    } finally {
+      fetchMock.mockRestore();
+    }
+  });
+
   it("includes channels through eight descendant levels", async () => {
     const load: MenuLevelLoader = jest.fn(async (id) => {
       if (id === undefined) return null;
@@ -73,5 +108,41 @@ describe("fetchNewsChannelIdsBelow", () => {
     await expect(fetchNewsChannelIdsBelow("root", load)).resolves.toEqual(["1234567890abcdef12345678"]);
     expect(load).toHaveBeenCalledWith("level-7");
     expect(load).not.toHaveBeenCalledWith("level-8");
+  });
+
+  it("does not load or include channels below the eighth descendant level", async () => {
+    const load: MenuLevelLoader = jest.fn(async (id) => {
+      if (id === undefined) return null;
+      const depth = id === "root" ? 0 : Number(id);
+      return level(id, [entry(String(depth + 1), depth === 8 ? "/news/archive/aaaaaaaaaaaaaaaaaaaaaaaa" : null, true)]);
+    });
+    expect(await fetchNewsChannelIdsBelow("root", load)).toEqual([]);
+    expect(load).toHaveBeenCalledWith("7");
+    expect(load).not.toHaveBeenCalledWith("8");
+  });
+
+  it("caps traversal at 150 menu requests including the root", async () => {
+    const load: MenuLevelLoader = jest.fn(async (id) => id === "root"
+      ? level("root", Array.from({ length: 160 }, (_, index) => entry(String(index), null, true)))
+      : level(id ?? ""));
+    await fetchNewsChannelIdsBelow("root", load);
+    expect(load).toHaveBeenCalledTimes(MAX_TREE_REQUESTS);
+  });
+
+  it("shares simultaneous requests for the same menu level", async () => {
+    const rootId = "cccccccccccccccccccccccc";
+    let finish!: (value: Response) => void;
+    const fetchMock = jest.spyOn(global, "fetch").mockImplementation(() =>
+      new Promise<Response>((resolve) => { finish = resolve; }),
+    );
+    try {
+      const first = fetchNewsChannelIdsBelow(rootId);
+      const second = fetchNewsChannelIdsBelow(rootId);
+      expect(fetchMock).toHaveBeenCalledTimes(1);
+      finish({ ok: true, json: async () => ({ id: rootId, children: { data: [] } }) } as Response);
+      await expect(Promise.all([first, second])).resolves.toEqual([[], []]);
+    } finally {
+      fetchMock.mockRestore();
+    }
   });
 });

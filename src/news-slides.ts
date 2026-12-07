@@ -45,6 +45,8 @@ export interface PostSlideOptions {
   showTeaser?: boolean;
   /** Vorgabe {@link DEFAULT_CTA_LABEL}; leerer String heißt: keine Schaltfläche. */
   ctaLabel?: string;
+  /** Nutzt den Beitragstext als Auszug, wenn kein Teaser vorhanden ist. */
+  bodyFallback?: boolean;
   imageOverride?: SlideImage;
   imagePortrait?: SlideImage;
 }
@@ -151,7 +153,14 @@ export function postToSlide(
 
   if (options.imagePortrait !== undefined) slide.imagePortrait = options.imagePortrait;
 
-  const teaser = content?.teaser ?? "";
+  let teaser = content?.teaser ?? "";
+  if (teaser.trim() === "" && options.bodyFallback === true && content?.content) {
+    const body = new DOMParser().parseFromString(content.content, "text/html").body;
+    body.querySelectorAll("script, style").forEach((element) => element.remove());
+    body.querySelectorAll("p, div, br, li, h1, h2, h3, h4, h5, h6, blockquote")
+      .forEach((element) => element.after(" "));
+    teaser = body.textContent ?? "";
+  }
   if (options.showTeaser !== false && teaser.trim() !== "") {
     slide.subline = shortenTeaser(teaser);
   }
